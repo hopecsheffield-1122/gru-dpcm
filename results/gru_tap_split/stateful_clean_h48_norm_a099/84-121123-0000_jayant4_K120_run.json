@@ -1,0 +1,43 @@
+{
+ "written": "2026-11-30 08:45:38",
+ "model": "results/gru/stateful_clean_h48_norm_a099/best.pt",
+ "model_sha256": "de52762057c0ffa6347541d60ce395fbe3a0117b44a3b4f7afc7dc47b3a28a07",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05,
+  "norm": {
+   "alpha": 0.99,
+   "floor": 0.000707,
+   "ceiling": 1.0
+  }
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 4,
+ "qparam": [
+  0.8461316519840163,
+  0.9183947693681647,
+  1.0480788673711594,
+  1.2169633733070295,
+  1.4110423705988564,
+  1.6212931478277641,
+  1.8421868935248897,
+  2.0703197361929657
+ ],
+ "hop": 20,
+ "active_rms": 0.000707,
+ "figure_position_s": 0.61,
+ "figure_position_rule": "the active position with the largest reference RMS",
+ "torch": "2.15.0+cu132",
+ "prediction_check": 1.1179764051035774e-14,
+ "encode_seconds_wall_clock": 0.9,
+ "lags": 120,
+ "full_check": 7.43097565453196e-15,
+ "summary": [
+  "positions: 829, active: 595",
+  "kernel  against full, active positions: explained median 0.196 (10th to 90th percentile 0.095 to 0.277); envelope distance median 7.47 dB",
+  "frozen  against full, active positions: explained median 0.301 (10th to 90th percentile 0.214 to 0.380); envelope distance median 6.82 dB"
+ ]
+}

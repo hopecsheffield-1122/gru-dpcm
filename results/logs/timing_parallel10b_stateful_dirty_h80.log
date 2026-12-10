@@ -1,0 +1,23 @@
+0 of 256 training files are shorter than warmup + seq_len and give no sequence
+stateful, dirty history, hidden 80: 21441 weights; 256 training files, 25987482 samples, 21497 examples per epoch, about 337 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+Traceback (most recent call last):
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 584, in <module>
+    main()
+    ~~~~^^
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 558, in main
+    val_loss, _ = val_summary(*validate(model, val_files, settings, args.variant, dirty, T, device, args.jobs), settings)
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 337, in validate
+    pred, h = model(p, cond, h)
+              ~~~~~^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/hope/speech_final/scripts/src/gru_predictor.py", line 129, in forward
+    return self.out(torch.stack(states, dim=1)).squeeze(-1), h
+                    ~~~~~~~~~~~^^^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.25 GiB. GPU 0 has a total capacity of 31.36 GiB of which 374.81 MiB is free. Process 1155258 has 3.12 GiB memory in use. Process 1155265 has 1.54 GiB memory in use. Process 1155267 has 2.54 GiB memory in use. Process 1155257 has 2.44 GiB memory in use. Including non-PyTorch memory, this process has 3.54 GiB memory in use. Process 1155256 has 2.06 GiB memory in use. Process 1155260 has 4.47 GiB memory in use. Process 1155269 has 4.04 GiB memory in use. Process 1155268 has 3.35 GiB memory in use. Process 1155259 has 3.80 GiB memory in use. Of the allocated memory 1.47 GiB is allocated by PyTorch, and 1.35 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

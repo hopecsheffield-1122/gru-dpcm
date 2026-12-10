@@ -1,0 +1,65 @@
+0 of 28539 training files are shorter than warmup + seq_len and give no sequence
+stateful, dirty history, hidden 64: 14081 weights; 28539 training files, 2897017561 samples, 2395647 examples per epoch, about 37543 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+check 1: 3750 updates, epoch 1, lr 0.001, train loss 0.00119302, val loss 0.00112656 (best), clipped 0.00, val 428 s
+check 2: 7500 updates, epoch 1, lr 0.001, train loss 0.000793, val loss 0.000752047 (best), clipped 0.00, val 445 s
+check 3: 11250 updates, epoch 1, lr 0.001, train loss 0.000662265, val loss 0.000634162 (best), clipped 0.00, val 442 s
+check 4: 15000 updates, epoch 1, lr 0.001, train loss 0.000577038, val loss 0.000574133 (best), clipped 0.00, val 426 s
+check 5: 18750 updates, epoch 1, lr 0.001, train loss 0.000536358, val loss 0.000532909 (best), clipped 0.00, val 433 s
+check 6: 22500 updates, epoch 1, lr 0.001, train loss 0.000500044, val loss 0.000489781 (best), clipped 0.00, val 431 s
+check 7: 26250 updates, epoch 1, lr 0.001, train loss 0.000479643, val loss 0.000479858 (best), clipped 0.00, val 449 s
+check 8: 30000 updates, epoch 1, lr 0.001, train loss 0.000460861, val loss 0.000459466 (best), clipped 0.00, val 443 s
+check 9: 33750 updates, epoch 1, lr 0.001, train loss 0.000469766, val loss 0.000463062, clipped 0.00, val 438 s
+check 10: 37500 updates, epoch 2, lr 0.001, train loss 0.000441335, val loss 0.000444043 (best), clipped 0.00, val 446 s
+check 11: 41250 updates, epoch 2, lr 0.001, train loss 0.000425888, val loss 0.000439977 (best), clipped 0.00, val 441 s
+check 12: 45000 updates, epoch 2, lr 0.001, train loss 0.000444789, val loss 0.000432103 (best), clipped 0.00, val 442 s
+check 13: 48750 updates, epoch 2, lr 0.001, train loss 0.000425891, val loss 0.000427829 (best), clipped 0.00, val 435 s
+check 14: 52500 updates, epoch 2, lr 0.001, train loss 0.000429267, val loss 0.000419207 (best), clipped 0.00, val 429 s
+check 15: 56250 updates, epoch 2, lr 0.001, train loss 0.000408555, val loss 0.00041531 (best), clipped 0.00, val 440 s
+check 16: 60000 updates, epoch 2, lr 0.001, train loss 0.000412933, val loss 0.000411866 (best), clipped 0.00, val 436 s
+check 17: 63750 updates, epoch 2, lr 0.001, train loss 0.000415123, val loss 0.000414123, clipped 0.00, val 431 s
+check 18: 67500 updates, epoch 2, lr 0.001, train loss 0.000395828, val loss 0.000410627 (best), clipped 0.00, val 421 s
+check 19: 71250 updates, epoch 2, lr 0.001, train loss 0.000413965, val loss 0.000409318 (best), clipped 0.00, val 431 s
+check 20: 75000 updates, epoch 3, lr 0.001, train loss 0.000424135, val loss 0.000409278 (best), clipped 0.00, val 426 s
+check 21: 78750 updates, epoch 3, lr 0.001, train loss 0.000413157, val loss 0.000410293, clipped 0.00, val 423 s
+check 22: 82500 updates, epoch 3, lr 0.001, train loss 0.000400152, val loss 0.000412355, clipped 0.00, val 378 s
+check 23: 86250 updates, epoch 3, lr 0.001, train loss 0.000400556, val loss 0.000406477 (best), clipped 0.00, val 379 s
+check 24: 90000 updates, epoch 3, lr 0.001, train loss 0.000414282, val loss 0.000399896 (best), clipped 0.00, val 390 s
+check 25: 93750 updates, epoch 3, lr 0.001, train loss 0.000424875, val loss 0.000403068, clipped 0.00, val 395 s
+check 26: 97500 updates, epoch 3, lr 0.001, train loss 0.000399153, val loss 0.000396893 (best), clipped 0.00, val 382 s
+check 27: 101250 updates, epoch 3, lr 0.001, train loss 0.0003954, val loss 0.000393185 (best), clipped 0.00, val 384 s
+check 28: 105000 updates, epoch 3, lr 0.001, train loss 0.000384682, val loss 0.00042548, clipped 0.00, val 372 s
+check 29: 108750 updates, epoch 3, lr 0.001, train loss 0.000390352, val loss 0.000391823 (best), clipped 0.00, val 395 s
+check 30: 112500 updates, epoch 4, lr 0.001, train loss 0.000375598, val loss 0.000397582, clipped 0.00, val 382 s
+check 31: 116250 updates, epoch 4, lr 0.001, train loss 0.000400793, val loss 0.000388696 (best), clipped 0.00, val 394 s
+check 32: 120000 updates, epoch 4, lr 0.001, train loss 0.000412, val loss 0.000390774, clipped 0.00, val 332 s
+check 33: 123750 updates, epoch 4, lr 0.001, train loss 0.000379509, val loss 0.000386429 (best), clipped 0.00, val 328 s
+check 34: 127500 updates, epoch 4, lr 0.001, train loss 0.000386673, val loss 0.000397291, clipped 0.00, val 344 s
+check 35: 131250 updates, epoch 4, lr 0.001, train loss 0.000393337, val loss 0.000392164, clipped 0.00, val 538 s
+check 36: 135000 updates, epoch 4, lr 0.001, train loss 0.00037346, val loss 0.000389069, clipped 0.00, val 342 s
+check 37: 138750 updates, epoch 4, lr 0.001, train loss 0.000400212, val loss 0.000388016, clipped 0.00, val 347 s
+check 38: 142500 updates, epoch 4, lr 0.001, train loss 0.000375509, val loss 0.000386686, clipped 0.00, val 352 s
+check 39: 146250 updates, epoch 4, lr 0.0005, train loss 0.000383387, val loss 0.000384576 (best), clipped 0.00, val 358 s
+check 40: 150000 updates, epoch 5, lr 0.0005, train loss 0.000387576, val loss 0.000378446 (best), clipped 0.00, val 312 s
+check 41: 153750 updates, epoch 5, lr 0.0005, train loss 0.000382322, val loss 0.000378871, clipped 0.00, val 306 s
+check 42: 157500 updates, epoch 5, lr 0.0005, train loss 0.000381955, val loss 0.000378239 (best), clipped 0.00, val 304 s
+check 43: 161250 updates, epoch 5, lr 0.0005, train loss 0.000387164, val loss 0.000376859 (best), clipped 0.00, val 374 s
+check 44: 165000 updates, epoch 5, lr 0.0005, train loss 0.000373193, val loss 0.000380196, clipped 0.00, val 317 s
+check 45: 168750 updates, epoch 5, lr 0.0005, train loss 0.000381322, val loss 0.000378227, clipped 0.00, val 307 s
+check 46: 172500 updates, epoch 5, lr 0.0005, train loss 0.000372268, val loss 0.000374207 (best), clipped 0.00, val 307 s
+check 47: 176250 updates, epoch 5, lr 0.0005, train loss 0.000363961, val loss 0.000375055, clipped 0.00, val 482 s
+check 48: 180000 updates, epoch 5, lr 0.0005, train loss 0.000376752, val loss 0.000374073 (best), clipped 0.00, val 376 s
+check 49: 183750 updates, epoch 5, lr 0.0005, train loss 0.000382142, val loss 0.000380097, clipped 0.00, val 334 s
+check 50: 187500 updates, epoch 6, lr 0.0005, train loss 0.000387903, val loss 0.000373065 (best), clipped 0.00, val 333 s
+check 51: 191250 updates, epoch 6, lr 0.0005, train loss 0.000381505, val loss 0.000378799, clipped 0.00, val 360 s
+check 52: 195000 updates, epoch 6, lr 0.0005, train loss 0.000381482, val loss 0.00037589, clipped 0.00, val 521 s
+check 53: 198750 updates, epoch 6, lr 0.0005, train loss 0.000394856, val loss 0.000369154 (best), clipped 0.00, val 334 s
+check 54: 202500 updates, epoch 6, lr 0.0005, train loss 0.000379611, val loss 0.000371957, clipped 0.00, val 255 s
+check 55: 206250 updates, epoch 6, lr 0.0005, train loss 0.000366866, val loss 0.000376657, clipped 0.00, val 260 s
+check 56: 210000 updates, epoch 6, lr 0.0005, train loss 0.000370351, val loss 0.000372613, clipped 0.00, val 258 s
+check 57: 213750 updates, epoch 6, lr 0.0005, train loss 0.000380946, val loss 0.0003727, clipped 0.00, val 259 s
+check 58: 217500 updates, epoch 6, lr 0.0005, train loss 0.000369894, val loss 0.000376502, clipped 0.00, val 262 s
+check 59: 221250 updates, epoch 6, lr 0.00025, train loss 0.000364904, val loss 0.000376779, clipped 0.00, val 261 s
+check 60: 225000 updates, epoch 7, lr 0.00025, train loss 0.000363081, val loss 0.000370447, clipped 0.00, val 213 s
+
+reached the cap of 60 checks. 225000 updates, 60 checks. Record: results/gru/pilot_stateful_dirty_h64/_run.json
+best check: 53 (val loss 0.000369154), weights in results/gru/pilot_stateful_dirty_h64/best.pt

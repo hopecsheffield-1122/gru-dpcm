@@ -1,0 +1,60 @@
+{
+ "written": "2026-11-30 08:45:29",
+ "model": "results/gru/stateful_clean_h48_norm_a099/best.pt",
+ "model_sha256": "de52762057c0ffa6347541d60ce395fbe3a0117b44a3b4f7afc7dc47b3a28a07",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05,
+  "norm": {
+   "alpha": 0.99,
+   "floor": 0.000707,
+   "ceiling": 1.0
+  }
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 4,
+ "qparam": [
+  0.8461316519840163,
+  0.9183947693681647,
+  1.0480788673711594,
+  1.2169633733070295,
+  1.4110423705988564,
+  1.6212931478277641,
+  1.8421868935248897,
+  2.0703197361929657
+ ],
+ "hop": 20,
+ "backward": {
+  "kind": "backward",
+  "order": 50,
+  "frame": 20,
+  "window": 120,
+  "wncf": 1.0001
+ },
+ "fixed": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "active_rms": 0.000707,
+ "active_rule": "RMS of the 128 reference samples before n >= 0.000707",
+ "taps": "level held (taps_through_level: through the level)",
+ "torch": "2.15.0+cu132",
+ "prediction_check": 1.1179764051035774e-14,
+ "encode_seconds_wall_clock": 1.0,
+ "lags": 120,
+ "summary": [
+  "positions: 829, active: 595",
+  "active positions with all taps exactly zero: 0 (left out of the tap lines below)",
+  "offset RMS / xe RMS:            0.1659   (0 for a linear predictor)",
+  "step sensitivity d xe / d log2(step), RMS: 7.974e-04; RMS / xe RMS: 8.003e-03",
+  "tap spread (RMS distance of the taps from their mean / norm of the mean): 0.7336   (0 for a fixed predictor)",
+  "gain-normalized model: the taps above and below are with the level held. Energy of (through-level taps - taps) / energy of the taps, median over positions: 3.239e-05",
+  "offset RMS / xe RMS with the through-level taps: 0.0700   (pulled toward 0 by the level route; not a measure of linearity, file header)",
+  "lag holding 99% of the tap energy WITHIN the 120 lags: median 35, 95th percentile 96",
+  "share of tap energy in the last 20 lags (101 to 120): median 3.49e-04, largest 3.32e-01   (small = 120 lags are enough)"
+ ]
+}

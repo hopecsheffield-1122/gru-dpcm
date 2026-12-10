@@ -1,3 +1,14 @@
 data/
 *.tar.gz
 __pycache__/
+.venv/
+.pytest_cache/
+results_old/
+scripts_old/
+backup/
+references/
+Final_Project_Submission*
+*.wav
+*.flac
+results/eval/final_test-clean_gru_four_models.csv
+results/eval/final_test-clean_norm_three_models.csv

@@ -1,0 +1,4 @@
+0 of 256 training files are shorter than warmup + seq_len and give no sequence
+stateful, dirty history, hidden 32: 3969 weights; 256 training files, 25987482 samples, 21497 examples per epoch, about 337 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 4 leaked semaphore objects to clean up at shutdown: {'/mp-01yvkf19', '/mp-ilmzob0z', '/mp-kbdx02wu', '/mp-ziiq40ax'}
+  warnings.warn(

@@ -1,0 +1,276 @@
+4 predictor(s) x 16 settings x 2620 files = 167680 runs; 0 already in results/eval/final_test-clean_gru_four_models.csv, 167680 to do
+  3353/167680  13.4 min elapsed, about 656.9 min left (wall clock time)
+  6706/167680  26.9 min elapsed, about 645.8 min left (wall clock time)
+  10059/167680  40.0 min elapsed, about 626.9 min left (wall clock time)
+  13412/167680  54.2 min elapsed, about 623.2 min left (wall clock time)
+  16765/167680  67.7 min elapsed, about 609.6 min left (wall clock time)
+  20118/167680  81.2 min elapsed, about 595.3 min left (wall clock time)
+  23471/167680  94.4 min elapsed, about 579.9 min left (wall clock time)
+  26824/167680  107.7 min elapsed, about 565.3 min left (wall clock time)
+  30177/167680  120.7 min elapsed, about 550.0 min left (wall clock time)
+  33530/167680  133.6 min elapsed, about 534.3 min left (wall clock time)
+  36883/167680  147.2 min elapsed, about 522.1 min left (wall clock time)
+  40236/167680  160.3 min elapsed, about 507.6 min left (wall clock time)
+  43589/167680  173.7 min elapsed, about 494.4 min left (wall clock time)
+  46942/167680  187.0 min elapsed, about 481.1 min left (wall clock time)
+  50295/167680  200.5 min elapsed, about 468.1 min left (wall clock time)
+  53648/167680  214.1 min elapsed, about 455.0 min left (wall clock time)
+  57001/167680  227.3 min elapsed, about 441.4 min left (wall clock time)
+  60354/167680  241.2 min elapsed, about 428.9 min left (wall clock time)
+  63707/167680  254.5 min elapsed, about 415.3 min left (wall clock time)
+  67060/167680  267.6 min elapsed, about 401.5 min left (wall clock time)
+  70413/167680  280.6 min elapsed, about 387.6 min left (wall clock time)
+  73766/167680  293.9 min elapsed, about 374.2 min left (wall clock time)
+  77119/167680  307.2 min elapsed, about 360.8 min left (wall clock time)
+  80472/167680  320.1 min elapsed, about 346.9 min left (wall clock time)
+  83825/167680  333.5 min elapsed, about 333.6 min left (wall clock time)
+  87178/167680  358.1 min elapsed, about 330.7 min left (wall clock time)
+  90531/167680  382.9 min elapsed, about 326.3 min left (wall clock time)
+  93884/167680  406.7 min elapsed, about 319.7 min left (wall clock time)
+  97237/167680  432.3 min elapsed, about 313.2 min left (wall clock time)
+  100590/167680  456.8 min elapsed, about 304.7 min left (wall clock time)
+  103943/167680  481.2 min elapsed, about 295.1 min left (wall clock time)
+  107296/167680  505.3 min elapsed, about 284.4 min left (wall clock time)
+  110649/167680  529.5 min elapsed, about 272.9 min left (wall clock time)
+  114002/167680  553.2 min elapsed, about 260.5 min left (wall clock time)
+  117355/167680  576.7 min elapsed, about 247.3 min left (wall clock time)
+  120708/167680  601.8 min elapsed, about 234.2 min left (wall clock time)
+  124061/167680  625.6 min elapsed, about 220.0 min left (wall clock time)
+  127414/167680  650.2 min elapsed, about 205.5 min left (wall clock time)
+  130767/167680  674.6 min elapsed, about 190.4 min left (wall clock time)
+  134120/167680  699.2 min elapsed, about 175.0 min left (wall clock time)
+  137473/167680  723.9 min elapsed, about 159.1 min left (wall clock time)
+  140826/167680  748.1 min elapsed, about 142.7 min left (wall clock time)
+  144179/167680  773.2 min elapsed, about 126.0 min left (wall clock time)
+  147532/167680  797.5 min elapsed, about 108.9 min left (wall clock time)
+  150885/167680  821.4 min elapsed, about 91.4 min left (wall clock time)
+  154238/167680  844.9 min elapsed, about 73.6 min left (wall clock time)
+  157591/167680  869.4 min elapsed, about 55.7 min left (wall clock time)
+  160944/167680  893.6 min elapsed, about 37.4 min left (wall clock time)
+  164297/167680  917.2 min elapsed, about 18.9 min left (wall clock time)
+  167650/167680  941.6 min elapsed, about 0.2 min left (wall clock time)
+  167680/167680  941.9 min elapsed, about 0.0 min left (wall clock time)
+
+completed. 167680/167680 rows in results/eval/final_test-clean_gru_four_models.csv
+summary: results/eval/final_test-clean_gru_four_models_summary.csv
+run record: results/eval/final_test-clean_gru_four_models_run.json
+
+segments are 128 samples; a segment is left out below RMS 0.000707; 'at cmp' counts those below 0.001
+predictor                          quantizer bits files pooled SNR  mean SNR  min SNR <0 dB  pooled G  SEGSNR left out  at cmp cond ok
+pilot_stateful_dirty_h48               mulaw    2  2620     -12.69     -3.01   -24.12  1897    -13.27    1.60    77186  105216    True
+pilot_stateful_dirty_h48               mulaw    3  2620      17.70     17.39     9.12     0     10.96   13.87    77186  105216    True
+pilot_stateful_dirty_h48               mulaw    4  2620      24.58     24.18    15.80     0     11.76   19.14    77186  105216    True
+pilot_stateful_dirty_h48               mulaw    5  2620      31.02     30.74    22.21     0     12.14   25.79    77186  105216    True
+pilot_stateful_dirty_h48                alaw    2  2620     -12.36     -2.47   -21.72  1827    -12.96    1.85    77186  105216    True
+pilot_stateful_dirty_h48                alaw    3  2620      18.14     17.84     9.11     0     11.04   13.09    77186  105216    True
+pilot_stateful_dirty_h48                alaw    4  2620      24.56     23.92    14.57     0     11.80   17.05    77186  105216    True
+pilot_stateful_dirty_h48                alaw    5  2620      31.00     30.48    21.33     0     12.15   23.62    77186  105216    True
+pilot_stateful_dirty_h48             uniform    2  2620       4.50      4.06    -7.48   241      5.73   -3.84    77186  105216    True
+pilot_stateful_dirty_h48             uniform    3  2620       9.80      8.83    -3.60    18     10.33    0.35    77186  105216    True
+pilot_stateful_dirty_h48             uniform    4  2620      16.34     15.39     3.05     0     11.34    7.07    77186  105216    True
+pilot_stateful_dirty_h48             uniform    5  2620      19.32     18.36     5.95     0     11.72    9.93    77186  105216    True
+pilot_stateful_dirty_h48              jayant    2  2620      16.11     16.01     8.15     0      9.85   15.96    77186  105216    True
+pilot_stateful_dirty_h48              jayant    3  2620      21.77     21.82    12.16     0     11.42   22.22    77186  105216    True
+pilot_stateful_dirty_h48              jayant    4  2620      26.19     26.32    16.32     0     11.95   27.00    77186  105216    True
+pilot_stateful_dirty_h48              jayant    5  2620      29.94     30.13    18.67     0     12.14   31.64    77186  105216    True
+stateful_clean_h48                     mulaw    2  2620       9.75      8.98    -0.71     2      7.47    4.95    77186  105216    True
+stateful_clean_h48                     mulaw    3  2620      17.28     16.86     9.20     0     10.45   13.66    77186  105216    True
+stateful_clean_h48                     mulaw    4  2620      25.08     24.64    16.24     0     12.28   19.57    77186  105216    True
+stateful_clean_h48                     mulaw    5  2620      31.67     31.30    22.75     0     12.80   26.19    77186  105216    True
+stateful_clean_h48                      alaw    2  2620      10.02      9.27     0.08     0      7.51    4.94    77186  105216    True
+stateful_clean_h48                      alaw    3  2620      17.88     17.49     9.40     0     10.65   13.22    77186  105216    True
+stateful_clean_h48                      alaw    4  2620      25.23     24.60    15.37     0     12.32   17.66    77186  105216    True
+stateful_clean_h48                      alaw    5  2620      31.71     31.12    21.88     0     12.79   24.06    77186  105216    True
+stateful_clean_h48                   uniform    2  2620       7.40      6.41    -5.90    75      7.32   -2.31    77186  105216    True
+stateful_clean_h48                   uniform    3  2620      11.14     10.16    -2.17    11      9.20    1.46    77186  105216    True
+stateful_clean_h48                   uniform    4  2620      17.33     16.35     4.14     0     11.28    7.75    77186  105216    True
+stateful_clean_h48                   uniform    5  2620      20.01     19.04     6.75     0     11.85   10.39    77186  105216    True
+stateful_clean_h48                    jayant    2  2620      16.82     16.65     7.96     0     10.39   16.35    77186  105216    True
+stateful_clean_h48                    jayant    3  2620      21.97     22.05    11.72     0     11.85   22.46    77186  105216    True
+stateful_clean_h48                    jayant    4  2620      26.36     26.58    15.16     0     12.45   27.22    77186  105216    True
+stateful_clean_h48                    jayant    5  2620      30.12     30.54    18.24     0     12.70   31.83    77186  105216    True
+stateful_dirty_h48_norm_a099           mulaw    2  2620    -140.54    -44.35  -169.55  1311   -140.54  -18.51    77186  105216    True
+stateful_dirty_h48_norm_a099           mulaw    3  2620     -59.31     17.53   -94.73     1    -59.31   14.20    77186  105216    True
+stateful_dirty_h48_norm_a099           mulaw    4  2620      24.69     24.28    15.85     0     11.86   19.41    77186  105216    True
+stateful_dirty_h48_norm_a099           mulaw    5  2620      31.14     30.80    22.14     0     12.19   26.06    77186  105216    True
+stateful_dirty_h48_norm_a099            alaw    2  2620    -135.08    -40.94  -160.27  1210   -135.08   -5.99    77186  105216    True
+stateful_dirty_h48_norm_a099            alaw    3  2620     -63.03     17.92   -98.45     1    -63.03   13.24    77186  105216    True
+stateful_dirty_h48_norm_a099            alaw    4  2620      24.58     23.89    14.55     0     11.91   17.05    77186  105216    True
+stateful_dirty_h48_norm_a099            alaw    5  2620      31.03     30.38    21.27     0     12.21   23.59    77186  105216    True
+stateful_dirty_h48_norm_a099         uniform    2  2620    -125.37     -0.90  -150.42   333   -125.37   -6.21    77186  105216    True
+stateful_dirty_h48_norm_a099         uniform    3  2620     -63.12      8.66   -93.90    22    -63.12    0.20    77186  105216    True
+stateful_dirty_h48_norm_a099         uniform    4  2620      16.28     15.30     2.94     0     11.46    6.95    77186  105216    True
+stateful_dirty_h48_norm_a099         uniform    5  2620      19.17     18.19     5.73     0     11.77    9.78    77186  105216    True
+stateful_dirty_h48_norm_a099          jayant    2  2620      15.61     15.48     8.10     0      9.55   16.72    77186  105216    True
+stateful_dirty_h48_norm_a099          jayant    3  2620      21.51     21.59    12.50     0     11.37   23.01    77186  105216    True
+stateful_dirty_h48_norm_a099          jayant    4  2620      26.00     26.25    16.28     0     11.94   27.83    77186  105216    True
+stateful_dirty_h48_norm_a099          jayant    5  2620      29.73     30.19    18.87     0     12.11   32.42    77186  105216    True
+stateful_clean_h48_norm_a099           mulaw    2  2620       9.27      8.51    -1.05     3      6.90    3.89    77186  105216    True
+stateful_clean_h48_norm_a099           mulaw    3  2620      16.95     16.52     9.06     0     10.14   13.57    77186  105216    True
+stateful_clean_h48_norm_a099           mulaw    4  2620      24.96     24.49    16.42     0     12.16   19.54    77186  105216    True
+stateful_clean_h48_norm_a099           mulaw    5  2620      31.64     31.25    23.11     0     12.75   26.32    77186  105216    True
+stateful_clean_h48_norm_a099            alaw    2  2620       9.61      8.87    -0.45     1      7.03    4.21    77186  105216    True
+stateful_clean_h48_norm_a099            alaw    3  2620      17.58     17.18     9.56     0     10.40   13.05    77186  105216    True
+stateful_clean_h48_norm_a099            alaw    4  2620      25.05     24.36    15.18     0     12.25   17.46    77186  105216    True
+stateful_clean_h48_norm_a099            alaw    5  2620      31.56     30.90    21.66     0     12.78   23.92    77186  105216    True
+stateful_clean_h48_norm_a099         uniform    2  2620       7.44      6.45    -5.82    70      6.95   -2.26    77186  105216    True
+stateful_clean_h48_norm_a099         uniform    3  2620      11.18     10.19    -2.14    10      8.92    1.50    77186  105216    True
+stateful_clean_h48_norm_a099         uniform    4  2620      17.36     16.38     4.21     0     11.10    7.78    77186  105216    True
+stateful_clean_h48_norm_a099         uniform    5  2620      20.05     19.07     6.80     0     11.72   10.41    77186  105216    True
+stateful_clean_h48_norm_a099          jayant    2  2620      16.58     16.41     7.78     0     10.16   17.10    77186  105216    True
+stateful_clean_h48_norm_a099          jayant    3  2620      21.82     21.93    11.99     0     11.73   23.37    77186  105216    True
+stateful_clean_h48_norm_a099          jayant    4  2620      26.24     26.52    15.38     0     12.38   28.22    77186  105216    True
+stateful_clean_h48_norm_a099          jayant    5  2620      30.00     30.55    17.65     0     12.66   32.88    77186  105216    True
+SEGSNR column: mean of the per-file values (mean_segsnr_db in the summary).
+1 predictor(s) x 16 settings x 2620 files = 41920 runs; 0 already in results/eval/final_test-clean_fixed.csv, 41920 to do
+  838/41920  0.2 min elapsed, about 8.7 min left (wall clock time)
+  1676/41920  0.4 min elapsed, about 8.5 min left (wall clock time)
+  2514/41920  0.5 min elapsed, about 8.1 min left (wall clock time)
+  3352/41920  0.7 min elapsed, about 7.9 min left (wall clock time)
+  4190/41920  0.9 min elapsed, about 7.7 min left (wall clock time)
+  5028/41920  1.0 min elapsed, about 7.5 min left (wall clock time)
+  5866/41920  1.2 min elapsed, about 7.3 min left (wall clock time)
+  6704/41920  1.4 min elapsed, about 7.2 min left (wall clock time)
+  7542/41920  1.5 min elapsed, about 6.9 min left (wall clock time)
+  8380/41920  1.7 min elapsed, about 6.8 min left (wall clock time)
+  9218/41920  1.9 min elapsed, about 6.6 min left (wall clock time)
+  10056/41920  2.0 min elapsed, about 6.4 min left (wall clock time)
+  10894/41920  2.2 min elapsed, about 6.3 min left (wall clock time)
+  11732/41920  2.4 min elapsed, about 6.2 min left (wall clock time)
+  12570/41920  2.6 min elapsed, about 6.0 min left (wall clock time)
+  13408/41920  2.8 min elapsed, about 5.9 min left (wall clock time)
+  14246/41920  2.9 min elapsed, about 5.7 min left (wall clock time)
+  15084/41920  3.1 min elapsed, about 5.5 min left (wall clock time)
+  15922/41920  3.3 min elapsed, about 5.4 min left (wall clock time)
+  16760/41920  3.4 min elapsed, about 5.2 min left (wall clock time)
+  17598/41920  3.6 min elapsed, about 5.0 min left (wall clock time)
+  18436/41920  3.8 min elapsed, about 4.8 min left (wall clock time)
+  19274/41920  4.0 min elapsed, about 4.6 min left (wall clock time)
+  20112/41920  4.1 min elapsed, about 4.5 min left (wall clock time)
+  20950/41920  4.3 min elapsed, about 4.3 min left (wall clock time)
+  21788/41920  4.4 min elapsed, about 4.1 min left (wall clock time)
+  22626/41920  4.5 min elapsed, about 3.9 min left (wall clock time)
+  23464/41920  4.7 min elapsed, about 3.7 min left (wall clock time)
+  24302/41920  4.8 min elapsed, about 3.5 min left (wall clock time)
+  25140/41920  4.9 min elapsed, about 3.3 min left (wall clock time)
+  25978/41920  5.0 min elapsed, about 3.1 min left (wall clock time)
+  26816/41920  5.1 min elapsed, about 2.9 min left (wall clock time)
+  27654/41920  5.3 min elapsed, about 2.7 min left (wall clock time)
+  28492/41920  5.4 min elapsed, about 2.5 min left (wall clock time)
+  29330/41920  5.5 min elapsed, about 2.4 min left (wall clock time)
+  30168/41920  5.6 min elapsed, about 2.2 min left (wall clock time)
+  31006/41920  5.7 min elapsed, about 2.0 min left (wall clock time)
+  31844/41920  5.9 min elapsed, about 1.9 min left (wall clock time)
+  32682/41920  6.0 min elapsed, about 1.7 min left (wall clock time)
+  33520/41920  6.1 min elapsed, about 1.5 min left (wall clock time)
+  34358/41920  6.3 min elapsed, about 1.4 min left (wall clock time)
+  35196/41920  6.4 min elapsed, about 1.2 min left (wall clock time)
+  36034/41920  6.5 min elapsed, about 1.1 min left (wall clock time)
+  36872/41920  6.7 min elapsed, about 0.9 min left (wall clock time)
+  37710/41920  6.8 min elapsed, about 0.8 min left (wall clock time)
+  38548/41920  6.9 min elapsed, about 0.6 min left (wall clock time)
+  39386/41920  7.1 min elapsed, about 0.5 min left (wall clock time)
+  40224/41920  7.2 min elapsed, about 0.3 min left (wall clock time)
+  41062/41920  7.4 min elapsed, about 0.2 min left (wall clock time)
+  41900/41920  7.5 min elapsed, about 0.0 min left (wall clock time)
+  41920/41920  7.5 min elapsed, about 0.0 min left (wall clock time)
+
+completed. 41920/41920 rows in results/eval/final_test-clean_fixed.csv
+summary: results/eval/final_test-clean_fixed_summary.csv
+run record: results/eval/final_test-clean_fixed_run.json
+
+segments are 128 samples; a segment is left out below RMS 0.000707; 'at cmp' counts those below 0.001
+predictor                          quantizer bits files pooled SNR  mean SNR  min SNR <0 dB  pooled G  SEGSNR left out  at cmp cond ok
+fixed                                  mulaw    2  2620       6.41      6.14    -0.94     4      2.16    0.62    77186  105216    True
+fixed                                  mulaw    3  2620      11.57     11.38    -0.86     1      4.22    9.85    77186  105216    True
+fixed                                  mulaw    4  2620      18.79     18.63     7.87     0      5.43   15.80    77186  105216    True
+fixed                                  mulaw    5  2620      24.98     24.93    11.87     0      5.65   22.14    77186  105216    True
+fixed                                   alaw    2  2620       6.54      6.28    -0.88     4      2.22    1.00    77186  105216    True
+fixed                                   alaw    3  2620      11.96     11.85    -0.93     2      4.40    9.91    77186  105216    True
+fixed                                   alaw    4  2620      19.19     19.07     8.13     0      5.45   14.94    77186  105216    True
+fixed                                   alaw    5  2620      25.34     25.31    12.00     0      5.65   20.96    77186  105216    True
+fixed                                uniform    2  2620       8.78      8.18    -0.59     1      3.06    0.78    77186  105216    True
+fixed                                uniform    3  2620      12.18     11.64     2.12     0      4.38    3.99    77186  105216    True
+fixed                                uniform    4  2620      15.56     15.96     5.16     0      5.32    9.16    77186  105216    True
+fixed                                uniform    5  2620      19.32     19.38     7.22     0      5.52   11.69    77186  105216    True
+fixed                                 jayant    2  2620      11.81     11.66     2.12     0      4.55   12.68    77186  105216    True
+fixed                                 jayant    3  2620      16.84     17.02     7.46     0      5.30   18.35    77186  105216    True
+fixed                                 jayant    4  2620      21.17     21.45    12.00     0      5.53   22.85    77186  105216    True
+fixed                                 jayant    5  2620      25.19     25.71    14.95     0      5.64   27.35    77186  105216    True
+SEGSNR column: mean of the per-file values (mean_segsnr_db in the summary).
+1 predictor(s) x 16 settings x 2620 files = 41920 runs; 0 already in results/eval/final_test-clean_backward.csv, 41920 to do
+  838/41920  0.6 min elapsed, about 31.5 min left (wall clock time)
+  1676/41920  1.3 min elapsed, about 31.5 min left (wall clock time)
+  2514/41920  1.9 min elapsed, about 30.3 min left (wall clock time)
+  3352/41920  2.6 min elapsed, about 29.8 min left (wall clock time)
+  4190/41920  3.2 min elapsed, about 29.0 min left (wall clock time)
+  5028/41920  3.9 min elapsed, about 28.3 min left (wall clock time)
+  5866/41920  4.5 min elapsed, about 27.8 min left (wall clock time)
+  6704/41920  5.2 min elapsed, about 27.1 min left (wall clock time)
+  7542/41920  5.8 min elapsed, about 26.3 min left (wall clock time)
+  8380/41920  6.4 min elapsed, about 25.8 min left (wall clock time)
+  9218/41920  7.1 min elapsed, about 25.1 min left (wall clock time)
+  10056/41920  7.7 min elapsed, about 24.2 min left (wall clock time)
+  10894/41920  8.4 min elapsed, about 23.8 min left (wall clock time)
+  11732/41920  9.0 min elapsed, about 23.2 min left (wall clock time)
+  12570/41920  9.6 min elapsed, about 22.4 min left (wall clock time)
+  13408/41920  10.4 min elapsed, about 22.0 min left (wall clock time)
+  14246/41920  11.0 min elapsed, about 21.3 min left (wall clock time)
+  15084/41920  11.5 min elapsed, about 20.5 min left (wall clock time)
+  15922/41920  12.3 min elapsed, about 20.0 min left (wall clock time)
+  16760/41920  12.9 min elapsed, about 19.4 min left (wall clock time)
+  17598/41920  13.5 min elapsed, about 18.7 min left (wall clock time)
+  18436/41920  14.2 min elapsed, about 18.1 min left (wall clock time)
+  19274/41920  14.8 min elapsed, about 17.4 min left (wall clock time)
+  20112/41920  15.4 min elapsed, about 16.7 min left (wall clock time)
+  20950/41920  16.1 min elapsed, about 16.1 min left (wall clock time)
+  21788/41920  16.7 min elapsed, about 15.4 min left (wall clock time)
+  22626/41920  17.3 min elapsed, about 14.7 min left (wall clock time)
+  23464/41920  17.8 min elapsed, about 14.0 min left (wall clock time)
+  24302/41920  18.4 min elapsed, about 13.4 min left (wall clock time)
+  25140/41920  19.0 min elapsed, about 12.7 min left (wall clock time)
+  25978/41920  19.6 min elapsed, about 12.0 min left (wall clock time)
+  26816/41920  20.2 min elapsed, about 11.4 min left (wall clock time)
+  27654/41920  20.8 min elapsed, about 10.7 min left (wall clock time)
+  28492/41920  21.4 min elapsed, about 10.1 min left (wall clock time)
+  29330/41920  22.0 min elapsed, about 9.4 min left (wall clock time)
+  30168/41920  22.6 min elapsed, about 8.8 min left (wall clock time)
+  31006/41920  23.1 min elapsed, about 8.1 min left (wall clock time)
+  31844/41920  23.8 min elapsed, about 7.5 min left (wall clock time)
+  32682/41920  24.4 min elapsed, about 6.9 min left (wall clock time)
+  33520/41920  24.9 min elapsed, about 6.2 min left (wall clock time)
+  34358/41920  25.6 min elapsed, about 5.6 min left (wall clock time)
+  35196/41920  26.2 min elapsed, about 5.0 min left (wall clock time)
+  36034/41920  26.7 min elapsed, about 4.4 min left (wall clock time)
+  36872/41920  27.4 min elapsed, about 3.8 min left (wall clock time)
+  37710/41920  28.0 min elapsed, about 3.1 min left (wall clock time)
+  38548/41920  28.6 min elapsed, about 2.5 min left (wall clock time)
+  39386/41920  29.2 min elapsed, about 1.9 min left (wall clock time)
+  40224/41920  29.8 min elapsed, about 1.3 min left (wall clock time)
+  41062/41920  30.4 min elapsed, about 0.6 min left (wall clock time)
+  41900/41920  31.0 min elapsed, about 0.0 min left (wall clock time)
+  41920/41920  31.1 min elapsed, about 0.0 min left (wall clock time)
+
+completed. 41920/41920 rows in results/eval/final_test-clean_backward.csv
+summary: results/eval/final_test-clean_backward_summary.csv
+run record: results/eval/final_test-clean_backward_run.json
+
+segments are 128 samples; a segment is left out below RMS 0.000707; 'at cmp' counts those below 0.001
+predictor                          quantizer bits files pooled SNR  mean SNR  min SNR <0 dB  pooled G  SEGSNR left out  at cmp cond ok
+backward                               mulaw    2  2620       1.55      2.69   -17.24   476      0.38   -4.33    77186  105216    True
+backward                               mulaw    3  2620      15.31     14.97     7.51     0      8.17   12.52    77186  105216    True
+backward                               mulaw    4  2620      24.10     24.19    12.14     0     11.15   21.27    77186  105216    True
+backward                               mulaw    5  2620      30.42     31.35    14.56     0     12.32   28.38    77186  105216    True
+backward                                alaw    2  2620       1.97      3.24   -20.72   366      0.66   -3.28    77186  105216    True
+backward                                alaw    3  2620      15.91     15.63     7.40     0      8.44   12.27    77186  105216    True
+backward                                alaw    4  2620      24.53     24.64    12.16     0     11.27   20.49    77186  105216    True
+backward                                alaw    5  2620      30.69     31.66    14.53     0     12.37   27.25    77186  105216    True
+backward                             uniform    2  2620       3.64      6.70   -19.63    81      2.45   -1.78    77186  105216    True
+backward                             uniform    3  2620       9.78      8.80    -3.38    15      6.74   -0.01    77186  105216    True
+backward                             uniform    4  2620      15.83     14.87     2.86     0      9.48    6.15    77186  105216    True
+backward                             uniform    5  2620      13.71     22.07   -19.99     6      9.46   14.12    77186  105216    True
+backward                              jayant    2  2620      15.57     15.41     7.95     0      8.51   16.21    77186  105216    True
+backward                              jayant    3  2620      21.18     21.38    12.27     0     10.56   22.90    77186  105216    True
+backward                              jayant    4  2620      25.81     26.25    14.91     0     11.59   28.02    77186  105216    True
+backward                              jayant    5  2620      29.81     30.56    17.15     0     12.20   32.91    77186  105216    True
+SEGSNR column: mean of the per-file values (mean_segsnr_db in the summary).

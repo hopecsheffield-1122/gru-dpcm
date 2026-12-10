@@ -1,0 +1,28 @@
+100 files in 1 group(s) of up to 100; longest file 253120 samples
+memory, longest group: about 2.4 GiB of RAM (two groups can be held at once), 90.1 GiB available; about 0.8 GiB on the device
+/home/hope/speech_final/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  group 1/1: 100 files, longest 253120 samples, 259 s; 4.3 min elapsed (wall clock time)
+
+completed. 100/100 files in data/gru_dataset/check_rollout_dev_100, 4.3 min (wall clock time)
+per-file rows: data/gru_dataset/check_rollout_dev_100/_files.csv
+run record: data/gru_dataset/check_rollout_dev_100/_run.json
+
+per setting:
+quantizer bits  files pooled SNR  min SNR below 0 dB    g max at ceiling
+    mulaw    2    100       9.90    -1.11          4   0.5066          0
+    mulaw    3    100      17.65    11.74          0   0.5174          0
+    mulaw    4    100      25.79    18.00          0   0.5155          0
+    mulaw    5    100      32.53    24.91          0   0.5159          0
+     alaw    2    100      10.22     0.13          0   0.5064          0
+     alaw    3    100      18.28    11.45          0   0.5168          0
+     alaw    4    100      25.81    12.12          0   0.5160          0
+     alaw    5    100      32.37    18.46          0   0.5165          0
+  uniform    2    100       8.15   -10.33          7   0.5180          0
+  uniform    3    100      11.90    -6.70          5   0.5182          0
+  uniform    4    100      18.07    -0.46          1   0.5154          0
+  uniform    5    100      20.79     2.14          0   0.5156          0
+   jayant    2    100      17.40    10.31          0   0.5156          0
+   jayant    3    100      22.96    14.96          0   0.5166          0
+   jayant    4    100      27.38    18.55          0   0.5165          0
+   jayant    5    100      31.19    21.17          0   0.5157          0

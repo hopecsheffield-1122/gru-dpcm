@@ -1,0 +1,39 @@
+windowed, dirty history, hidden 80: 21441 weights; 256 training files, 25987482 samples, 25987482 examples per epoch, about 340 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+Traceback (most recent call last):
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 576, in <module>
+    main()
+    ~~~~^^
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 550, in main
+    val_loss, _ = val_summary(*validate(model, val_files, settings, args.variant, dirty, T, device, args.jobs), settings)
+                               ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/utils/_contextlib.py", line 158, in no_grad
+    return func(*args, **kwargs)
+  File "/home/hope/speech_final/scripts/src/train_gru.py", line 293, in validate
+    pred = torch.cat([model(win[i:i + VAL_ROWS_PER_PIECE], cond[i:i + VAL_ROWS_PER_PIECE])
+                      ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/hope/speech_final/scripts/src/gru_predictor.py", line 108, in forward
+    h = self.rnn(torch.cat([hist[:, t:t + 1], cond], dim=-1), h)
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/hope/speech_final/scripts/src/gru_predictor.py", line 86, in forward
+    g = self.cell(u, h)
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1787, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/module.py", line 1798, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/hope/speech_final/.venv/lib/python3.14/site-packages/torch/nn/modules/rnn.py", line 1865, in forward
+    ret = _VF.gru_cell(
+        input,
+    ...<4 lines>...
+        self.bias_hh,
+    )
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 320.00 MiB. GPU 0 has a total capacity of 31.36 GiB of which 224.81 MiB is free. Process 1153046 has 4.91 GiB memory in use. Process 1153058 has 1.12 GiB memory in use. Process 1153053 has 852.00 MiB memory in use. Process 1153054 has 942.00 MiB memory in use. Process 1153055 has 1000.00 MiB memory in use. Process 1153057 has 1.06 GiB memory in use. Process 1153045 has 3.16 GiB memory in use. Process 1153048 has 5.80 GiB memory in use. Process 1153047 has 7.03 GiB memory in use. Including non-PyTorch memory, this process has 5.25 GiB memory in use. Of the allocated memory 3.89 GiB is allocated by PyTorch, and 653.20 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

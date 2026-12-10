@@ -1,0 +1,40 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0
+rootdir: /home/hope/speech_final
+plugins: platformdirs-4.14.8
+collected 963 items
+
+scripts/tests/test_codec_settings.py ................................... [  3%]
+........................................................................ [ 11%]
+...................................                                      [ 14%]
+scripts/tests/test_evaluate_coder.py ................................... [ 18%]
+.............                                                            [ 19%]
+scripts/tests/test_fit_fixed_lpc.py ..................................   [ 23%]
+scripts/tests/test_gru_jacobian.py ..........                            [ 24%]
+scripts/tests/test_gru_loop_eigen.py ................................... [ 27%]
+...........                                                              [ 29%]
+scripts/tests/test_gru_predictor.py .................................... [ 32%]
+....................................                                     [ 36%]
+scripts/tests/test_lpc_in_codec.py ..................................... [ 40%]
+.....................                                                    [ 42%]
+scripts/tests/test_lpc_predictor.py .................................... [ 46%]
+........................................................................ [ 53%]
+........                                                                 [ 54%]
+scripts/tests/test_norm_ceiling.py ..................................... [ 58%]
+................................................                         [ 63%]
+scripts/tests/test_quantizers.py ....................................... [ 67%]
+........................................................................ [ 74%]
+........................................................................ [ 82%]
+........................................................................ [ 89%]
+......................................                                   [ 93%]
+scripts/tests/test_sweeps.py ........................................... [ 98%]
+................                                                         [100%]
+
+=============================== warnings summary ===============================
+scripts/tests/test_evaluate_coder.py::test_refuse_setting_without_a_value_in_codec_settings
+  /home/hope/speech_final/.venv/lib/python3.14/site-packages/_pytest/python.py:191: PytestReturnNotNoneWarning: Test functions should return None, but scripts/tests/test_evaluate_coder.py::test_refuse_setting_without_a_value_in_codec_settings returned <class 'str'>.
+  Did you mean to use `assert` instead of `return`?
+  See https://docs.pytest.org/en/stable/how-to/assert.html#return-not-none for more information.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 963 passed, 1 warning in 123.76s (0:02:03) ==================

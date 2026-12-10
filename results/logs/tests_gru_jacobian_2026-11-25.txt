@@ -1,0 +1,19 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hope/speech_final/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hope/speech_final
+plugins: platformdirs-4.14.8
+collecting ... collected 10 items
+
+scripts/tests/test_gru_jacobian.py::test_windowed_linear_predictor PASSED [ 10%]
+scripts/tests/test_gru_jacobian.py::test_stateful_one_pole PASSED        [ 20%]
+scripts/tests/test_gru_jacobian.py::test_windowed_finite_difference PASSED [ 30%]
+scripts/tests/test_gru_jacobian.py::test_stateful_finite_difference PASSED [ 40%]
+scripts/tests/test_gru_jacobian.py::test_matches_coder_windowed PASSED   [ 50%]
+scripts/tests/test_gru_jacobian.py::test_matches_coder_stateful PASSED   [ 60%]
+scripts/tests/test_gru_jacobian.py::test_backward_coefficients PASSED    [ 70%]
+scripts/tests/test_gru_jacobian.py::test_fixed_coefficients_order PASSED [ 80%]
+scripts/tests/test_gru_jacobian.py::test_summary_short_and_zero PASSED   [ 90%]
+scripts/tests/test_gru_jacobian.py::test_output_stem PASSED              [100%]
+
+============================== 10 passed in 1.56s ==============================

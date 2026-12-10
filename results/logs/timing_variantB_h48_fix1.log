@@ -1,0 +1,75 @@
+0 of 256 training files are shorter than warmup + seq_len and give no sequence
+stateful, dirty history, hidden 48, gain normalization (alpha 0.99, floor 0.000707, ceiling 1): 8257 weights; 256 training files, 25987482 samples, 21497 examples per epoch, about 336 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+/home/hope/speech_final/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+V1128 13:46:32.400000 1704931 torch/_dynamo/guards.py:6374] [0/1] [__recompiles] Recompiling function _norm_chunk_train_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:46:32.400000 1704931 torch/_dynamo/guards.py:6374] [0/1] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:46:32.400000 1704931 torch/_dynamo/guards.py:6374] [0/1] [__recompiles]     - 0/0: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:46:43.569000 1704931 torch/_dynamo/guards.py:6374] [1/1] [__recompiles] Recompiling function _norm_chunk_train_grad in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:46:43.569000 1704931 torch/_dynamo/guards.py:6374] [1/1] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:46:43.569000 1704931 torch/_dynamo/guards.py:6374] [1/1] [__recompiles]     - 1/0: tensor 'h' requires_grad mismatch. expected requires_grad=0
+validation set: about 12.1 GiB in memory, 87.1 GiB available: read once and kept in memory
+V1128 13:47:55.497000 1704931 torch/_dynamo/guards.py:6374] [2/1] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:47:55.497000 1704931 torch/_dynamo/guards.py:6374] [2/1] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:47:55.497000 1704931 torch/_dynamo/guards.py:6374] [2/1] [__recompiles]     - 2/0: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:48:00.569000 1704931 torch/_dynamo/guards.py:6374] [2/2] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:48:00.569000 1704931 torch/_dynamo/guards.py:6374] [2/2] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:48:00.569000 1704931 torch/_dynamo/guards.py:6374] [2/2] [__recompiles]     - 2/1: tensor 'cond' stride mismatch at index 0. expected 6144, actual 240
+V1128 13:48:00.569000 1704931 torch/_dynamo/guards.py:6374] [2/2] [__recompiles]     - 2/0: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:48:10.728000 1704931 torch/_dynamo/guards.py:6374] [2/3] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:48:10.728000 1704931 torch/_dynamo/guards.py:6374] [2/3] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:48:10.728000 1704931 torch/_dynamo/guards.py:6374] [2/3] [__recompiles]     - 2/2: tensor 'cond' stride mismatch at index 0. expected 240, actual 2064
+V1128 13:48:10.728000 1704931 torch/_dynamo/guards.py:6374] [2/3] [__recompiles]     - 2/1: tensor 'cond' stride mismatch at index 0. expected 6144, actual 2064
+V1128 13:48:10.728000 1704931 torch/_dynamo/guards.py:6374] [2/3] [__recompiles]     - 2/0: tensor 'h' stride mismatch at index 0. expected 48, actual 49
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles]     - 2/3: h._base.stride()[0] == h._base.size()[1]  # (unknown source h._base.stride()[0], please file a bug)
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles]     - 2/2: tensor 'cond' stride mismatch at index 0. expected 240, actual 2064
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles]     - 2/1: tensor 'cond' stride mismatch at index 0. expected 6144, actual 2064
+V1128 13:48:16.173000 1704931 torch/_dynamo/guards.py:6374] [2/4] [__recompiles]     - 2/0: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     - 2/2: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     - 2/4: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     - 2/3: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     - 2/0: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:45.395000 1704931 torch/_dynamo/guards.py:6374] [2/5] [__recompiles]     - 2/1: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/5: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/2: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/4: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/3: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/0: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:48:52.577000 1704931 torch/_dynamo/guards.py:6374] [2/6] [__recompiles]     - 2/1: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/6: p.stride()[0] == prev.storage_offset()  # duck sizing added this equality because these variables had the same size 40 (to avoid this specialization, set torch.fx.experimental._config.use_duck_shape = False)
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/5: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/2: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/4: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/3: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/0: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:00.170000 1704931 torch/_dynamo/guards.py:6374] [2/7] [__recompiles]     - 2/1: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles] Recompiling function _norm_chunk_eval_nograd in /home/hope/speech_final/scripts/src/gru_predictor.py:289
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     triggered by the following guard failure(s):
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/7: 'NoneType' object has no attribute 'size'
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/6: 'NoneType' object has no attribute 'size'
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/5: tensor 'h' stride mismatch at index 0. expected 48, actual 1920
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/2: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/4: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/3: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/0: tensor 'h' size mismatch at index 0. expected 1024, actual 240
+V1128 13:49:07.231000 1704931 torch/_dynamo/guards.py:6374] [2/8] [__recompiles]     - 2/1: tensor 'cond' size mismatch at index 0. expected 1024, actual 240
+W1128 13:49:07.231000 1704931 torch/_dynamo/convert_frame.py:2061] [2/8] torch._dynamo hit config.recompile_limit (8)
+W1128 13:49:07.231000 1704931 torch/_dynamo/convert_frame.py:2061] [2/8]    function: '_norm_chunk_eval_nograd' (/home/hope/speech_final/scripts/src/gru_predictor.py:289)
+W1128 13:49:07.231000 1704931 torch/_dynamo/convert_frame.py:2061] [2/8]    last reason: 2/7: 'NoneType' object has no attribute 'size'
+W1128 13:49:07.231000 1704931 torch/_dynamo/convert_frame.py:2061] [2/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1128 13:49:07.231000 1704931 torch/_dynamo/convert_frame.py:2061] [2/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+
+timing: 400 updates, 0.161 s per update (the first updates include start-up), 5.9 s to read 512 files
+one epoch over 256 files: about 336 updates, about 0.01 h of updates, file reading not included
+one validation pass over 2703 files: 94.6 s (loss 0.00157532)
+variant B: 0.0672 s per update after the first 3 updates; second validation pass 34.9 s (all times wall clock time)
+
+timing run. 400 updates, 0 checks. Record: results/gru/timing_variantB_h48_fix1/_run.json

@@ -1,0 +1,150 @@
+2703 files x 16 settings; 0 files already in data/gru_dataset/dev-clean_fixed, 2703 to do
+  54/2703  0.1 min elapsed, about 4.6 min left
+  108/2703  0.2 min elapsed, about 4.2 min left
+  162/2703  0.2 min elapsed, about 3.7 min left
+  216/2703  0.4 min elapsed, about 4.2 min left
+  270/2703  0.5 min elapsed, about 4.3 min left
+  324/2703  0.6 min elapsed, about 4.1 min left
+  378/2703  0.7 min elapsed, about 4.0 min left
+  432/2703  0.8 min elapsed, about 4.0 min left
+  486/2703  0.8 min elapsed, about 3.8 min left
+  540/2703  0.9 min elapsed, about 3.6 min left
+  594/2703  1.0 min elapsed, about 3.7 min left
+  648/2703  1.1 min elapsed, about 3.6 min left
+  702/2703  1.2 min elapsed, about 3.4 min left
+  756/2703  1.3 min elapsed, about 3.3 min left
+  810/2703  1.4 min elapsed, about 3.2 min left
+  864/2703  1.4 min elapsed, about 3.1 min left
+  918/2703  1.5 min elapsed, about 3.0 min left
+  972/2703  1.6 min elapsed, about 2.9 min left
+  1026/2703  1.7 min elapsed, about 2.8 min left
+  1080/2703  1.9 min elapsed, about 2.8 min left
+  1134/2703  2.0 min elapsed, about 2.7 min left
+  1188/2703  2.0 min elapsed, about 2.6 min left
+  1242/2703  2.1 min elapsed, about 2.5 min left
+  1296/2703  2.2 min elapsed, about 2.4 min left
+  1350/2703  2.4 min elapsed, about 2.4 min left
+  1404/2703  2.4 min elapsed, about 2.3 min left
+  1458/2703  2.5 min elapsed, about 2.1 min left
+  1512/2703  2.6 min elapsed, about 2.1 min left
+  1566/2703  2.8 min elapsed, about 2.0 min left
+  1620/2703  2.9 min elapsed, about 1.9 min left
+  1674/2703  3.0 min elapsed, about 1.8 min left
+  1728/2703  3.0 min elapsed, about 1.7 min left
+  1782/2703  3.1 min elapsed, about 1.6 min left
+  1836/2703  3.2 min elapsed, about 1.5 min left
+  1890/2703  3.3 min elapsed, about 1.4 min left
+  1944/2703  3.3 min elapsed, about 1.3 min left
+  1998/2703  3.4 min elapsed, about 1.2 min left
+  2052/2703  3.5 min elapsed, about 1.1 min left
+  2106/2703  3.6 min elapsed, about 1.0 min left
+  2160/2703  3.7 min elapsed, about 0.9 min left
+  2214/2703  3.8 min elapsed, about 0.8 min left
+  2268/2703  3.9 min elapsed, about 0.8 min left
+  2322/2703  4.0 min elapsed, about 0.7 min left
+  2376/2703  4.1 min elapsed, about 0.6 min left
+  2430/2703  4.2 min elapsed, about 0.5 min left
+  2484/2703  4.3 min elapsed, about 0.4 min left
+  2538/2703  4.4 min elapsed, about 0.3 min left
+  2592/2703  4.5 min elapsed, about 0.2 min left
+  2646/2703  4.6 min elapsed, about 0.1 min left
+  2700/2703  4.8 min elapsed, about 0.0 min left
+  2703/2703  4.9 min elapsed, about 0.0 min left
+
+completed. 2703/2703 files in data/gru_dataset/dev-clean_fixed
+per-file rows: data/gru_dataset/dev-clean_fixed/_files.csv
+run record: data/gru_dataset/dev-clean_fixed/_run.json
+
+per setting:
+quantizer bits  files pooled SNR  min SNR below 0 dB     step min     step max
+    mulaw    2   2703       5.82    -8.07         79          0.1          0.1
+    mulaw    3   2703      12.13    -5.71          1          0.1          0.1
+    mulaw    4   2703      19.71    11.53          0          0.1          0.1
+    mulaw    5   2703      25.97    16.52          0         0.05         0.05
+     alaw    2   2703       5.95    -8.16         74          0.1          0.1
+     alaw    3   2703      12.49    -5.85          1          0.1          0.1
+     alaw    4   2703      20.10    10.62          0          0.1          0.1
+     alaw    5   2703      26.31    16.30          0         0.05         0.05
+  uniform    2   2703       8.88    -6.85         73        0.075        0.075
+  uniform    3   2703      12.51    -4.09         36         0.05         0.05
+  uniform    4   2703      15.34     0.18          0        0.025        0.025
+  uniform    5   2703      19.80     2.20          0      0.01875      0.01875
+   jayant    2   2703      12.58     5.17          0  3.05176e-05          0.5
+   jayant    3   2703      17.95     8.57          0  3.05176e-05         0.25
+   jayant    4   2703      22.36    11.88          0  3.05176e-05        0.125
+   jayant    5   2703      26.52    14.51          0  3.05176e-05       0.0625
+28539 files x 16 settings; 0 files already in data/gru_dataset/train-clean-100_fixed, 28539 to do
+  570/28539  1.8 min elapsed, about 87.6 min left
+  1140/28539  3.5 min elapsed, about 83.3 min left
+  1710/28539  5.2 min elapsed, about 81.0 min left
+  2280/28539  6.9 min elapsed, about 79.1 min left
+  2850/28539  8.6 min elapsed, about 77.1 min left
+  3420/28539  10.3 min elapsed, about 75.3 min left
+  3990/28539  11.9 min elapsed, about 73.5 min left
+  4560/28539  13.6 min elapsed, about 71.7 min left
+  5130/28539  15.3 min elapsed, about 69.9 min left
+  5700/28539  17.0 min elapsed, about 68.2 min left
+  6270/28539  18.7 min elapsed, about 66.5 min left
+  6840/28539  20.4 min elapsed, about 64.8 min left
+  7410/28539  22.1 min elapsed, about 63.1 min left
+  7980/28539  23.8 min elapsed, about 61.4 min left
+  8550/28539  25.5 min elapsed, about 59.7 min left
+  9120/28539  27.2 min elapsed, about 58.0 min left
+  9690/28539  28.9 min elapsed, about 56.3 min left
+  10260/28539  30.6 min elapsed, about 54.6 min left
+  10830/28539  32.3 min elapsed, about 52.8 min left
+  11400/28539  34.0 min elapsed, about 51.1 min left
+  11970/28539  35.7 min elapsed, about 49.4 min left
+  12540/28539  37.3 min elapsed, about 47.6 min left
+  13110/28539  39.0 min elapsed, about 46.0 min left
+  13680/28539  40.7 min elapsed, about 44.2 min left
+  14250/28539  42.4 min elapsed, about 42.5 min left
+  14820/28539  44.1 min elapsed, about 40.8 min left
+  15390/28539  45.7 min elapsed, about 39.1 min left
+  15960/28539  47.4 min elapsed, about 37.3 min left
+  16530/28539  49.0 min elapsed, about 35.6 min left
+  17100/28539  50.7 min elapsed, about 33.9 min left
+  17670/28539  52.4 min elapsed, about 32.3 min left
+  18240/28539  54.1 min elapsed, about 30.6 min left
+  18810/28539  55.9 min elapsed, about 28.9 min left
+  19380/28539  57.5 min elapsed, about 27.2 min left
+  19950/28539  59.2 min elapsed, about 25.5 min left
+  20520/28539  60.9 min elapsed, about 23.8 min left
+  21090/28539  62.6 min elapsed, about 22.1 min left
+  21660/28539  64.2 min elapsed, about 20.4 min left
+  22230/28539  65.9 min elapsed, about 18.7 min left
+  22800/28539  67.6 min elapsed, about 17.0 min left
+  23370/28539  69.3 min elapsed, about 15.3 min left
+  23940/28539  71.0 min elapsed, about 13.6 min left
+  24510/28539  72.7 min elapsed, about 11.9 min left
+  25080/28539  74.4 min elapsed, about 10.3 min left
+  25650/28539  76.1 min elapsed, about 8.6 min left
+  26220/28539  77.8 min elapsed, about 6.9 min left
+  26790/28539  79.5 min elapsed, about 5.2 min left
+  27360/28539  81.2 min elapsed, about 3.5 min left
+  27930/28539  82.9 min elapsed, about 1.8 min left
+  28500/28539  84.6 min elapsed, about 0.1 min left
+  28539/28539  84.7 min elapsed, about 0.0 min left
+
+completed. 28539/28539 files in data/gru_dataset/train-clean-100_fixed
+per-file rows: data/gru_dataset/train-clean-100_fixed/_files.csv
+run record: data/gru_dataset/train-clean-100_fixed/_run.json
+
+per setting:
+quantizer bits  files pooled SNR  min SNR below 0 dB     step min     step max
+    mulaw    2  28539       6.49    -3.55        108          0.1          0.1
+    mulaw    3  28539      11.64    -4.02         10          0.1          0.1
+    mulaw    4  28539      18.92     6.84          0          0.1          0.1
+    mulaw    5  28539      24.78     9.82          0         0.05         0.05
+     alaw    2  28539       6.62    -3.49        101          0.1          0.1
+     alaw    3  28539      12.03    -4.03          7          0.1          0.1
+     alaw    4  28539      19.31     6.97          0          0.1          0.1
+     alaw    5  28539      25.10     9.87          0         0.05         0.05
+  uniform    2  28539       8.92    -2.45         30        0.075        0.075
+  uniform    3  28539      12.19     0.30          0         0.05         0.05
+  uniform    4  28539      15.26     3.36          0        0.025        0.025
+  uniform    5  28539      18.67     4.84          0      0.01875      0.01875
+   jayant    2  28539      12.13     0.64          0  3.05176e-05          0.5
+   jayant    3  28539      17.22     1.89          0  3.05176e-05         0.25
+   jayant    4  28539      21.56     8.91          0  3.05176e-05        0.125
+   jayant    5  28539      25.53    11.61          0  3.05176e-05       0.0625

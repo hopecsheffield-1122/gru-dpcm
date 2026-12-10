@@ -1,0 +1,989 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hope/speech_final/.venv/bin/python3
+cachedir: .pytest_cache
+rootdir: /home/hope/speech_final
+plugins: platformdirs-4.14.8
+collecting ... collected 774 items
+
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_backward_spec_is_accepted_by_the_predictor_and_the_codec PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_fixed_spec_has_the_keys_the_codec_reads PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_each_call_returns_its_own_copy[backward] PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_each_call_returns_its_own_copy[fixed] PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_break_predictor_with_no_chosen_settings[lms] PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestPredictorSpec::test_break_predictor_with_no_chosen_settings[] PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_gru_is_listed_as_a_predictor PASSED [  0%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_no_checkpoint_is_chosen_here PASSED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_gru_jayant_table_is_the_one_the_other_predictors_use[2] PASSED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_gru_jayant_table_is_the_one_the_other_predictors_use[3] PASSED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_gru_jayant_table_is_the_one_the_other_predictors_use[4] PASSED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_gru_jayant_table_is_the_one_the_other_predictors_use[5] PASSED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-mulaw] FAILED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-alaw] FAILED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-uniform] FAILED [  1%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-mulaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-alaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-uniform] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-mulaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-alaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-uniform] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-mulaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-alaw] FAILED [  2%]
+scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-uniform] FAILED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_bit_depths_are_the_project_range PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-mulaw-2] PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-mulaw-3] PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-mulaw-4] PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-mulaw-5] PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-alaw-2] PASSED [  3%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-alaw-3] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-alaw-4] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-alaw-5] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-uniform-2] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-uniform-3] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-uniform-4] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-uniform-5] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-jayant-2] PASSED [  4%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-jayant-3] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-jayant-4] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[backward-jayant-5] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-mulaw-2] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-mulaw-3] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-mulaw-4] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-mulaw-5] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-alaw-2] PASSED [  5%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-alaw-3] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-alaw-4] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-alaw-5] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-uniform-2] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-uniform-3] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-uniform-4] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-uniform-5] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-jayant-2] PASSED [  6%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-jayant-3] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-jayant-4] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_builds_q_and_q_inverse[fixed-jayant-5] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-mulaw-2] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-mulaw-3] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-mulaw-4] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-mulaw-5] PASSED [  7%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-alaw-2] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-alaw-3] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-alaw-4] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-alaw-5] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-uniform-2] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-uniform-3] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-uniform-4] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-uniform-5] PASSED [  8%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-jayant-2] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-jayant-3] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-jayant-4] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[backward-jayant-5] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-mulaw-2] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-mulaw-3] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-mulaw-4] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-mulaw-5] PASSED [  9%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-alaw-2] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-alaw-3] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-alaw-4] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-alaw-5] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-uniform-2] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-uniform-3] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-uniform-4] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-uniform-5] PASSED [ 10%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-jayant-2] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-jayant-3] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-jayant-4] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_chosen_value_survives_the_code_file_header[fixed-jayant-5] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-mulaw-2] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-mulaw-3] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-mulaw-4] PASSED [ 11%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-mulaw-5] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-alaw-2] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-alaw-3] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-alaw-4] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-alaw-5] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-uniform-2] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-uniform-3] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-uniform-4] PASSED [ 12%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-uniform-5] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-jayant-2] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-jayant-3] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-jayant-4] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[backward-jayant-5] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-mulaw-2] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-mulaw-3] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-mulaw-4] PASSED [ 13%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-mulaw-5] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-alaw-2] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-alaw-3] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-alaw-4] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-alaw-5] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-uniform-2] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-uniform-3] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-uniform-4] PASSED [ 14%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-uniform-5] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-jayant-2] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-jayant-3] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-jayant-4] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_every_step_stays_inside_the_gru_conditioning_range[fixed-jayant-5] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_reference_jayant_tables_are_the_ones_named[backward] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_reference_jayant_tables_are_the_ones_named[fixed] PASSED [ 15%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_each_jayant_call_returns_its_own_list PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[mulaw-1] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[mulaw-6] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[mulaw-0] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[alaw-1] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[alaw-6] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[alaw-0] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[uniform-1] PASSED [ 16%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[uniform-6] PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[uniform-0] PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[jayant-1] PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[jayant-6] PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_bit_depth_with_no_chosen_settings[jayant-0] PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestQuantizerParam::test_break_quantizer_with_no_chosen_settings PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestFixedCoefficientFile::test_the_chosen_key_is_in_the_file_and_usable PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestFixedCoefficientFile::test_reference_the_decoder_filter_is_stable PASSED [ 17%]
+scripts/tests/test_codec_settings.py::TestFixedCoefficientFile::test_the_file_matches_its_run_record PASSED [ 18%]
+scripts/tests/test_codec_settings.py::TestFixedCoefficientFile::test_the_file_was_made_by_the_fit_script_now_in_the_repo PASSED [ 18%]
+scripts/tests/test_codec_settings.py::TestFixedCoefficientFile::test_the_fit_used_training_speech_only PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestOutputs::test_one_vector_per_order_lag_one_first PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestOutputs::test_run_record_describes_the_run PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_rxx_is_eq_11_35_on_the_joined_sequence PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_break_leaving_out_the_pairs_across_file_joins_is_detected PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[1] PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[2] PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[4] PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_each_order_is_solved_on_its_own PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[1] PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[2] PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[4] PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheKnownSignal::test_reference_recovers_the_ar2_coefficients PASSED [ 19%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheKnownSignal::test_reference_variance_ratio_matches_the_closed_form PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_all_files_joins_in_sorted_path_order PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_break_join_order_changes_the_result PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_n_files_draw_is_repeatable_and_sorted PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_does_not_overwrite PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_all_files_with_n_files PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_data_dir_without_a_selection PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_more_files_asked_for_than_found PASSED [ 20%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_order_listed_twice_or_below_one PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_out_is_not_npz PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_duplicate_in_the_file_list PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_file_in_the_list_is_missing PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_two_sample_rates PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_file_shorter_than_the_largest_order PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_stereo_file PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[0] PASSED [ 21%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[-1] PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_data_dir_is_test_clean PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_data_dir_is_a_link_to_test_clean PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_file_list_holds_a_test_clean_file PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_break_out_is_under_test_clean PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusalsAdded2026_11_25::test_other_folder_names_are_not_refused PASSED [ 22%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_reference_by_hand PASSED [ 22%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_reference_array_of_steps PASSED [ 22%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[2-mulaw] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[2-alaw] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[2-uniform] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[2-jayant] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[3-mulaw] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[3-alaw] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[3-uniform] PASSED [ 23%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[3-jayant] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[4-mulaw] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[4-alaw] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[4-uniform] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[4-jayant] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[5-mulaw] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[5-alaw] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[5-uniform] PASSED [ 24%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_every_step_the_codec_can_produce_maps_into_0_to_1[5-jayant] PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_break_out_of_range_inputs_are_not_clipped PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestConditioning::test_break_unknown_quantizer PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_save_then_load_returns_the_same_model[windowed] PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_save_then_load_returns_the_same_model[stateful] PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_layout_is_one_gru_cell_and_one_linear_layer[windowed] PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_layout_is_one_gru_cell_and_one_linear_layer[stateful] PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_unknown_variant PASSED [ 25%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_config_from_before_zoneout_does_not_build[windowed] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_config_from_before_zoneout_does_not_build[stateful] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_zoneout_outside_0_to_1_is_refused[1.0] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_zoneout_outside_0_to_1_is_refused[1.5] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_zoneout_outside_0_to_1_is_refused[-0.1] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestCheckpoint::test_break_zoneout_outside_0_to_1_is_refused[nan] PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_reference_zoneout_zero_is_the_gru_step_of_the_header PASSED [ 26%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_reference_outside_training_is_the_expectation_of_the_mask PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_reference_in_training_each_unit_is_the_old_value_or_the_new_one PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_break_training_mode_draws_a_new_mask_on_every_call PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_zoneout_zero_is_the_same_in_training_and_outside PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_reference_zoneout_zero_model_equals_torch_nn_gru[windowed] PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestZoneoutGRUCell::test_reference_zoneout_zero_model_equals_torch_nn_gru[stateful] PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_returns_a_python_float_and_the_right_state[windowed] PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_returns_a_python_float_and_the_right_state[stateful] PASSED [ 27%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_reference_stateful_step_by_step_equals_one_pass_over_the_sequence PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_reference_windowed_input_is_the_last_window_oldest_first[0] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_reference_windowed_input_is_the_last_window_oldest_first[3] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_reference_windowed_input_is_the_last_window_oldest_first[10] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_reference_windowed_input_is_the_last_window_oldest_first[57] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_windowed_prediction_does_not_depend_on_earlier_calls PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_break_never_reads_a_sample_it_should_not_have[windowed] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_break_never_reads_a_sample_it_should_not_have[stateful] PASSED [ 28%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_two_instances_give_identical_output[windowed] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_two_instances_give_identical_output[stateful] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_break_training_mode_is_not_repeatable PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_the_predictor_uses_the_zoneout_value_in_the_checkpoint[windowed] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_the_predictor_uses_the_zoneout_value_in_the_checkpoint[stateful] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestPredictor::test_break_float32_arithmetic_does_not_match_float64 PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[windowed-mulaw-4] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[windowed-alaw-4] PASSED [ 29%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[windowed-uniform-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[windowed-jayant-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-mulaw-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-alaw-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-uniform-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-jayant-4] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-jayant-2] PASSED [ 30%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-jayant-3] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_decoder_reproduces_encoder[stateful-jayant-5] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_encoding_twice_gives_identical_codes[windowed] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_encoding_twice_gives_identical_codes[stateful] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_break_decoder_with_different_weights_is_detected[windowed] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_break_decoder_with_different_weights_is_detected[stateful] PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_break_decoder_with_the_other_variant_is_detected PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::TestInTheCodec::test_the_step_reaches_the_gru_through_the_conditioning PASSED [ 31%]
+scripts/tests/test_gru_predictor.py::test_command_line_encode_then_decode_with_a_gru PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[mulaw-2] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[mulaw-3] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[mulaw-4] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[mulaw-5] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[alaw-2] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[alaw-3] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[alaw-4] PASSED [ 32%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[alaw-5] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[uniform-2] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[uniform-3] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[uniform-4] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[uniform-5] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[jayant-2] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[jayant-3] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[jayant-4] PASSED [ 33%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_backward_lpc[jayant-5] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[mulaw-2] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[mulaw-3] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[mulaw-4] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[mulaw-5] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[alaw-2] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[alaw-3] PASSED [ 34%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[alaw-4] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[alaw-5] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[uniform-2] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[uniform-3] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[uniform-4] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[uniform-5] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[jayant-2] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[jayant-3] PASSED [ 35%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[jayant-4] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_fixed_lpc[jayant-5] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_encoding_twice_gives_identical_codes PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_break_decoder_with_a_different_backward_setting_is_detected[order] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_break_decoder_with_a_different_backward_setting_is_detected[frame] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_break_decoder_with_a_different_backward_setting_is_detected[window] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_break_decoder_with_a_different_backward_setting_is_detected[wncf] PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestDecoderReproducesEncoder::test_break_decoder_with_the_other_predictor_is_detected PASSED [ 36%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[mulaw-2] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[mulaw-4] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[alaw-2] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[alaw-4] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[uniform-2] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[uniform-4] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[jayant-2] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_decoder_refits_equal_encoder_refits_and_all_are_stable[jayant-4] PASSED [ 37%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_break_coarse_quantization_moves_the_fit_away_from_the_clean_one PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestBackwardFitInsideTheCoder::test_prediction_gain_is_above_one_on_speech PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_backward_specification_builds_the_backward_predictor PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_fixed_specification_loads_the_coefficients_by_key PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_break_unknown_kind PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_break_backward_specification_without_wncf PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_break_fixed_key_not_in_the_file PASSED [ 38%]
+scripts/tests/test_lpc_in_codec.py::TestMakePredictor::test_break_fixed_file_missing PASSED [ 39%]
+scripts/tests/test_lpc_in_codec.py::TestCommandLine::test_encode_then_decode_jayant_backward PASSED [ 39%]
+scripts/tests/test_lpc_in_codec.py::TestCommandLine::test_encode_then_decode_mulaw_backward PASSED [ 39%]
+scripts/tests/test_lpc_in_codec.py::TestCommandLine::test_encode_then_decode_jayant_fixed PASSED [ 39%]
+scripts/tests/test_lpc_in_codec.py::TestCommandLine::test_break_backward_without_wncf_is_refused PASSED [ 39%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[0] PASSED [ 39%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[1] PASSED [ 39%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[3] PASSED [ 39%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[9] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[10] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[11] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reference_lag_order_and_zero_fill[50] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestPast::test_reads_nothing_at_or_after_n PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-1] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-2] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-3] PASSED [ 40%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-4] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-5] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-6] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-7] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-8] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-9] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-10] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-11] PASSED [ 41%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-12] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[0-20] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-1] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-2] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-3] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-4] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-5] PASSED [ 42%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-6] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-7] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-8] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-9] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-10] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-11] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-12] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[1-20] PASSED [ 43%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-1] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-2] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-3] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-4] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-5] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-6] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-7] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-8] PASSED [ 44%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-9] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-10] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-11] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-12] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_matches_solve_toeplitz[2-20] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_first_order_closed_form PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_exact_ar2_autocorrelation_gives_true_coefficients[2] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_exact_ar2_autocorrelation_gives_true_coefficients[4] PASSED [ 45%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_exact_ar2_autocorrelation_gives_true_coefficients[10] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[0-1] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[0-4] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[0-10] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[0-20] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[1-1] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[1-4] PASSED [ 46%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[1-10] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[1-20] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[2-1] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[2-4] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[2-10] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_reference_positive_definite_r_gives_minimum_phase[2-20] PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_scale_invariant PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_extra_lags_are_ignored PASSED [ 47%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_break_zero_signal_is_skipped PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestLevinson::test_break_singular_r_is_aborted_and_wncf_prevents_it PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_reference_matches_lfilter[a0] PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_reference_matches_lfilter[a1] PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_reference_matches_lfilter[a2] PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_reference_known_ar2_residual_is_the_innovation PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_reference_prediction_gain_matches_closed_form PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_break_wrong_coefficients_lose_gain PASSED [ 48%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_state_passes_through_and_deq_is_unused PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_list_tuple_array_are_the_same PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_coefficients_are_copied_at_construction PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_causal PASSED    [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_refuses_unusable_coefficients[bad0-one-dimensional, non-empty] PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_refuses_unusable_coefficients[bad1-one-dimensional, non-empty] PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_refuses_unusable_coefficients[0.5-one-dimensional, non-empty] PASSED [ 49%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_refuses_unusable_coefficients[bad3-must be finite] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestFixedLPC::test_refuses_unusable_coefficients[bad4-must be finite] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_refit_matches_independent_implementation[1.0] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_refit_matches_independent_implementation[1.0001] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_refit_matches_independent_implementation[1.00390625] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_recovers_known_ar2_coefficients[1.0] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_recovers_known_ar2_coefficients[1.0001] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_recovers_known_ar2_coefficients[1.00390625] PASSED [ 50%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_over_order_puts_near_zero_beyond_lag_two PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_prediction_gain_approaches_closed_form[1.0] PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_prediction_gain_approaches_closed_form[1.0001] PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_prediction_gain_approaches_closed_form[1.00390625] PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_adapts_when_the_signal_changes PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_break_gain_is_lost_for_one_frame_after_a_change PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_prediction_uses_the_coefficients_it_returns PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_coefficients_change_only_at_frame_boundaries PASSED [ 51%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_break_start_up_predicts_zero_for_the_first_frame PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_causal_so_the_decoder_can_run_it PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_two_instances_agree_bit_for_bit PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_scale_invariant_at_any_level[0.001] PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_scale_invariant_at_any_level[1e-06] PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_break_silence_keeps_the_previous_coefficients PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_break_stale_coefficients_are_used_when_sound_returns PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_every_refit_is_minimum_phase[1.0] PASSED [ 52%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_every_refit_is_minimum_phase[1.0001] PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_every_refit_is_minimum_phase[1.00390625] PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_reference_wncf_reduces_coefficient_size_on_a_sinusoid PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_break_noisy_history_shrinks_toward_the_noise_corrected_solution PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[0-160-240-1.00390625-order must be at least 1] PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10-0-240-1.00390625-frame must be at least 1] PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10--160-240-1.00390625-frame must be at least 1] PASSED [ 53%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10-160-10-1.00390625-window must be at least order \\+ 1 = 11] PASSED [ 54%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10-160-240-0.999-wncf must be finite and at least 1] PASSED [ 54%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10-160-240-nan-wncf must be finite and at least 1] PASSED [ 54%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_refuses_unusable_settings[10-160-240-inf-wncf must be finite and at least 1] PASSED [ 54%]
+scripts/tests/test_lpc_predictor.py::TestBackwardLPC::test_smallest_allowed_window_works PASSED [ 54%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_compress_matches_librosa[1.0] PASSED [ 54%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_compress_matches_librosa[0.25] PASSED [ 54%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_compress_matches_librosa[0.05] PASSED [ 54%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_expand_matches_librosa[1.0] PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_expand_matches_librosa[0.25] PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_expand_matches_librosa[0.05] PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_reference_slope_at_origin PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_break_overload_clips_where_librosa_raises PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_break_round_trip_fails_only_by_clipping PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestMuLaw::test_break_expand_does_not_clip PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_compress_matches_spkit[1.0] PASSED [ 55%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_compress_matches_spkit[0.25] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_compress_matches_spkit[0.05] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_expand_matches_spkit[1.0] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_expand_matches_spkit[0.25] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_expand_matches_spkit[0.05] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_reference_slope_at_origin PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_continuous_at_the_linear_log_joint[1.0] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_continuous_at_the_linear_log_joint[0.25] PASSED [ 56%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_continuous_at_the_linear_log_joint[0.05] PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_overload_clips_where_spkit_asserts PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_round_trip_fails_only_by_clipping PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestALaw::test_break_expand_does_not_clip PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_compress_is_scalar_only[mulaw] PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_compress_is_scalar_only[alaw] PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_compress_is_scalar_only[uniform] PASSED [ 57%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_nan_raises_and_emits_no_code[mulaw] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_nan_raises_and_emits_no_code[alaw] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_nan_raises_and_emits_no_code[uniform] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_nan_raises_and_emits_no_code[jayant] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[2-mulaw] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[2-alaw] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[2-uniform] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[3-mulaw] PASSED [ 58%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[3-alaw] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[3-uniform] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[4-mulaw] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[4-alaw] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[4-uniform] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[5-mulaw] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[5-alaw] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_overload_pins_to_the_end_codes[5-uniform] PASSED [ 59%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[2-mulaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[2-alaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[2-uniform] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[3-mulaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[3-alaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[3-uniform] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[4-mulaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[4-alaw] PASSED [ 60%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[4-uniform] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[5-mulaw] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[5-alaw] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_top_level_below_v[5-uniform] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_companded_top_cell_is_wide PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[2-mulaw] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[2-alaw] PASSED [ 61%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[2-uniform] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[2-jayant] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[3-mulaw] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[3-alaw] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[3-uniform] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[3-jayant] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[4-mulaw] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[4-alaw] PASSED [ 62%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[4-uniform] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[4-jayant] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[5-mulaw] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[5-alaw] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[5-uniform] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_midrise_has_no_zero_output[5-jayant] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_not_odd_symmetric_exactly_on_a_decision_level[2] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_not_odd_symmetric_exactly_on_a_decision_level[3] PASSED [ 63%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_not_odd_symmetric_exactly_on_a_decision_level[4] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_not_odd_symmetric_exactly_on_a_decision_level[5] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[2-mulaw] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[2-alaw] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[2-uniform] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[3-mulaw] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[3-alaw] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[3-uniform] PASSED [ 64%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[4-mulaw] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[4-alaw] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[4-uniform] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[5-mulaw] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[5-alaw] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_codes_are_monotonic_and_use_every_level[5-uniform] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_out_of_range_code_is_refused[16] PASSED [ 65%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_out_of_range_code_is_refused[-1] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_out_of_range_code_is_refused[255] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[0.0-mulaw] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[0.0-alaw] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[0.0-uniform] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[-1.0-mulaw] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[-1.0-alaw] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[-1.0-uniform] PASSED [ 66%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[inf-mulaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[inf-alaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[inf-uniform] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[nan-mulaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[nan-alaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_break_bad_v_is_refused_at_construction[nan-uniform] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_smallest_useful_v_is_accepted[mulaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_smallest_useful_v_is_accepted[alaw] PASSED [ 67%]
+scripts/tests/test_quantizers.py::TestFixedLawsInQ::test_smallest_useful_v_is_accepted[uniform] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_step[1] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_step[2] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_step[3] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_step[4] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_step[5] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_snr_through_the_real_q[1] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_snr_through_the_real_q[2] PASSED [ 68%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_snr_through_the_real_q[3] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_snr_through_the_real_q[4] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_sayood_table_9_3_snr_through_the_real_q[5] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_one_bit_closed_form PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_step_is_a_minimum_through_the_real_q[2] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_step_is_a_minimum_through_the_real_q[3] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_step_is_a_minimum_through_the_real_q[4] PASSED [ 69%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_reference_step_is_a_minimum_through_the_real_q[5] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_decoder_from_codes_only_and_step_never_moves[2] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_decoder_from_codes_only_and_step_never_moves[3] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_decoder_from_codes_only_and_step_never_moves[4] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_decoder_from_codes_only_and_step_never_moves[5] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_break_level_mismatch[2] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_break_level_mismatch[3] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_break_level_mismatch[4] PASSED [ 70%]
+scripts/tests/test_quantizers.py::TestOptimalStep::test_break_level_mismatch[5] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_1973_table_has_the_right_shape[2] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_1973_table_has_the_right_shape[3] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_1973_table_has_the_right_shape[4] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_1973_table_has_the_right_shape[5] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_1973_table_second_transcription PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_eq494_table[2] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_eq494_table[3] PASSED [ 71%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_eq494_table[4] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_eq494_table[5] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[1.5] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[-0.5] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[1.0000001] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[-1e-09] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[inf] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_refuses_bad_alpha[nan] PASSED [ 72%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_alpha_one_gives_a_table_the_law_refuses[2] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_alpha_one_gives_a_table_the_law_refuses[3] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_alpha_one_gives_a_table_the_law_refuses[4] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_eq494_alpha_one_gives_a_table_the_law_refuses[5] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_eq494_alpha_zero_is_memoryless_and_accepted[2] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_eq494_alpha_zero_is_memoryless_and_accepted[3] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_eq494_alpha_zero_is_memoryless_and_accepted[4] PASSED [ 73%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_eq494_alpha_zero_is_memoryless_and_accepted[5] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_from_exponents PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_gamma_not_above_one[1.0] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_gamma_not_above_one[0.9] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_gamma_not_above_one[0.0] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_gamma_not_above_one[-2.0] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_gamma_not_above_one[nan] PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_from_exponents_refuses_fractional_exponent PASSED [ 74%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_reference_stability_product_by_hand PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantTables::test_break_stability_product_refuses_bad_input PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_wrong_number_of_multipliers[bad0] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_wrong_number_of_multipliers[bad1] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_wrong_number_of_multipliers[0.7] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_wrong_number_of_multipliers[bad3] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_multiplier_not_positive_and_finite[bad0] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_multiplier_not_positive_and_finite[bad1] PASSED [ 75%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_multiplier_not_positive_and_finite[bad2] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_multiplier_not_positive_and_finite[bad3] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_multiplier_not_positive_and_finite[bad4] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_table_that_cannot_both_shrink_and_grow[bad0] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_table_that_cannot_both_shrink_and_grow[bad1] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_table_that_cannot_both_shrink_and_grow[bad2] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_table_that_cannot_both_shrink_and_grow[bad3] PASSED [ 76%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_break_one_bit_jayant_is_impossible PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_list_tuple_and_array_are_the_same_table[2] PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_list_tuple_and_array_are_the_same_table[3] PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_list_tuple_and_array_are_the_same_table[4] PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_list_tuple_and_array_are_the_same_table[5] PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_each_q_and_q_inverse_owns_its_law PASSED [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_limits[2] PASSED   [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_limits[3] PASSED   [ 77%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_limits[4] PASSED   [ 78%]
+scripts/tests/test_quantizers.py::TestJayantLaw::test_limits[5] PASSED   [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_sayood_example_9_5_3 PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_sayood_example_9_5_4 PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_eq494_table_follows_the_variance_recursion[2] PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_eq494_table_follows_the_variance_recursion[3] PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_eq494_table_follows_the_variance_recursion[4] PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_eq494_table_follows_the_variance_recursion[5] PASSED [ 78%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[1973-2] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[1973-3] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[1973-4] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[1973-5] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[eq494-2] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[eq494-3] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[eq494-4] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_reference_step_change_equals_the_stability_product[eq494-5] PASSED [ 79%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[1973-2] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[1973-3] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[1973-4] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[1973-5] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[eq494-2] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[eq494-3] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[eq494-4] PASSED [ 80%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_decoder_step_sequence_equals_encoder_exactly[eq494-5] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[1973-2] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[1973-3] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[1973-4] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[1973-5] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[eq494-2] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[eq494-3] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[eq494-4] PASSED [ 81%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_silence_sits_on_the_floor[eq494-5] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[1973-2] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[1973-3] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[1973-4] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[1973-5] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[eq494-2] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[eq494-3] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[eq494-4] PASSED [ 82%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_slope_overload_then_ceiling[eq494-5] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[1973-2] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[1973-3] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[1973-4] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[1973-5] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[eq494-2] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[eq494-3] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[eq494-4] PASSED [ 83%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_release_time[eq494-5] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[1973-2] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[1973-3] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[1973-4] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[1973-5] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[eq494-2] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[eq494-3] PASSED [ 84%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[eq494-4] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_adapts_where_the_fixed_step_broke[eq494-5] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_sign_error_in_the_channel_does_not_desync[1973] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_sign_error_in_the_channel_does_not_desync[eq494] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_magnitude_error_in_the_channel_desyncs_until_a_limit[1973] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_magnitude_error_in_the_channel_desyncs_until_a_limit[eq494] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestJayantInQ::test_break_1973_table_hides_errors_among_its_equal_inner_levels PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[mulaw-2] PASSED [ 85%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[mulaw-3] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[mulaw-4] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[mulaw-5] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[alaw-2] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[alaw-3] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[alaw-4] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[alaw-5] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[uniform-2] PASSED [ 86%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[uniform-3] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[uniform-4] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[uniform-5] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayant1973-2] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayant1973-3] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayant1973-4] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayant1973-5] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayanteq494-2] PASSED [ 87%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayanteq494-3] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayanteq494-4] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_decoder_reproduces_encoder_from_codes_only[jayanteq494-5] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[mulaw-2] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[mulaw-3] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[mulaw-4] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[mulaw-5] PASSED [ 88%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[alaw-2] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[alaw-3] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[alaw-4] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[alaw-5] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[uniform-2] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[uniform-3] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[uniform-4] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[uniform-5] PASSED [ 89%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayant1973-2] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayant1973-3] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayant1973-4] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayant1973-5] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayanteq494-2] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayanteq494-3] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayanteq494-4] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_parameter_is_detected[jayanteq494-5] PASSED [ 90%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_break_wrong_decoder_predictor_is_detected PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[1973-2] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[1973-3] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[1973-4] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[1973-5] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[eq494-2] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[eq494-3] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[eq494-4] PASSED [ 91%]
+scripts/tests/test_quantizers.py::TestEncodeDecode::test_jayant_table_survives_the_code_file[eq494-5] PASSED [ 92%]
+scripts/tests/test_quantizers.py::TestCommandLine::test_break_wrong_parameter_flag_is_refused[jayant---qparam-value0-takes --multipliers, not --qparam] PASSED [ 92%]
+scripts/tests/test_quantizers.py::TestCommandLine::test_break_wrong_parameter_flag_is_refused[mulaw---multipliers-value1-takes --qparam, not --multipliers] PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_db[backward] PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_db[quantizers] PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_pooled_and_mean_by_hand_backward PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_reference_named_tables PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_exponent_table_applies_only_where_the_count_fits PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[1974] PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[eq494] PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[eq494:] PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[exp:2.0] PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[table:1,2] PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_1973_has_no_table_outside_2_to_5_bits PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_runs_every_valid_combination_once_per_file PASSED [ 93%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_impossible_combinations_are_recorded_not_dropped_silently PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_reference_every_row_equals_a_direct_encode_and_decode PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_reference_summary_is_pooled_from_the_rows_and_sorted PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_run_record_holds_the_settings_and_source_hashes PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_no_code_files_are_left_behind PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_rerun_of_a_finished_sweep_computes_nothing PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_interrupted_sweep_continues_with_the_missing_rows_only PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_same_out_with_different_settings PASSED [ 94%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_csv_without_its_run_record PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_jayant_with_qparam PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_every_window_too_short PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_data_dir_without_n_files_and_seed PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_runs_every_candidate_once_per_file PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_every_row_equals_a_direct_encode_and_decode PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_candidate_parameters_are_the_ones_named PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_break_step_outside_the_gru_conditioning_range_is_flagged PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_summary_is_pooled_and_best_first_within_each_group PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_rerun_of_a_finished_sweep_computes_nothing PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersFixedPredictor::test_one_predictor_per_key_and_rows_match_direct_runs PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersFixedPredictor::test_break_coefficient_file_changed_between_runs PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_both_predictor_groups PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_incomplete_backward_group PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_key_not_in_the_coefficient_file PASSED [ 96%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_coefficient_file_missing PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_nothing_to_sweep PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_candidate_the_law_refuses PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_exponent_table_fits_no_bit_depth PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_candidate_listed_twice PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_jobs_below_one[backward] PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_jobs_below_one[quantizers] PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[0-backward] PASSED [ 97%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[0-quantizers] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[-1-backward] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_n_files_below_one[-1-quantizers] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_data_dir_is_test_clean_or_a_link_to_it[backward] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_data_dir_is_test_clean_or_a_link_to_it[quantizers] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_file_list_holds_a_test_clean_file[backward] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_file_list_holds_a_test_clean_file[quantizers] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_grid_value_listed_twice[--order] PASSED [ 98%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_grid_value_listed_twice[--frame] PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_grid_value_listed_twice[--window] PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_grid_value_listed_twice[--wncf] PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_quantizer_the_law_refuses PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_backward_sweep_combination_the_predictor_refuses PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_quantizer_sweep_backward_settings_the_predictor_refuses PASSED [ 99%]
+scripts/tests/test_sweeps.py::TestRefusalsAdded2026_11_25::test_break_quantizer_sweep_coefficient_file_under_test_clean PASSED [ 99%]
+scripts/tests/test_sweeps.py::test_same_data_dir_n_files_and_seed_give_the_same_files_in_all_three_scripts PASSED [100%]
+
+=================================== FAILURES ===================================
+___ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[2-mulaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699e5e690>
+name = 'mulaw', bits = 2
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+____ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[2-alaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cb1550>
+name = 'alaw', bits = 2
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+__ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[2-uniform] ___
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cb1a50>
+name = 'uniform', bits = 2
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+___ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[3-mulaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699f02a80>
+name = 'mulaw', bits = 3
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+____ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[3-alaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699f02b70>
+name = 'alaw', bits = 3
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+__ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[3-uniform] ___
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cef150>
+name = 'uniform', bits = 3
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+___ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[4-mulaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cef310>
+name = 'mulaw', bits = 4
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+____ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[4-alaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699f1f6c0>
+name = 'alaw', bits = 4
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+__ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[4-uniform] ___
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699efdfd0>
+name = 'uniform', bits = 4
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+___ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[5-mulaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699efe150>
+name = 'mulaw', bits = 5
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+____ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[5-alaw] ____
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cfdf40>
+name = 'alaw', bits = 5
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+__ TestGruSettings.test_break_gru_has_no_v_for_the_fixed_laws_yet[5-uniform] ___
+
+self = <test_codec_settings.TestGruSettings object at 0x71e699cfdff0>
+name = 'uniform', bits = 5
+
+    @pytest.mark.parametrize("name", ("mulaw", "alaw", "uniform"))
+    @pytest.mark.parametrize("bits", cs.BITS)
+    def test_break_gru_has_no_v_for_the_fixed_laws_yet(self, name, bits):
+        """No V is chosen for the GRU until it is swept with trained weights.
+        Asking for one is refused; it does not fall back to another predictor's V.
+        When a V is chosen, this test is the one to replace."""
+>       with pytest.raises(ValueError, match="no V chosen yet for predictor 'gru'"):
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       Failed: DID NOT RAISE ValueError
+
+scripts/tests/test_codec_settings.py:99: Failed
+=========================== short test summary info ============================
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-mulaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-alaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[2-uniform]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-mulaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-alaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[3-uniform]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-mulaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-alaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[4-uniform]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-mulaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-alaw]
+FAILED scripts/tests/test_codec_settings.py::TestGruSettings::test_break_gru_has_no_v_for_the_fixed_laws_yet[5-uniform]
+================== 12 failed, 762 passed in 67.15s (0:01:07) ===================

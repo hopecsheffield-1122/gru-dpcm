@@ -1,0 +1,11 @@
+PASS  test_windowed_linear_predictor
+PASS  test_stateful_one_pole
+PASS  test_windowed_finite_difference
+PASS  test_stateful_finite_difference
+PASS  test_matches_coder_windowed
+PASS  test_matches_coder_stateful
+PASS  test_backward_coefficients
+PASS  test_fixed_coefficients_order
+PASS  test_summary_short_and_zero
+PASS  test_output_stem
+10 of 10 passed

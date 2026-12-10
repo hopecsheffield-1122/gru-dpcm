@@ -1,0 +1,76 @@
+1 predictor(s) x 16 settings x 100 files = 1600 runs; 0 already in results/eval/iter1_dev100.csv, 1600 to do
+  32/1600  0.3 min elapsed, about 15.4 min left (wall clock time)
+  64/1600  0.5 min elapsed, about 13.2 min left (wall clock time)
+  96/1600  0.7 min elapsed, about 11.6 min left (wall clock time)
+  128/1600  1.0 min elapsed, about 11.6 min left (wall clock time)
+  160/1600  1.2 min elapsed, about 11.1 min left (wall clock time)
+  192/1600  1.4 min elapsed, about 10.6 min left (wall clock time)
+  224/1600  1.7 min elapsed, about 10.3 min left (wall clock time)
+  256/1600  1.9 min elapsed, about 10.1 min left (wall clock time)
+  288/1600  2.1 min elapsed, about 9.7 min left (wall clock time)
+  320/1600  2.4 min elapsed, about 9.4 min left (wall clock time)
+  352/1600  2.6 min elapsed, about 9.3 min left (wall clock time)
+  384/1600  2.8 min elapsed, about 9.0 min left (wall clock time)
+  416/1600  3.0 min elapsed, about 8.6 min left (wall clock time)
+  448/1600  3.3 min elapsed, about 8.6 min left (wall clock time)
+  480/1600  3.5 min elapsed, about 8.2 min left (wall clock time)
+  512/1600  3.7 min elapsed, about 8.0 min left (wall clock time)
+  544/1600  4.0 min elapsed, about 7.7 min left (wall clock time)
+  576/1600  4.2 min elapsed, about 7.5 min left (wall clock time)
+  608/1600  4.4 min elapsed, about 7.3 min left (wall clock time)
+  640/1600  4.7 min elapsed, about 7.0 min left (wall clock time)
+  672/1600  4.9 min elapsed, about 6.8 min left (wall clock time)
+  704/1600  5.1 min elapsed, about 6.5 min left (wall clock time)
+  736/1600  5.4 min elapsed, about 6.3 min left (wall clock time)
+  768/1600  5.6 min elapsed, about 6.1 min left (wall clock time)
+  800/1600  5.8 min elapsed, about 5.8 min left (wall clock time)
+  832/1600  6.1 min elapsed, about 5.6 min left (wall clock time)
+  864/1600  6.3 min elapsed, about 5.4 min left (wall clock time)
+  896/1600  6.5 min elapsed, about 5.1 min left (wall clock time)
+  928/1600  6.7 min elapsed, about 4.9 min left (wall clock time)
+  960/1600  7.0 min elapsed, about 4.7 min left (wall clock time)
+  992/1600  7.2 min elapsed, about 4.4 min left (wall clock time)
+  1024/1600  7.4 min elapsed, about 4.2 min left (wall clock time)
+  1056/1600  7.7 min elapsed, about 4.0 min left (wall clock time)
+  1088/1600  7.9 min elapsed, about 3.7 min left (wall clock time)
+  1120/1600  8.1 min elapsed, about 3.5 min left (wall clock time)
+  1152/1600  8.3 min elapsed, about 3.2 min left (wall clock time)
+  1184/1600  8.6 min elapsed, about 3.0 min left (wall clock time)
+  1216/1600  8.8 min elapsed, about 2.8 min left (wall clock time)
+  1248/1600  9.0 min elapsed, about 2.6 min left (wall clock time)
+  1280/1600  9.2 min elapsed, about 2.3 min left (wall clock time)
+  1312/1600  9.5 min elapsed, about 2.1 min left (wall clock time)
+  1344/1600  9.7 min elapsed, about 1.8 min left (wall clock time)
+  1376/1600  9.9 min elapsed, about 1.6 min left (wall clock time)
+  1408/1600  10.1 min elapsed, about 1.4 min left (wall clock time)
+  1440/1600  10.4 min elapsed, about 1.2 min left (wall clock time)
+  1472/1600  10.7 min elapsed, about 0.9 min left (wall clock time)
+  1504/1600  10.8 min elapsed, about 0.7 min left (wall clock time)
+  1536/1600  11.1 min elapsed, about 0.5 min left (wall clock time)
+  1568/1600  11.3 min elapsed, about 0.2 min left (wall clock time)
+  1600/1600  11.6 min elapsed, about 0.0 min left (wall clock time)
+
+completed. 1600/1600 rows in results/eval/iter1_dev100.csv
+summary: results/eval/iter1_dev100_summary.csv
+run record: results/eval/iter1_dev100_run.json
+
+segments are 128 samples; a segment is left out below RMS 0.000707; 'at cmp' counts those below 0.001
+predictor                          quantizer bits files pooled SNR  mean SNR  min SNR <0 dB  pooled G  SEGSNR left out  at cmp cond ok    g max
+stateful_iter1_h48_norm_a099           mulaw    2   100      11.25     11.10     4.76     0      9.72    7.05     2556    4132    True   0.6251
+stateful_iter1_h48_norm_a099           mulaw    3   100      18.34     18.58    12.76     0     11.53   14.65     2556    4132    True   0.7465
+stateful_iter1_h48_norm_a099           mulaw    4   100      25.16     25.31    19.20     0     12.32   19.82     2556    4132    True   0.7467
+stateful_iter1_h48_norm_a099           mulaw    5   100      31.62     31.84    25.59     0     12.62   26.49     2556    4132    True   0.7474
+stateful_iter1_h48_norm_a099            alaw    2   100      11.58     11.51     5.28     0      9.79    6.89     2556    4132    True   0.6184
+stateful_iter1_h48_norm_a099            alaw    3   100      18.76     18.96    12.95     0     11.62   13.59     2556    4132    True   0.7454
+stateful_iter1_h48_norm_a099            alaw    4   100      24.95     24.75    16.90     0     12.31   17.29     2556    4132    True   0.7477
+stateful_iter1_h48_norm_a099            alaw    5   100      31.41     31.24    23.34     0     12.60   23.81     2556    4132    True   0.7469
+stateful_iter1_h48_norm_a099         uniform    2   100       6.01      5.29    -5.97     6      9.49   -3.67     2556    4132    True   0.7084
+stateful_iter1_h48_norm_a099         uniform    3   100       9.90      9.18    -2.24     2     10.65    0.31     2556    4132    True   0.7305
+stateful_iter1_h48_norm_a099         uniform    4   100      16.44     15.70     4.21     0     11.72    6.98     2556    4132    True   0.7345
+stateful_iter1_h48_norm_a099         uniform    5   100      19.27     18.53     6.92     0     12.06    9.77     2556    4132    True   0.7461
+stateful_iter1_h48_norm_a099          jayant    2   100      17.30     17.90     9.64     0     10.88   18.27     2556    4132    True   0.7270
+stateful_iter1_h48_norm_a099          jayant    3   100      22.26     23.14    13.69     0     11.97   24.27     2556    4132    True   0.7455
+stateful_iter1_h48_norm_a099          jayant    4   100      26.67     27.70    17.69     0     12.41   29.01     2556    4132    True   0.7489
+stateful_iter1_h48_norm_a099          jayant    5   100      30.60     31.79    21.26     0     12.57   33.59     2556    4132    True   0.7479
+SEGSNR column: mean of the per-file values (mean_segsnr_db in the summary).
+g max: the largest level of a gain-normalized model over the files (ceiling 1); empty for other predictors.

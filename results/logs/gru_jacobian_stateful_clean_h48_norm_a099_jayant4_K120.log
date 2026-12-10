@@ -1,0 +1,14 @@
+results/gru/stateful_clean_h48_norm_a099/best.pt: stateful, hidden 48, zoneout 0.05, gain normalization {'alpha': 0.99, 'floor': 0.000707, 'ceiling': 1.0}
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: 16720 samples at 8000 Hz; jayant 4 bits, qparam [0.8461316519840163, 0.9183947693681647, 1.0480788673711594, 1.2169633733070295, 1.4110423705988564, 1.6212931478277641, 1.8421868935248897, 2.0703197361929657]
+encode: 1.0 s (wall clock time); prediction check 1.12e-14 of RMS; K = 120
+positions: 829, active: 595
+active positions with all taps exactly zero: 0 (left out of the tap lines below)
+offset RMS / xe RMS:            0.1659   (0 for a linear predictor)
+step sensitivity d xe / d log2(step), RMS: 7.974e-04; RMS / xe RMS: 8.003e-03
+tap spread (RMS distance of the taps from their mean / norm of the mean): 0.7336   (0 for a fixed predictor)
+gain-normalized model: the taps above and below are with the level held. Energy of (through-level taps - taps) / energy of the taps, median over positions: 3.239e-05
+offset RMS / xe RMS with the through-level taps: 0.0700   (pulled toward 0 by the level route; not a measure of linearity, file header)
+lag holding 99% of the tap energy WITHIN the 120 lags: median 35, 95th percentile 96
+share of tap energy in the last 20 lags (101 to 120): median 3.49e-04, largest 3.32e-01   (small = 120 lags are enough)
+wrote results/gru_jacobian/stateful_clean_h48_norm_a099/84-121123-0000_jayant4_K120.npz
+wrote results/gru_jacobian/stateful_clean_h48_norm_a099/84-121123-0000_jayant4_K120_run.json

@@ -1,0 +1,7 @@
+windowed, dirty history, hidden 80: 21441 weights; 256 training files, 25987482 samples, 25987482 examples per epoch, about 340 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+
+timing: 30 updates, 0.144 s per update (the first updates include start-up), 3.8 s to read 128 files
+one epoch over 256 files: about 340 updates, about 0.01 h of updates, file reading not included
+one validation pass over 2703 files: 627.9 s (loss 0.00398014)
+
+timing run. 30 updates, 0 checks. Record: results/gru/timing_parallel10c_windowed_dirty_h80/_run.json

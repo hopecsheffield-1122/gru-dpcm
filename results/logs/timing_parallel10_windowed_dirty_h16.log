@@ -1,0 +1,3 @@
+windowed, dirty history, hidden 16: 1217 weights; 256 training files, 25987482 samples, 25987482 examples per epoch, about 340 updates per epoch; 2703 validation files, 155168989 samples x 16 settings
+/usr/lib/python3.14/multiprocessing/resource_tracker.py:396: UserWarning: resource_tracker: There appear to be 4 leaked semaphore objects to clean up at shutdown: {'/mp-8wdx0ahh', '/mp-v8xrq3gz', '/mp-cfbtutza', '/mp-dvi98vcv'}
+  warnings.warn(

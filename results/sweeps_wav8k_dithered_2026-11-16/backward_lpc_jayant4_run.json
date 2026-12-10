@@ -1,0 +1,75 @@
+{
+ "command": "scripts/src/sweep_backward_lpc.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/backward_lpc_jayant4.csv --quantizer jayant --bits 4 --multipliers 0.9 0.9 0.9 0.9 1.2 1.6 2.0 2.4 --order 4 10 16 --frame 20 40 80 160 --window 120 160 240 --wncf 1 1.0001 1.00390625 --jobs 8",
+ "settings": {
+  "quantizer": "jayant",
+  "bits": 4,
+  "qparam": [
+   0.9,
+   0.9,
+   0.9,
+   0.9,
+   1.2,
+   1.6,
+   2.0,
+   2.4
+  ],
+  "order": [
+   4,
+   10,
+   16
+  ],
+  "frame": [
+   20,
+   40,
+   80,
+   160
+  ],
+  "window": [
+   120,
+   160,
+   240
+  ],
+  "wncf": [
+   1.0,
+   1.0001,
+   1.00390625
+  ],
+  "files": [
+   "data/wav8k/dev-clean/1272/141231/1272-141231-0004.wav",
+   "data/wav8k/dev-clean/1462/170142/1462-170142-0009.wav",
+   "data/wav8k/dev-clean/1673/143397/1673-143397-0014.wav",
+   "data/wav8k/dev-clean/2035/147960/2035-147960-0006.wav",
+   "data/wav8k/dev-clean/2277/149897/2277-149897-0018.wav",
+   "data/wav8k/dev-clean/2428/83699/2428-83699-0025.wav",
+   "data/wav8k/dev-clean/3752/4943/3752-4943-0007.wav",
+   "data/wav8k/dev-clean/3752/4943/3752-4943-0022.wav",
+   "data/wav8k/dev-clean/3853/163249/3853-163249-0017.wav",
+   "data/wav8k/dev-clean/422/122949/422-122949-0004.wav",
+   "data/wav8k/dev-clean/5536/43359/5536-43359-0013.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0021.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0024.wav",
+   "data/wav8k/dev-clean/5895/34615/5895-34615-0004.wav",
+   "data/wav8k/dev-clean/6295/64301/6295-64301-0024.wav",
+   "data/wav8k/dev-clean/6345/93306/6345-93306-0011.wav",
+   "data/wav8k/dev-clean/777/126732/777-126732-0007.wav",
+   "data/wav8k/dev-clean/7976/105575/7976-105575-0029.wav",
+   "data/wav8k/dev-clean/8297/275154/8297-275154-0019.wav",
+   "data/wav8k/dev-clean/84/121550/84-121550-0007.wav"
+  ],
+  "source_sha256": {
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "sweep_backward_lpc.py": "b5ed658e3ba0569ec4868433858458b731142c44280cb366a07cf83e611774bb"
+  }
+ },
+ "data_dir": "data/wav8k/dev-clean",
+ "file_list": null,
+ "n_files": 20,
+ "seed": 0,
+ "combinations_skipped_window_too_short": [],
+ "started_utc": "2026-11-24T00:51:56Z",
+ "ended_utc": "2026-11-24T00:52:57Z",
+ "reason_ended": "completed",
+ "rows_written": 2160
+}

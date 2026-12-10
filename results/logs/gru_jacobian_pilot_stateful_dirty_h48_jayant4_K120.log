@@ -1,0 +1,12 @@
+results/gru/pilot_stateful_dirty_h48/best.pt: stateful, hidden 48, zoneout 0.05
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: 16720 samples at 8000 Hz; jayant 4 bits, qparam [0.8461316519840163, 0.9183947693681647, 1.0480788673711594, 1.2169633733070295, 1.4110423705988564, 1.6212931478277641, 1.8421868935248897, 2.0703197361929657]
+encode: 0.6 s (wall clock time); prediction check 1.10e-14 of RMS; K = 120
+positions: 829, active: 595
+active positions with all taps exactly zero: 0 (left out of the tap lines below)
+offset RMS / xe RMS:            0.0866   (0 for a linear predictor)
+step sensitivity d xe / d log2(step), RMS: 9.422e-04
+tap spread (RMS distance of the taps from their mean / norm of the mean): 0.5842   (0 for a fixed predictor)
+lag holding 99% of the tap energy WITHIN the 120 lags: median 9, 95th percentile 64
+share of tap energy in the last 20 lags (101 to 120): median 1.27e-05, largest 1.22e-02   (small = 120 lags are enough)
+wrote results/gru_jacobian/pilot_stateful_dirty_h48/84-121123-0000_jayant4_K120.npz
+wrote results/gru_jacobian/pilot_stateful_dirty_h48/84-121123-0000_jayant4_K120_run.json

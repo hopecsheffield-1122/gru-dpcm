@@ -1,0 +1,50 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hope/speech_final/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hope/speech_final
+plugins: platformdirs-4.14.8
+collecting ... collected 41 items
+
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_db[backward] PASSED [  2%]
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_db[quantizers] PASSED [  4%]
+scripts/tests/test_sweeps.py::TestDbAndPooling::test_reference_pooled_and_mean_by_hand_backward PASSED [  7%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_reference_named_tables PASSED [  9%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_exponent_table_applies_only_where_the_count_fits PASSED [ 12%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[1974] PASSED [ 14%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[eq494] PASSED [ 17%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[eq494:] PASSED [ 19%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[exp:2.0] PASSED [ 21%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_unknown_candidate_form[table:1,2] PASSED [ 24%]
+scripts/tests/test_sweeps.py::TestJayantCandidates::test_break_1973_has_no_table_outside_2_to_5_bits PASSED [ 26%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_runs_every_valid_combination_once_per_file PASSED [ 29%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_impossible_combinations_are_recorded_not_dropped_silently PASSED [ 31%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_reference_every_row_equals_a_direct_encode_and_decode PASSED [ 34%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_reference_summary_is_pooled_from_the_rows_and_sorted PASSED [ 36%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_run_record_holds_the_settings_and_source_hashes PASSED [ 39%]
+scripts/tests/test_sweeps.py::TestSweepBackward::test_no_code_files_are_left_behind PASSED [ 41%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_rerun_of_a_finished_sweep_computes_nothing PASSED [ 43%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_interrupted_sweep_continues_with_the_missing_rows_only PASSED [ 46%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_same_out_with_different_settings PASSED [ 48%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_csv_without_its_run_record PASSED [ 51%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_jayant_with_qparam PASSED [ 53%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_every_window_too_short PASSED [ 56%]
+scripts/tests/test_sweeps.py::TestSweepBackwardResumeAndRefusals::test_break_data_dir_without_n_files_and_seed PASSED [ 58%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_runs_every_candidate_once_per_file PASSED [ 60%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_every_row_equals_a_direct_encode_and_decode PASSED [ 63%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_candidate_parameters_are_the_ones_named PASSED [ 65%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_break_step_outside_the_gru_conditioning_range_is_flagged PASSED [ 68%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_reference_summary_is_pooled_and_best_first_within_each_group PASSED [ 70%]
+scripts/tests/test_sweeps.py::TestSweepQuantizers::test_rerun_of_a_finished_sweep_computes_nothing PASSED [ 73%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersFixedPredictor::test_one_predictor_per_key_and_rows_match_direct_runs PASSED [ 75%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersFixedPredictor::test_break_coefficient_file_changed_between_runs PASSED [ 78%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_both_predictor_groups PASSED [ 80%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_incomplete_backward_group PASSED [ 82%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_key_not_in_the_coefficient_file PASSED [ 85%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_coefficient_file_missing PASSED [ 87%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_nothing_to_sweep PASSED [ 90%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_candidate_the_law_refuses PASSED [ 92%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_exponent_table_fits_no_bit_depth PASSED [ 95%]
+scripts/tests/test_sweeps.py::TestSweepQuantizersRefusals::test_break_candidate_listed_twice PASSED [ 97%]
+scripts/tests/test_sweeps.py::test_same_data_dir_n_files_and_seed_give_the_same_files_in_all_three_scripts PASSED [100%]
+
+============================= 41 passed in 14.66s ==============================

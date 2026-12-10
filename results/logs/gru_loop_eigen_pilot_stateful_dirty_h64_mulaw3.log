@@ -1,0 +1,17 @@
+results/gru/pilot_stateful_dirty_h64/best.pt: stateful, hidden 64, zoneout 0.05
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: 16720 samples at 8000 Hz; mulaw 3 bits, qparam 0.4
+bit depth R = 3. A sum above R: no coder at R bits per sample can hold the loop. A sum below R: some coder can; that is not a statement about this quantizer.
+1. Silent fixed point ([NE] Theorem 3)
+   settled after 2114 steps; prediction at silence 6.715e-04
+   largest |eigenvalue| with the input held (A_h): 0.9899
+   largest |eigenvalue| of the loop (M): 0.9929; eigenvalues with |eta| >= 1: 0; bits needed: 0.000
+2. Along the file, on the clean signal, constant step: Jacobian frozen at each position. BEYOND what [TM] and [NE] prove.
+   positions: 829, active: 595
+   active positions with an eigenvalue |eta| >= 1: 276 (46.4%)
+   bits needed: median 0.000, 95th percentile 0.168, largest 0.722
+   active positions where bits needed exceeds R = 3: 0 (0.0%)
+   largest |eigenvalue| of the loop: median 0.9986, largest 1.3479
+   largest |eigenvalue| with the input held (A_h): median 0.9974, largest 1.2674
+3. Fixed LPC, order 10 (control): largest |root| 0.8341; roots with |z| >= 1: 0; bits needed: 0.000
+wrote results/gru_loop_eigen/pilot_stateful_dirty_h64/84-121123-0000_mulaw3.npz
+wrote results/gru_loop_eigen/pilot_stateful_dirty_h64/84-121123-0000_mulaw3_run.json

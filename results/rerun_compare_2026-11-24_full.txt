@@ -1,0 +1,196 @@
+rerun after resampling, started 2026-11-24 11:03:45
+earlier results: results/fixed_lpc_wav8k_dithered_2026-11-16 and results/sweeps_wav8k_dithered_2026-11-16
+
+results/fixed_lpc/fixed_lpc_train_joined.npz is already there from the recorded command; not run again
+FIT fixed_lpc_train_joined
+         key  largest coefficient change  gain before (dB)  gain after (dB)
+     order_1                   3.618e-08            5.4437           5.4437
+     order_2                   1.870e-07            5.7950           5.7950
+     order_3                   2.550e-07            5.7951           5.7951
+     order_4                   3.052e-07            5.8764           5.8764
+     order_8                   3.663e-07            5.9470           5.9470
+    order_10                   4.039e-07            5.9929           5.9929
+    order_16                   5.682e-07            6.1235           6.1235
+    order_32                   4.397e-06            6.3924           6.3924
+    order_50                   4.693e-05            6.6069           6.6069
+
+results/sweeps/backward_lpc_jayant4.csv is already there from the recorded command and completed; not run again
+SWEEP backward_lpc_jayant4
+  source files changed since the earlier run: none
+  rows: 108 before, 108 after, 108 in both
+  largest change in pooled_snr_db  +0.1256 dB at {'order': '10', 'frame': '80', 'window': '160', 'wncf': '1.0001'}
+  largest change in mean_snr_db    -0.1943 dB at {'order': '10', 'frame': '160', 'window': '160', 'wncf': '1.0001'}
+  largest change in min_snr_db     +0.2382 dB at {'order': '10', 'frame': '80', 'window': '160', 'wncf': '1.0001'}
+  BEST ROW CHANGED {}: before {'order': '16', 'frame': '20', 'window': '120', 'wncf': '1.00390625'} 23.260 dB, after {'order': '16', 'frame': '20', 'window': '120', 'wncf': '1.0001'} 23.257 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 108 of 108 row(s) unchanged
+
+results/sweeps/backward_lpc_jayant4_b.csv is already there from the recorded command and completed; not run again
+SWEEP backward_lpc_jayant4_b
+  source files changed since the earlier run: none
+  rows: 135 before, 135 after, 135 in both
+  largest change in pooled_snr_db  -0.1843 dB at {'order': '16', 'frame': '20', 'window': '40', 'wncf': '1.0'}
+  largest change in mean_snr_db    -0.1694 dB at {'order': '32', 'frame': '20', 'window': '60', 'wncf': '1.0001'}
+  largest change in min_snr_db     -0.6740 dB at {'order': '32', 'frame': '5', 'window': '40', 'wncf': '1.0'}
+  BEST ROW CHANGED {}: before {'order': '50', 'frame': '5', 'window': '120', 'wncf': '1.0001'} 24.651 dB, after {'order': '50', 'frame': '5', 'window': '120', 'wncf': '1.0'} 24.571 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 135 of 135 row(s) unchanged
+
+results/sweeps/backward_lpc_jayant4_c.csv is already there from the recorded command and completed; not run again
+SWEEP backward_lpc_jayant4_c
+  source files changed since the earlier run: none
+  rows: 72 before, 72 after, 72 in both
+  largest change in pooled_snr_db  +0.2149 dB at {'order': '64', 'frame': '20', 'window': '120', 'wncf': '1.0'}
+  largest change in mean_snr_db    +0.2146 dB at {'order': '64', 'frame': '20', 'window': '160', 'wncf': '1.0001'}
+  largest change in min_snr_db     +0.5364 dB at {'order': '100', 'frame': '20', 'window': '120', 'wncf': '1.0'}
+  BEST ROW CHANGED {}: before {'order': '80', 'frame': '5', 'window': '160', 'wncf': '1.0001'} 24.879 dB, after {'order': '100', 'frame': '5', 'window': '160', 'wncf': '1.0001'} 24.900 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 72 of 72 row(s) unchanged
+
+results/sweeps/quantizers_A.csv is already there from the recorded command and completed; not run again
+SWEEP quantizers_A
+  the earlier file has no column ['predictor']; rows matched on ['bits', 'quantizer', 'candidate']
+  source files changed since the earlier run: sweep_quantizers.py
+  rows: 100 before, 100 after, 100 in both
+  largest change in pooled_snr_db  -10.2762 dB at {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'}
+  largest change in mean_snr_db    -3.4242 dB at {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.1'}
+  largest change in min_snr_db     +12.8383 dB at {'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.2'}
+  BEST ROW CHANGED {'bits': '4', 'quantizer': 'uniform'}: before {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'} 18.456 dB, after {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.4'} 12.774 dB
+  best row by pooled SNR: 15 of 16 group(s) unchanged
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.1'}: before 20, after 19
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.2'}: before 8, after 7
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.2'}: before 6, after 9
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.4'}: before 1, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 15, after 13
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'mulaw', 'candidate': 'V=0.05'}: before 19, after 18
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'mulaw', 'candidate': 'V=0.2'}: before 1, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.1'}: before 10, after 12
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.2'}: before 1, after 0
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 2, after 0
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'mulaw', 'candidate': 'V=0.1'}: before 9, after 8
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'mulaw', 'candidate': 'V=0.2'}: before 1, after 0
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'alaw', 'candidate': 'V=0.05'}: before 18, after 15
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'alaw', 'candidate': 'V=0.1'}: before 7, after 5
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'alaw', 'candidate': 'V=0.2'}: before 1, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.025'}: before 20, after 19
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 13, after 14
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 2, after 3
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'mulaw', 'candidate': 'V=0.025'}: before 20, after 19
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'mulaw', 'candidate': 'V=0.1'}: before 5, after 4
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'alaw', 'candidate': 'V=0.05'}: before 14, after 12
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'alaw', 'candidate': 'V=0.1'}: before 4, after 6
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.025'}: before 19, after 20
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 14, after 12
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 3, after 6
+  files below 0 dB: 74 of 100 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/quantizers_order10.csv --order 10 --frame 20 --window 120 --wncf 1.0001 --bits 2 3 4 5 --mulaw-v 0.05 0.1 0.2 0.4 0.8 --alaw-v 0.05 0.1 0.2 0.4 0.8 --uniform-v 0.05 0.1 0.2 0.4 0.8 --jayant 1973 eq494:0.7 --jobs 8
+  finished in 51 s
+SWEEP quantizers_order10
+  the earlier file has no column ['predictor']; rows matched on ['bits', 'quantizer', 'candidate']
+  source files changed since the earlier run: sweep_quantizers.py
+  rows: 68 before, 68 after, 68 in both
+  largest change in pooled_snr_db  +15.3356 dB at {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.2'}
+  largest change in mean_snr_db    +2.8482 dB at {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.1'}
+  largest change in min_snr_db     +18.9616 dB at {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.2'}
+  BEST ROW CHANGED {'bits': '5', 'quantizer': 'uniform'}: before {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.4'} 18.666 dB, after {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.2'} 21.794 dB
+  best row by pooled SNR: 15 of 16 group(s) unchanged
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.1'}: before 14, after 15
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.2'}: before 3, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.8'}: before 3, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 8, after 6
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'uniform', 'candidate': 'V=0.4'}: before 11, after 10
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'mulaw', 'candidate': 'V=0.05'}: before 18, after 19
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.1'}: before 4, after 3
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 10, after 9
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 3, after 0
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.8'}: before 11, after 10
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'mulaw', 'candidate': 'V=0.2'}: before 1, after 0
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.05'}: before 10, after 11
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'mulaw', 'candidate': 'V=0.1'}: before 3, after 2
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'alaw', 'candidate': 'V=0.1'}: before 3, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.1'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.2'}: before 1, after 0
+  files below 0 dB: 50 of 68 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/sweeps/quantizers_A_100.csv --order 50 --frame 20 --window 120 --wncf 1.0001 --bits 2 3 4 5 --mulaw-v 0.3 0.4 0.5 0.6 0.8 --alaw-v 0.3 0.4 0.5 0.6 0.8 --uniform-v 0.15 0.2 0.25 0.3 0.4 --jayant 1973 eq494:0.6 eq494:0.7 eq494:0.8 --jobs 8
+  finished in 583 s
+SWEEP quantizers_A_100
+  the earlier file has no column ['predictor']; rows matched on ['bits', 'quantizer', 'candidate']
+  source files changed since the earlier run: sweep_quantizers.py
+  rows: 76 before, 76 after, 76 in both
+  largest change in pooled_snr_db  +12.2286 dB at {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.15'}
+  largest change in mean_snr_db    +0.6438 dB at {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.3'}
+  largest change in min_snr_db     +23.6236 dB at {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.15'}
+  BEST ROW CHANGED {'bits': '3', 'quantizer': 'uniform'}: before {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.2'} 12.048 dB, after {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.25'} 10.157 dB
+  BEST ROW CHANGED {'bits': '4', 'quantizer': 'uniform'}: before {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'} 17.975 dB, after {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.25'} 16.253 dB
+  BEST ROW CHANGED {'bits': '5', 'quantizer': 'jayant'}: before {'bits': '5', 'quantizer': 'jayant', 'candidate': 'eq494:0.6'} 30.815 dB, after {'bits': '5', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'} 30.877 dB
+  best row by pooled SNR: 13 of 16 group(s) unchanged
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.3'}: before 12, after 11
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.4'}: before 16, after 14
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.5'}: before 22, after 21
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.6'}: before 43, after 44
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'mulaw', 'candidate': 'V=0.8'}: before 79, after 82
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.3'}: before 10, after 6
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.6'}: before 34, after 31
+  FILES BELOW 0 dB CHANGED {'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.8'}: before 72, after 73
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.15'}: before 2, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '3', 'quantizer': 'uniform', 'candidate': 'V=0.2'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.15'}: before 2, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '4', 'quantizer': 'uniform', 'candidate': 'V=0.2'}: before 0, after 1
+  FILES BELOW 0 dB CHANGED {'bits': '5', 'quantizer': 'uniform', 'candidate': 'V=0.15'}: before 1, after 0
+  files below 0 dB: 63 of 76 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/sweeps/quantizers_fixed_100.csv --coefs results/fixed_lpc/fixed_lpc_train_joined.npz --key order_1 order_2 order_3 order_4 order_8 order_10 order_16 order_32 order_50 --bits 2 3 4 5 --mulaw-v 0.1 0.2 0.4 0.6 0.8 --alaw-v 0.1 0.2 0.4 0.6 0.8 --uniform-v 0.1 0.2 0.4 0.6 0.8 --jayant 1973 eq494:0.7 --jobs 8
+  finished in 1095 s
+SWEEP quantizers_fixed_100
+  source files changed since the earlier run: none
+  rows: 612 before, 612 after, 612 in both
+  largest change in pooled_snr_db  -0.1633 dB at {'predictor': 'order_32', 'bits': '3', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}
+  largest change in mean_snr_db    +0.3128 dB at {'predictor': 'order_32', 'bits': '2', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}
+  largest change in min_snr_db     +4.1891 dB at {'predictor': 'order_16', 'bits': '3', 'quantizer': 'mulaw', 'candidate': 'V=0.6'}
+  BEST ROW CHANGED {'predictor': 'order_10', 'bits': '3', 'quantizer': 'alaw'}: before {'predictor': 'order_10', 'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.6'} 12.150 dB, after {'predictor': 'order_10', 'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.4'} 12.141 dB
+  best row by pooled SNR: 143 of 144 group(s) unchanged
+  FILES BELOW 0 dB CHANGED {'predictor': 'order_50', 'bits': '2', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}: before 22, after 23
+  FILES BELOW 0 dB CHANGED {'predictor': 'order_50', 'bits': '3', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}: before 1, after 2
+  files below 0 dB: 610 of 612 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/sweeps/quantizers_fixed_order10_100.csv --coefs results/fixed_lpc/fixed_lpc_train_joined.npz --key order_10 --bits 2 3 4 5 --mulaw-v 0.15 0.2 0.3 0.6 0.8 1.0 1.2 1.6 --alaw-v 0.15 0.2 0.3 0.6 0.8 1.0 1.2 1.6 --uniform-v 0.05 0.075 0.1 0.15 0.2 0.3 0.4 --jobs 8
+  finished in 168 s
+SWEEP quantizers_fixed_order10_100
+  source files changed since the earlier run: none
+  rows: 92 before, 92 after, 92 in both
+  largest change in pooled_snr_db  -0.0114 dB at {'predictor': 'order_10', 'bits': '3', 'quantizer': 'alaw', 'candidate': 'V=0.6'}
+  largest change in mean_snr_db    +0.0087 dB at {'predictor': 'order_10', 'bits': '3', 'quantizer': 'mulaw', 'candidate': 'V=0.3'}
+  largest change in min_snr_db     -0.2398 dB at {'predictor': 'order_10', 'bits': '2', 'quantizer': 'alaw', 'candidate': 'V=0.3'}
+  best row by pooled SNR: 12 of 12 group(s) unchanged
+  files below 0 dB: 92 of 92 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/sweeps/quantizers_backward_order3_100.csv --order 3 --frame 20 --window 120 --wncf 1.0001 --bits 2 3 4 5 --jayant 1973 eq494:0.7 --jobs 8
+  finished in 18 s
+SWEEP quantizers_backward_order3_100
+  source files changed since the earlier run: none
+  rows: 8 before, 8 after, 8 in both
+  largest change in pooled_snr_db  -0.0276 dB at {'predictor': 'backward', 'bits': '2', 'quantizer': 'jayant', 'candidate': '1973'}
+  largest change in mean_snr_db    +0.0308 dB at {'predictor': 'backward', 'bits': '3', 'quantizer': 'jayant', 'candidate': '1973'}
+  largest change in min_snr_db     -0.0817 dB at {'predictor': 'backward', 'bits': '3', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}
+  best row by pooled SNR: 4 of 4 group(s) unchanged
+  files below 0 dB: 8 of 8 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/sweeps/quantizers_backward_order10_100.csv --order 10 --frame 20 --window 120 --wncf 1.0001 --bits 2 3 4 5 --jayant 1973 eq494:0.7 --jobs 8
+  finished in 24 s
+SWEEP quantizers_backward_order10_100
+  source files changed since the earlier run: none
+  rows: 8 before, 8 after, 8 in both
+  largest change in pooled_snr_db  -0.0510 dB at {'predictor': 'backward', 'bits': '5', 'quantizer': 'jayant', 'candidate': 'eq494:0.7'}
+  largest change in mean_snr_db    -0.0855 dB at {'predictor': 'backward', 'bits': '2', 'quantizer': 'jayant', 'candidate': '1973'}
+  largest change in min_snr_db     +0.2595 dB at {'predictor': 'backward', 'bits': '4', 'quantizer': 'jayant', 'candidate': '1973'}
+  best row by pooled SNR: 4 of 4 group(s) unchanged
+  files below 0 dB: 8 of 8 row(s) unchanged
+
+finished 2026-11-24 11:36:04
+68 ranking or below-0-dB count(s) changed across 10 sweeps
+report: results/rerun_compare_2026-11-24_full.txt

@@ -1,0 +1,53 @@
+{
+ "written": "2026-11-26 10:06:46",
+ "model": "results/gru/pilot_stateful_dirty_h80/best.pt",
+ "model_sha256": "08795e52f14f67c4f1783bcfda42ff5586952edd93c5260f31aa6721027ebf10",
+ "config": {
+  "variant": "stateful",
+  "hidden": 80,
+  "zoneout": 0.05
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 2,
+ "qparam": [
+  0.8,
+  1.6
+ ],
+ "hop": 20,
+ "fixed": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "active_rms": 0.000707,
+ "settle_tol": 1e-12,
+ "settle_max": 200000,
+ "torch": "2.13.0+cpu",
+ "encode_seconds_wall_clock": 2.2,
+ "state_check": 8.881784197001252e-16,
+ "linearized_on": "the coder's reconstruction and steps",
+ "fixed_point": {
+  "silent_step": 3.0517578125e-05,
+  "settled": true,
+  "settle_steps": 2429,
+  "settle_last_moved": 9.951761636983747e-13,
+  "prediction_at_silence": -0.0014504811483238636
+ },
+ "summary": [
+  "bit depth R = 2. A sum above R: no coder at R bits per sample can hold the loop. A sum below R: some coder can; that is not a statement about this quantizer.",
+  "1. Silent fixed point ([NE] Theorem 3)",
+  "   settled after 2429 steps; prediction at silence -1.450e-03",
+  "   largest |eigenvalue| with the input held (A_h): 0.9907",
+  "   largest |eigenvalue| of the loop (M): 0.9912; eigenvalues with |eta| >= 1: 0; bits needed: 0.000",
+  "2. Along the file, on the coder's reconstruction and steps: Jacobian frozen at each position. BEYOND what [TM] and [NE] prove.",
+  "   positions: 829, active: 595",
+  "   active positions with an eigenvalue |eta| >= 1: 296 (49.7%)",
+  "   bits needed: median 0.000, 95th percentile 0.136, largest 0.625",
+  "   active positions where bits needed exceeds R = 2: 0 (0.0%)",
+  "   largest |eigenvalue| of the loop: median 0.9996, largest 1.2395",
+  "   largest |eigenvalue| with the input held (A_h): median 0.9987, largest 1.0489",
+  "3. Fixed LPC, order 10 (control): largest |root| 0.8341; roots with |z| >= 1: 0; bits needed: 0.000"
+ ]
+}

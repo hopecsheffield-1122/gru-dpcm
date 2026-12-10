@@ -1,0 +1,102 @@
+test_norm_ceiling.py (testing chat, 2026-11-28)
+python 3.14.4, torch 2.15.0+cu132, numpy 2.5.5; repo /home/hope/speech_final
+ceiling 1.0, floor 0.000707, alpha 0.99 (read from codec_settings.GRU_NORM)
+source files in scripts/src (first 12 characters of SHA-256):
+  codec_settings.py    d8ed00a86981  the file these tests were written against
+  gru_predictor.py     b1a9c198e21c  the file these tests were written against
+  dpcm_structure.py    932211e60461  the file these tests were written against
+  evaluate_coder.py    60c292d29e6e  the file these tests were written against
+  train_gru.py         77198105bd97  the file these tests were written against
+  gru_jacobian.py      a65cff2501c6  the file these tests were written against
+  gru_gates.py         72aec31e885e  the file these tests were written against
+  gain_by_level.py     ecc0dcf7b8fd  the file these tests were written against
+  quantizers.py        0116c96221a1  (not sent to the testing chat)
+  lpc_predictor.py     813e0e37ddee  (not sent to the testing chat)
+
+PASS    test_level_equals_the_recursion_written_out  [0.0 s (wall clock time)]: 3 signals of 900 samples that reach floor and ceiling; largest relative difference 1.9e-16
+PASS    test_level_is_never_above_the_ceiling  [0.0 s (wall clock time)]: inputs up to 1e150: largest level 1.0 = the ceiling
+PASS    test_level_upper_limit_is_on_p_inside_the_recursion  [0.0 s (wall clock time)]: level 0.994987 one sample after the burst, 0.6050 after 100; a limit on g alone would have held it at the ceiling for about 591 samples after this burst
+PASS    test_level_lower_limit_is_on_g_only  [0.0 s (wall clock time)]: p after 500 zeros = 3.284e-09 (floor^2 = 4.998e-07); level = floor throughout the silence
+PASS    test_level_starts_at_the_floor  [0.0 s (wall clock time)]: g(0) = 0.000707; starting with p = None equals starting with p = floor^2 exactly
+PASS    test_level_unchanged_bit_for_bit_below_the_ceiling_float64  [0.1 s (wall clock time)]: 4 signals of 6000 samples inside [-1, 1], largest level 1.0000: identical to the earlier formula; differs above full scale, as expected
+PASS    test_level_unchanged_bit_for_bit_below_the_ceiling_float32  [0.1 s (wall clock time)]: 4 signals of 6000 samples inside [-1, 1], largest level 1.0000: identical to the earlier formula; differs above full scale, as expected
+PASS    test_level_one_sequence_equals_steps_and_split_calls  [0.0 s (wall clock time)]: norm_level = norm_level_step once per step, and a sequence cut in two with p passed on gives the same numbers exactly
+PASS    test_level_uses_the_ceiling_it_is_given  [0.0 s (wall clock time)]: called with half the chosen ceiling (0.5, a test value): largest level 0.5
+PASS    test_level_gradient_between_the_limits  [0.2 s (wall clock time)]: dg/du and dg/dp equal the formulas to 1.6e-16
+PASS    test_level_gradient_is_zero_where_a_limit_holds_it  [0.0 s (wall clock time)]: at the ceiling: dg/du = dg/dp = dp/du = 0. Below the floor: dg/du = 0 while p still follows the input (the lower limit is on g only)
+PASS    test_model_refuses_a_ceiling_that_cannot_work  [0.0 s (wall clock time)]: refused: 0.000707, 0.0003535, 0.0, -1.0, inf, nan; accepted: 1.0
+PASS    test_model_output_equals_a_rebuild_by_hand  [0.0 s (wall clock time)]: 700 samples through floor and ceiling: output within 2.8e-16 of its RMS; state is (1, hidden + 1) with p last
+PASS    test_model_one_call_equals_step_by_step_calls  [0.0 s (wall clock time)]: 500 samples through the ceiling: predictions agree to 0.0e+00, final state to 0.0e+00
+PASS    test_model_output_cannot_grow_without_bound  [0.0 s (wall clock time)]: input 1e6: largest |xe| 50.05 <= bound 51.78; with 1e+30 as the ceiling the same model gives 4.89e+07
+PASS    test_model_scaling_holds_between_the_limits_and_stops_at_the_ceiling  [0.0 s (wall clock time)]: x3 between the limits: prediction x3 to 2.7e-14. x100, level at the ceiling: off by 0.44 of the scaled prediction, as expected
+PASS    test_model_learns_nothing_through_the_level  [0.0 s (wall clock time)]: d xe(39) / d input over 40 samples equals the level-held gradient to 1.1e-17
+PASS    test_model_float32_level_stays_within_the_ceiling  [0.0 s (wall clock time)]: training arithmetic (float32): largest |xe| 50.29 <= bound 51.78
+PASS    test_model_rnn_is_still_refused  [0.0 s (wall clock time)]: model.rnn raises RuntimeError on a gain-normalized model
+PASS    test_build_model_refuses_normalization_without_a_ceiling  [0.0 s (wall clock time)]: refused with no "ceiling" key and with "ceiling": None; the message names codec_settings.GRU_NORM
+PASS    test_build_model_classes  [0.0 s (wall clock time)]: norm with ceiling -> NormStatefulGRU; no norm -> StatefulGRU; norm with the windowed model refused
+PASS    test_load_checkpoint_from_before_the_ceiling_is_refused_without_one  [0.0 s (wall clock time)]: a normalized checkpoint with no ceiling in its config, loaded with no ceiling given: refused
+PASS    test_load_checkpoint_from_before_the_ceiling_takes_the_callers  [0.0 s (wall clock time)]: the caller's ceiling is the model's and is in the config returned; the file on disk is unchanged; weights as saved
+PASS    test_load_checkpoint_with_a_recorded_ceiling_uses_it  [0.0 s (wall clock time)]: a checkpoint recording 0.5 (test value) loads with 0.5, with no ceiling given or the same one given
+PASS    test_load_checkpoint_refuses_a_ceiling_that_differs_from_the_recorded_one  [0.0 s (wall clock time)]: recorded 0.5, given 1: refused (the checkpoint records a ceiling of 0.5, but 1.0 was given)
+PASS    test_load_checkpoint_refuses_a_ceiling_for_a_model_without_normalization  [0.0 s (wall clock time)]: stateful and windowed checkpoints without normalization: a ceiling is refused
+PASS    test_load_checkpoint_without_normalization_is_as_before  [0.0 s (wall clock time)]: StatefulGRU and WindowedGRU checkpoints load with no ceiling and no norm in the config
+PASS    test_read_config_reads_a_checkpoint_from_before_the_ceiling  [0.0 s (wall clock time)]: the recorded config is returned as it is, with no model built
+PASS    test_spec_holds_the_ceiling_for_normalized_checkpoints_only  [0.0 s (wall clock time)]: normalized (with or without a recorded ceiling): "norm_ceiling" present; without normalization: absent
+PASS    test_predictor_refuses_a_normalized_model_without_a_ceiling  [0.0 s (wall clock time)]: refused for a checkpoint without a recorded ceiling and for one with it
+PASS    test_predictor_refuses_a_ceiling_it_must_not_get  [0.0 s (wall clock time)]: a ceiling for a model without normalization, and one that differs from the recorded ceiling: refused
+PASS    test_predictor_equals_the_model_sample_by_sample  [0.0 s (wall clock time)]: 400 samples through the ceiling: the coder's predictor equals the model to 0.0e+00
+PASS    test_coder_refuses_a_normalized_model_without_a_ceiling_in_the_spec  [0.0 s (wall clock time)]: make_predictor and encode refuse the specification, also when the checkpoint records a ceiling
+PASS    test_coder_decoder_reproduces_the_encoder_at_the_ceiling_mulaw_2_bits  [0.1 s (wall clock time)]: 1194 of 1200 samples at the ceiling; decoder output from the code file alone = encoder's reconstruction exactly (largest |xr| 50.3)
+PASS    test_coder_decoder_reproduces_the_encoder_at_the_ceiling_alaw_2_bits  [0.1 s (wall clock time)]: 1194 of 1200 samples at the ceiling; decoder output from the code file alone = encoder's reconstruction exactly (largest |xr| 50.3)
+PASS    test_coder_decoder_reproduces_the_encoder_at_the_ceiling_uniform_2_bits  [0.1 s (wall clock time)]: 1193 of 1200 samples at the ceiling; decoder output from the code file alone = encoder's reconstruction exactly (largest |xr| 50.2)
+PASS    test_coder_decoder_reproduces_the_encoder_at_the_ceiling_jayant_2_bits  [0.1 s (wall clock time)]: 1195 of 1200 samples at the ceiling; decoder output from the code file alone = encoder's reconstruction exactly (largest |xr| 50.2)
+PASS    test_coder_decoder_reproduces_the_encoder_below_the_ceiling  [0.4 s (wall clock time)]: exact for jayant 4 bits (largest level 0.0679), mulaw 3 bits (largest level 0.0802), uniform 5 bits (largest level 0.0664)
+PASS    test_coder_decoder_uses_the_ceiling_in_the_header  [0.1 s (wall clock time)]: header ceiling changed to 0.5: output moves by up to 25.2 where the level reached the ceiling, not at all where it stayed below
+PASS    test_coder_decoder_refuses_a_header_without_the_ceiling  [0.0 s (wall clock time)]: decode() with "norm_ceiling" taken out of the header: refused
+PASS    test_coder_prediction_stays_bounded_with_the_ceiling  [0.1 s (wall clock time)]: largest |xe| 50.31 <= bound 51.78; with 1e+30 as the ceiling: 5.03e+31
+PASS    test_coder_model_without_normalization_is_as_before  [0.0 s (wall clock time)]: a specification without "norm_ceiling" codes and decodes exactly; with it, a model without normalization is refused
+PASS    test_cli_encode_and_decode_carry_the_ceiling_in_the_code_file  [2.0 s (wall clock time)]: encode --norm-ceiling writes it to the header; decode needs the code file only and gives the same samples
+PASS    test_cli_refuses_the_ceiling_for_another_predictor  [0.2 s (wall clock time)]: --norm-ceiling with --predictor backward: refused, nothing written
+PASS    test_cli_normalized_model_without_the_ceiling_fails  [0.9 s (wall clock time)]: encode of a normalized checkpoint without --norm-ceiling stops with the message, nothing written
+PASS    test_eval_three_new_columns_and_where_they_are  [0.0 s (wall clock time)]: 31 columns; norm_cond_min, norm_cond_max, g_max follow cond_in_range
+PASS    test_eval_level_columns_where_the_ceiling_acts  [0.2 s (wall clock time)]: g_max = 1.0 = the ceiling; norm_cond_min 0.8341, norm_cond_max 1.5817 as recomputed here; enc_dec_max_diff 0
+PASS    test_eval_level_columns_below_the_ceiling  [0.2 s (wall clock time)]: g_max 0.06791 (below the ceiling), norm_cond_min 0.7476, norm_cond_max 1.1545: as recomputed here
+PASS    test_eval_fixed_law_largest_conditioning_value_is_the_first_sample  [0.4 s (wall clock time)]: norm_cond_max = the value at the first sample, above 1 (mulaw 2: 1.5817; mulaw 3: 1.5817; uniform 5: 1.4092); cond_in_range is still True, from the raw step
+PASS    test_eval_level_columns_are_empty_without_normalization  [0.1 s (wall clock time)]: a GRU without gain normalization: three empty cells; the row has exactly the columns of ROW_FIELDS
+PASS    test_eval_summary_level_columns  [0.0 s (wall clock time)]: over the files of a model: smallest norm_cond_min, largest norm_cond_max, largest g_max; empty for a model without normalization
+PASS    test_eval_command_gives_a_checkpoint_from_before_the_ceiling_the_settings_ceiling  [2.1 s (wall clock time)]: run record: norm_ceiling 1.0 from codec_settings.GRU_NORM; 4 rows with level cells, g_max up to 1.0; summary g_max = largest of its rows
+PASS    test_eval_command_leaves_a_model_without_normalization_alone  [0.0 s (wall clock time)]: same run, the model without normalization: no "norm_ceiling" in its specification, norm None, empty level cells in rows and summary
+PASS    test_eval_command_says_when_the_ceiling_is_the_checkpoints  [2.0 s (wall clock time)]: a checkpoint that records the ceiling: norm_ceiling_from = "the checkpoint"
+PASS    test_eval_command_refuses_a_checkpoint_that_records_another_ceiling  [0.9 s (wall clock time)]: checkpoint records 0.5, codec_settings has 1: refused, nothing written
+PASS    test_eval_command_has_no_argument_for_the_ceiling  [0.9 s (wall clock time)]: --norm-ceiling is not an argument of evaluate_coder.py (the ceiling is read from codec_settings)
+PASS    test_eval_command_continues_a_run_with_the_same_ceiling  [1.9 s (wall clock time)]: same command on a finished run: 2 rows already there, 0 to do
+PASS    test_eval_command_does_not_continue_a_csv_from_before_the_new_columns  [0.9 s (wall clock time)]: a CSV without the three columns is not continued and is left as it was
+PASS    test_eval_command_does_not_continue_a_run_made_with_another_ceiling  [0.9 s (wall clock time)]: run record edited to a ceiling of 0.5: the run is not continued
+PASS    test_train_norm_checkpoint_records_the_ceiling_of_the_settings  [0.7 s (wall clock time)]: one update and one check on made-up files: best.pt records alpha, floor and ceiling 1.0 and loads with no ceiling given
+PASS    test_train_ceiling_is_read_from_the_settings_not_copied  [0.2 s (wall clock time)]: GRU_NORM ceiling set to 0.5 for one timing run: the run's config holds 0.5; setting put back
+PASS    test_train_run_without_norm_has_no_norm_in_its_config  [0.2 s (wall clock time)]: without --norm the config has no "norm" entry and the loss is the mean squared error
+PASS    test_train_norm_checkpoint_runs_in_the_coder  [0.1 s (wall clock time)]: the checkpoint train_gru.py wrote codes and decodes exactly with the specification coder_spec builds
+PASS    test_train_refuses_norm_with_the_windowed_model  [0.9 s (wall clock time)]: --norm with --variant windowed: refused, no folder made (promise 8 of the Nov 27 handoff)
+PASS    test_jac_gates_eval_call_the_one_level_function  [0.1 s (wall clock time)]: gru_jacobian.norm_level_step and gru_gates.norm_level are gru_predictor's own functions
+PASS    test_jac_taps_function_reproduces_the_model_where_the_ceiling_acts  [0.0 s (wall clock time)]: xe and the level from norm_stateful_taps equal the model's forward and the recursion (window: 6 steps at the ceiling, 6 below)
+PASS    test_jac_level_held_taps_equal_finite_differences  [0.0 s (wall clock time)]: 12 taps against central differences of the rebuild with the level held: within 4.1e-10 of the largest tap
+PASS    test_jac_through_level_taps_equal_finite_differences_of_the_model  [0.0 s (wall clock time)]: 12 taps against central differences of NormStatefulGRU.forward itself (level recomputed, ceiling included): within 3.2e-10
+PASS    test_jac_level_route_carries_nothing_through_steps_held_at_the_ceiling  [0.0 s (wall clock time)]: held steps: taps equal to 0.0e+00; steps below the ceiling: they differ by up to 6.38e-03 of the largest tap; window held throughout: equal
+PASS    test_jac_measure_passes_its_own_check_where_the_ceiling_acts  [0.1 s (wall clock time)]: 53 positions, 53 with the level at the ceiling: prediction check 0.0e+00 (limit 1e-06); saved level = the recursion
+PASS    test_jac_measure_below_the_ceiling  [0.1 s (wall clock time)]: 53 positions, level up to 0.0663: prediction check 5.4e-16
+PASS    test_jac_command_gives_a_checkpoint_from_before_the_ceiling_the_settings_ceiling  [2.0 s (wall clock time)]: the run record holds ceiling 1.0; largest saved level 1; a checkpoint recording 0.5 is refused
+PASS    test_gates_measure_passes_its_checks_where_the_ceiling_acts  [0.1 s (wall clock time)]: 400 samples, level at the ceiling: prediction check 0.0e+00, manual step check 2.2e-16; saved level = the recursion
+PASS    test_gates_measure_below_the_ceiling_and_without_normalization  [0.2 s (wall clock time)]: normalized, level up to 0.0679: check 0.0e+00; model without normalization: level saved as ones, check 0.0e+00
+PASS    test_gates_command_gives_a_checkpoint_from_before_the_ceiling_the_settings_ceiling  [2.9 s (wall clock time)]: the run record holds ceiling 1.0, both figures are written; a checkpoint recording 0.5 is refused
+PASS    test_gbl_command_loads_a_checkpoint_from_before_the_ceiling  [1.5 s (wall clock time)]: a normalized checkpoint with no recorded ceiling runs; its record holds ceiling 1.0; per_file.csv has its 2 rows
+PASS    test_gbl_command_with_a_recorded_ceiling_and_with_another_one  [2.5 s (wall clock time)]: a checkpoint recording 1 runs; one recording 0.5 is refused, nothing written
+PASS    test_settings_gru_norm_has_the_three_values_and_is_a_copy  [0.0 s (wall clock time)]: alpha, floor, ceiling; gru_norm() returns a copy; the floor is still SEGSNR discard_rms
+PASS    test_settings_ceiling_is_the_value_decided  [0.0 s (wall clock time)]: ceiling 1.0; 63.01 dB above the floor 0.000707
+PASS    test_settings_full_scale_input_stays_within_the_ceiling  [0.3 s (wall clock time)]: constant -1.0: largest level 0.9999999999999972, largest difference from the earlier formula 0.0e+00
+PASS    test_real_normalized_checkpoints_load_only_with_a_ceiling  [0.0 s (wall clock time)]: stateful_dirty_h48_norm_a099: no ceiling recorded, refused without one; stateful_clean_h48_norm_a099: no ceiling recorded, refused without one; both load with the ceiling of codec_settings (1.0)
+PASS    test_real_checkpoints_without_normalization_refuse_a_ceiling  [0.0 s (wall clock time)]: the two models without normalization load as before and refuse a ceiling
+PASS    test_real_level_of_a_dev_clean_file_is_unchanged_bit_for_bit  [0.4 s (wall clock time)]: 84-121123-0000.wav, 16720 samples, clean history: identical to the earlier formula (float64 largest level 0.3060, float32 largest level 0.3060)
+PASS    test_real_rows_below_the_ceiling_equal_the_nov27_evaluation_exactly  [6.2 s (wall clock time)]: 16 rows below the ceiling: 17 columns each identical to Nov 27. No row reached the ceiling.
+PASS    test_real_run_record_and_decoder_for_the_two_normalized_models  [0.0 s (wall clock time)]: 16 rows: decoder = encoder exactly in every row, largest g_max 0.28855449522941284; ceiling taken from: codec_settings.GRU_NORM
+
+85 passed, 0 failed, 0 errors, 0 not run, of 85  [34 s (wall clock time)]

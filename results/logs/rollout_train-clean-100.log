@@ -1,0 +1,65 @@
+28539 files in 28 group(s) of up to 1024; longest file 196200 samples
+memory, longest group: about 18.7 GiB of RAM (two groups can be held at once), 90.0 GiB available; about 6.7 GiB on the device
+/home/hope/speech_final/.venv/lib/python3.14/site-packages/triton/knobs.py:504: UserWarning: TRITON_DEFAULT_FP_FUSION is unset: defaulting to FP fusion ENABLED for backward compatibility in Triton 3.9. The default will change to DISABLED in Triton 3.10; set TRITON_DEFAULT_FP_FUSION=1 to keep fusion enabled or =0 to adopt the new default early and silence this warning.
+  warn_once(FP_FUSION_DEFAULT_WARNING)
+  group 1/28: 1024 files, longest 196200 samples, 196 s; 3.3 min elapsed (wall clock time)
+  group 2/28: 1024 files, longest 129800 samples, 132 s; 5.5 min elapsed (wall clock time)
+  group 3/28: 1024 files, longest 127600 samples, 130 s; 7.6 min elapsed (wall clock time)
+  group 4/28: 1024 files, longest 126240 samples, 129 s; 9.8 min elapsed (wall clock time)
+  group 5/28: 1024 files, longest 124960 samples, 127 s; 11.9 min elapsed (wall clock time)
+  group 6/28: 1024 files, longest 123720 samples, 126 s; 14.0 min elapsed (wall clock time)
+  group 7/28: 1024 files, longest 122440 samples, 125 s; 16.1 min elapsed (wall clock time)
+  group 8/28: 1024 files, longest 121280 samples, 124 s; 18.1 min elapsed (wall clock time)
+  group 9/28: 1024 files, longest 120040 samples, 122 s; 20.2 min elapsed (wall clock time)
+  group 10/28: 1024 files, longest 118800 samples, 121 s; 22.2 min elapsed (wall clock time)
+  group 11/28: 1024 files, longest 117600 samples, 120 s; 24.2 min elapsed (wall clock time)
+  group 12/28: 1024 files, longest 116320 samples, 119 s; 26.2 min elapsed (wall clock time)
+  group 13/28: 1024 files, longest 114920 samples, 117 s; 28.1 min elapsed (wall clock time)
+  group 14/28: 1024 files, longest 113440 samples, 116 s; 30.1 min elapsed (wall clock time)
+  group 15/28: 1024 files, longest 111840 samples, 114 s; 32.0 min elapsed (wall clock time)
+  group 16/28: 1024 files, longest 110160 samples, 112 s; 33.8 min elapsed (wall clock time)
+  group 17/28: 1024 files, longest 108280 samples, 110 s; 35.7 min elapsed (wall clock time)
+  group 18/28: 1024 files, longest 106200 samples, 108 s; 37.5 min elapsed (wall clock time)
+  group 19/28: 1024 files, longest 103720 samples, 106 s; 39.2 min elapsed (wall clock time)
+  group 20/28: 1024 files, longest 100840 samples, 103 s; 41.0 min elapsed (wall clock time)
+  group 21/28: 1024 files, longest 97400 samples, 100 s; 42.6 min elapsed (wall clock time)
+  group 22/28: 1024 files, longest 92440 samples, 94 s; 44.2 min elapsed (wall clock time)
+  group 23/28: 1024 files, longest 85760 samples, 88 s; 45.7 min elapsed (wall clock time)
+  group 24/28: 1024 files, longest 76480 samples, 79 s; 47.0 min elapsed (wall clock time)
+  group 25/28: 1024 files, longest 65200 samples, 67 s; 48.1 min elapsed (wall clock time)
+  group 26/28: 1024 files, longest 52760 samples, 55 s; 49.0 min elapsed (wall clock time)
+  group 27/28: 1024 files, longest 39720 samples, 42 s; 49.7 min elapsed (wall clock time)
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8] torch._dynamo hit config.recompile_limit (8)
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]    function: 'step_fn' (/home/hope/speech_final/scripts/src/rollout_gru_dataset.py:220)
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]    last reason: 0/7: name == 'uniform'                                        # if name == "mulaw":                                          # quantizers.mulaw_compress, Ch4 Eq. 4.33  # scripts/src/rollout_gru_dataset.py:175 in compress
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8] User stack trace:
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]   File "/home/hope/speech_final/scripts/src/rollout_gru_dataset.py", line 230, in step_fn
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]     k = torch.minimum(torch.maximum(torch.floor(compress(name, d, v) / step), k_lo), k_hi)   # Q: dpcm_structure.Quantizer.quantize
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]   File "/home/hope/speech_final/scripts/src/rollout_gru_dataset.py", line 175, in compress
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8]     if name == "mulaw":                                          # quantizers.mulaw_compress, Ch4 Eq. 4.33
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+W1128 15:15:01.906000 1707670 torch/_dynamo/convert_frame.py:2061] [0/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+  group 28/28: 891 files, longest 27560 samples, 59 s; 50.7 min elapsed (wall clock time)
+
+completed. 28539/28539 files in data/gru_dataset/train-clean-100_rollout_clean_norm, 50.8 min (wall clock time)
+per-file rows: data/gru_dataset/train-clean-100_rollout_clean_norm/_files.csv
+run record: data/gru_dataset/train-clean-100_rollout_clean_norm/_run.json
+
+per setting:
+quantizer bits  files pooled SNR  min SNR below 0 dB    g max at ceiling
+    mulaw    2  28539       9.41    -2.14         23   0.9141          0
+    mulaw    3  28539      17.02     7.96          0   0.9124          0
+    mulaw    4  28539      25.09    14.98          0   0.9105          0
+    mulaw    5  28539      31.71    18.17          0   0.9112          0
+     alaw    2  28539       9.72    -1.15          8   0.9132          0
+     alaw    3  28539      17.62     7.94          0   0.9125          0
+     alaw    4  28539      25.17    13.66          0   0.9109          0
+     alaw    5  28539      31.63    17.79          0   0.9110          0
+  uniform    2  28539       7.72    -8.68        982   0.9141          0
+  uniform    3  28539      11.45    -5.05        161   0.9116          0
+  uniform    4  28539      17.41     1.21          0   0.9121          0
+  uniform    5  28539      20.20     3.83          0   0.9113          0
+   jayant    2  28539      16.70     7.57          0   0.9114          0
+   jayant    3  28539      21.82    10.86          0   0.9119          0
+   jayant    4  28539      26.17    13.60          0   0.9120          0
+   jayant    5  28539      29.82    15.77          0   0.9116          0

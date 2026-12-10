@@ -1,0 +1,231 @@
+{
+ "command": "scripts/src/train_gru.py --train-dir data/gru_dataset/train-clean-100_fixed --val-dir data/gru_dataset/dev-clean_fixed --n-train-files 28539 --n-val-files 2703 --variant stateful --history clean --hidden 48 --norm --files-in-memory 256 --device cuda --jobs 4 --out-dir results/gru/stateful_clean_h48_norm_a099",
+ "timing_run": false,
+ "variant": "stateful",
+ "history": "clean",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05,
+  "norm": {
+   "alpha": 0.99,
+   "floor": 0.000707
+  }
+ },
+ "training_settings": {
+  "window": 10,
+  "zoneout": 0.05,
+  "optimizer": "adam",
+  "loss": "mse",
+  "lr": 0.001,
+  "lr_factor": 0.5,
+  "lr_patience": 5,
+  "stop_patience": 20,
+  "check_every": 3750,
+  "max_checks": 60,
+  "clip_norm": 1.0,
+  "batch_stateful": 64,
+  "seq_len": 1200,
+  "warmup": 200,
+  "seed": 0,
+  "batch_windowed": 76800
+ },
+ "norm_settings": {
+  "alpha": 0.99,
+  "floor": 0.000707
+ },
+ "training_loss": "error energy / signal energy per sequence",
+ "best_check_chosen_by": "val_loss_relative",
+ "files_in_memory": 256,
+ "device": "cuda",
+ "jobs": 4,
+ "train_dir": "data/gru_dataset/train-clean-100_fixed",
+ "val_dir": "data/gru_dataset/dev-clean_fixed",
+ "n_train_files": 28539,
+ "n_val_files": 2703,
+ "train_samples": 2897017561,
+ "val_samples": 155168989,
+ "examples_per_epoch": 2395647,
+ "settings": [
+  [
+   "mulaw",
+   2
+  ],
+  [
+   "mulaw",
+   3
+  ],
+  [
+   "mulaw",
+   4
+  ],
+  [
+   "mulaw",
+   5
+  ],
+  [
+   "alaw",
+   2
+  ],
+  [
+   "alaw",
+   3
+  ],
+  [
+   "alaw",
+   4
+  ],
+  [
+   "alaw",
+   5
+  ],
+  [
+   "uniform",
+   2
+  ],
+  [
+   "uniform",
+   3
+  ],
+  [
+   "uniform",
+   4
+  ],
+  [
+   "uniform",
+   5
+  ],
+  [
+   "jayant",
+   2
+  ],
+  [
+   "jayant",
+   3
+  ],
+  [
+   "jayant",
+   4
+  ],
+  [
+   "jayant",
+   5
+  ]
+ ],
+ "dataset": {
+  "predictor": {
+   "kind": "fixed",
+   "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+   "key": "order_10"
+  },
+  "coefs_sha256": "575b502659e45b660f0767b8bc64bc726eb28be96048ed5e2bcf1260b8ca5266",
+  "train_run_json_sha256": "0d83679e86d1af569a7f9bee78dda7ebb1f5329c0e9d4af3f32050235df20fe3",
+  "val_run_json_sha256": "ffab03942e822ea7029af21ea0db4be3586002d2b1a12799c988e967ce64851d",
+  "train_source_sha256": {
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "codec_settings.py": "a6e6ffc5b470180f70a8604129865f69950253cdaa13dd36b9f8bfac98862481",
+   "make_gru_dataset.py": "71239b444d5ad2d1ceaccebba89caefd21f466cd145d56c76574953c6b50f9c1"
+  },
+  "val_source_sha256": {
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "codec_settings.py": "a6e6ffc5b470180f70a8604129865f69950253cdaa13dd36b9f8bfac98862481",
+   "make_gru_dataset.py": "71239b444d5ad2d1ceaccebba89caefd21f466cd145d56c76574953c6b50f9c1"
+  }
+ },
+ "source_sha256": {
+  "train_gru.py": "7c9261d45c29acea504d34a5b9b2f781d866b8c1861bf5199dcb32eb9a2c37e6",
+  "gru_predictor.py": "d936de84ec50fdf131118633538ca29d2bc97ca931bdde922075e55bda5f5772",
+  "codec_settings.py": "4001c2ee022d8fb93253cc53e0089ffc416c8d433f3029db77054e7aa19dcfc3"
+ },
+ "versions": {
+  "python": "3.14.4",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.5",
+  "cuda_device": "NVIDIA GeForce RTX 5090",
+  "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+ },
+ "started_utc": "2026-11-26T20:52:09Z",
+ "ended_utc": "2026-11-27T12:29:55Z",
+ "reason_ended": "reached the cap of 60 checks",
+ "best": {
+  "check": 59,
+  "updates": 221250,
+  "epoch": 6,
+  "lr": 0.0005,
+  "train_loss": 0.10612211364607016,
+  "val_loss": 0.00020066570590491754,
+  "val_loss_relative": 0.051191415656395636,
+  "per_setting": {
+   "mulaw_2": {
+    "mse": 0.0002001179660997399,
+    "gain_db": 13.585038044708686
+   },
+   "mulaw_3": {
+    "mse": 0.0001998686151848302,
+    "gain_db": 13.59045281337834
+   },
+   "mulaw_4": {
+    "mse": 0.00020038561649875943,
+    "gain_db": 13.579233397073649
+   },
+   "mulaw_5": {
+    "mse": 0.00020031496767053606,
+    "gain_db": 13.58076483464976
+   },
+   "alaw_2": {
+    "mse": 0.0001998266805616711,
+    "gain_db": 13.59136410634072
+   },
+   "alaw_3": {
+    "mse": 0.00019951705402655693,
+    "gain_db": 13.598098611527583
+   },
+   "alaw_4": {
+    "mse": 0.00019997424922959953,
+    "gain_db": 13.588158097734038
+   },
+   "alaw_5": {
+    "mse": 0.00019999448003928658,
+    "gain_db": 13.587718756936816
+   },
+   "uniform_2": {
+    "mse": 0.00020117875376370837,
+    "gain_db": 13.56207771240709
+   },
+   "uniform_3": {
+    "mse": 0.0002006922241381549,
+    "gain_db": 13.572593387661687
+   },
+   "uniform_4": {
+    "mse": 0.00020050283518453137,
+    "gain_db": 13.576693666650199
+   },
+   "uniform_5": {
+    "mse": 0.00020019373506743778,
+    "gain_db": 13.583394023568774
+   },
+   "jayant_2": {
+    "mse": 0.00020277656356683304,
+    "gain_db": 13.527721259118817
+   },
+   "jayant_3": {
+    "mse": 0.0002019492334121205,
+    "gain_db": 13.54547675798036
+   },
+   "jayant_4": {
+    "mse": 0.0002017719355635366,
+    "gain_db": 13.549291246204437
+   },
+   "jayant_5": {
+    "mse": 0.0002015863844713783,
+    "gain_db": 13.553286890628616
+   }
+  }
+ },
+ "updates": 225000,
+ "checks": 60
+}

@@ -1,0 +1,49 @@
+{
+ "written": "2026-11-26 10:04:41",
+ "model": "results/gru/pilot_stateful_dirty_h32/best.pt",
+ "model_sha256": "02fb88e3f480ae4d0b9b1554e29f37b8f056150349c886019d0d8eb2c6f40e8e",
+ "config": {
+  "variant": "stateful",
+  "hidden": 32,
+  "zoneout": 0.05
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "mulaw",
+ "bits": 2,
+ "qparam": 0.2,
+ "hop": 20,
+ "fixed": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "active_rms": 0.000707,
+ "settle_tol": 1e-12,
+ "settle_max": 200000,
+ "torch": "2.13.0+cpu",
+ "state_check": 6.106226635438361e-16,
+ "linearized_on": "the clean signal, constant step",
+ "fixed_point": {
+  "silent_step": 0.1,
+  "settled": true,
+  "settle_steps": 2351,
+  "settle_last_moved": 9.985692828173853e-13,
+  "prediction_at_silence": -0.0011487878549515662
+ },
+ "summary": [
+  "bit depth R = 2. A sum above R: no coder at R bits per sample can hold the loop. A sum below R: some coder can; that is not a statement about this quantizer.",
+  "1. Silent fixed point ([NE] Theorem 3)",
+  "   settled after 2351 steps; prediction at silence -1.149e-03",
+  "   largest |eigenvalue| with the input held (A_h): 0.9911",
+  "   largest |eigenvalue| of the loop (M): 0.9929; eigenvalues with |eta| >= 1: 0; bits needed: 0.000",
+  "2. Along the file, on the clean signal, constant step: Jacobian frozen at each position. BEYOND what [TM] and [NE] prove.",
+  "   positions: 829, active: 595",
+  "   active positions with an eigenvalue |eta| >= 1: 287 (48.2%)",
+  "   bits needed: median 0.000, 95th percentile 0.800, largest 1.362",
+  "   active positions where bits needed exceeds R = 2: 0 (0.0%)",
+  "   largest |eigenvalue| of the loop: median 0.9987, largest 1.5922",
+  "   largest |eigenvalue| with the input held (A_h): median 0.9949, largest 1.1244",
+  "3. Fixed LPC, order 10 (control): largest |root| 0.8341; roots with |z| >= 1: 0; bits needed: 0.000"
+ ]
+}

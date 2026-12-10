@@ -1,0 +1,35 @@
+{
+ "written": "2026-11-30 08:45:04",
+ "model": "results/gru/stateful_iter1_h48_norm_a099/best.pt",
+ "model_sha256": "5c1957a61a3d3d3f3a4719fe829c8a59e6991bc9dc60f156e70fb0772c6b2026",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05,
+  "norm": {
+   "alpha": 0.99,
+   "floor": 0.000707,
+   "ceiling": 1.0
+  }
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 4,
+ "qparam": [
+  0.8461316519840163,
+  0.9183947693681647,
+  1.0480788673711594,
+  1.2169633733070295,
+  1.4110423705988564,
+  1.6212931478277641,
+  1.8421868935248897,
+  2.0703197361929657
+ ],
+ "first_sample": 3800,
+ "last_sample": 5799,
+ "stretch_rule": "centred on the 128-sample segment of the reference with the most energy",
+ "torch": "2.15.0+cu132",
+ "manual_step_check": 2.220446049250313e-16,
+ "prediction_check": 0.0
+}

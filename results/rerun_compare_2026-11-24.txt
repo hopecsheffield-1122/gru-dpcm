@@ -1,0 +1,53 @@
+rerun after resampling, started 2026-11-24 10:42:59
+earlier results: results/fixed_lpc_wav8k_dithered_2026-11-16 and results/sweeps_wav8k_dithered_2026-11-16
+
+$ python3 scripts/src/fit_fixed_lpc.py --data-dir data/wav8k/train-clean-100 --all-files --out results/fixed_lpc/fixed_lpc_train_joined.npz --order 1 2 3 4 8 10 16 32 50 --jobs 8
+  finished in 16 s
+FIT fixed_lpc_train_joined
+         key  largest coefficient change  gain before (dB)  gain after (dB)
+     order_1                   3.618e-08            5.4437           5.4437
+     order_2                   1.870e-07            5.7950           5.7950
+     order_3                   2.550e-07            5.7951           5.7951
+     order_4                   3.052e-07            5.8764           5.8764
+     order_8                   3.663e-07            5.9470           5.9470
+    order_10                   4.039e-07            5.9929           5.9929
+    order_16                   5.682e-07            6.1235           6.1235
+    order_32                   4.397e-06            6.3924           6.3924
+    order_50                   4.693e-05            6.6069           6.6069
+
+$ python3 scripts/src/sweep_backward_lpc.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/backward_lpc_jayant4.csv --quantizer jayant --bits 4 --multipliers 0.9 0.9 0.9 0.9 1.2 1.6 2.0 2.4 --order 4 10 16 --frame 20 40 80 160 --window 120 160 240 --wncf 1 1.0001 1.00390625 --jobs 8
+  finished in 60 s
+SWEEP backward_lpc_jayant4
+  rows: 108 before, 108 after, 108 in both
+  largest change in pooled_snr_db  +0.1256 dB at {'order': '10', 'frame': '80', 'window': '160', 'wncf': '1.0001'}
+  largest change in mean_snr_db    -0.1943 dB at {'order': '10', 'frame': '160', 'window': '160', 'wncf': '1.0001'}
+  largest change in min_snr_db     +0.2382 dB at {'order': '10', 'frame': '80', 'window': '160', 'wncf': '1.0001'}
+  BEST ROW CHANGED (): before {'order': '16', 'frame': '20', 'window': '120', 'wncf': '1.00390625'} 23.260 dB, after {'order': '16', 'frame': '20', 'window': '120', 'wncf': '1.0001'} 23.257 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 108 of 108 row(s) unchanged
+
+$ python3 scripts/src/sweep_backward_lpc.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/backward_lpc_jayant4_b.csv --quantizer jayant --bits 4 --multipliers 0.9 0.9 0.9 0.9 1.2 1.6 2.0 2.4 --order 16 20 32 50 --frame 5 10 20 --window 40 60 80 120 --wncf 1 1.0001 1.00390625 --jobs 8
+  finished in 308 s
+SWEEP backward_lpc_jayant4_b
+  rows: 135 before, 135 after, 135 in both
+  largest change in pooled_snr_db  -0.1843 dB at {'order': '16', 'frame': '20', 'window': '40', 'wncf': '1.0'}
+  largest change in mean_snr_db    -0.1694 dB at {'order': '32', 'frame': '20', 'window': '60', 'wncf': '1.0001'}
+  largest change in min_snr_db     -0.6740 dB at {'order': '32', 'frame': '5', 'window': '40', 'wncf': '1.0'}
+  BEST ROW CHANGED (): before {'order': '50', 'frame': '5', 'window': '120', 'wncf': '1.0001'} 24.651 dB, after {'order': '50', 'frame': '5', 'window': '120', 'wncf': '1.0'} 24.571 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 135 of 135 row(s) unchanged
+
+$ python3 scripts/src/sweep_backward_lpc.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/backward_lpc_jayant4_c.csv --quantizer jayant --bits 4 --multipliers 0.9 0.9 0.9 0.9 1.2 1.6 2.0 2.4 --order 50 64 80 100 --frame 5 20 --window 120 160 240 --wncf 1 1.0001 1.00390625 --jobs 8
+  finished in 402 s
+SWEEP backward_lpc_jayant4_c
+  rows: 72 before, 72 after, 72 in both
+  largest change in pooled_snr_db  +0.2149 dB at {'order': '64', 'frame': '20', 'window': '120', 'wncf': '1.0'}
+  largest change in mean_snr_db    +0.2146 dB at {'order': '64', 'frame': '20', 'window': '160', 'wncf': '1.0001'}
+  largest change in min_snr_db     +0.5364 dB at {'order': '100', 'frame': '20', 'window': '120', 'wncf': '1.0'}
+  BEST ROW CHANGED (): before {'order': '80', 'frame': '5', 'window': '160', 'wncf': '1.0001'} 24.879 dB, after {'order': '100', 'frame': '5', 'window': '160', 'wncf': '1.0001'} 24.900 dB
+  best row by pooled SNR: 0 of 1 group(s) unchanged
+  files below 0 dB: 72 of 72 row(s) unchanged
+
+$ python3 scripts/src/sweep_quantizers.py --data-dir data/wav8k/dev-clean --n-files 20 --seed 0 --out results/sweeps/quantizers_A.csv --order 50 --frame 20 --window 120 --wncf 1.0001 --bits 2 3 4 5 --mulaw-v 0.0125 0.025 0.05 0.1 0.2 0.4 0.8 --alaw-v 0.0125 0.025 0.05 0.1 0.2 0.4 0.8 --uniform-v 0.0125 0.025 0.05 0.1 0.2 0.4 0.8 --jayant 1973 eq494:0.5 eq494:0.7 eq494:0.9 --jobs 8
+  finished in 187 s
+SWEEP quantizers_A

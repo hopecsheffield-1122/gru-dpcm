@@ -1,0 +1,13 @@
+{
+ "updates_timed": 30,
+ "seconds_per_update": 0.05716346899668376,
+ "seconds_reading_files": 4.0062432289123535,
+ "files_read": 128,
+ "updates_per_epoch_about": 340,
+ "hours_per_epoch_training_about": 0.005398772071909022,
+ "validation_seconds": 270.69972038269043,
+ "validation_files": 2703,
+ "validation_loss_after_timing": 0.0066824082336832714,
+ "train_loss_mean": 0.018245715585847696,
+ "clipped_fraction": 0.0
+}

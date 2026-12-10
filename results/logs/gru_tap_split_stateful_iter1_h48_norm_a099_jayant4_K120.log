@@ -1,0 +1,8 @@
+results/gru/stateful_iter1_h48_norm_a099/best.pt: stateful, hidden 48, zoneout 0.05, gain normalization {'alpha': 0.99, 'floor': 0.000707, 'ceiling': 1.0} (level held)
+'full' against gru_jacobian's taps: 7.50e-15 of the largest tap; K = 120; figure position: the active position with the largest reference RMS
+positions: 829, active: 595
+kernel  against full, active positions: explained median 0.243 (10th to 90th percentile 0.130 to 0.346); envelope distance median 7.11 dB
+frozen  against full, active positions: explained median 0.420 (10th to 90th percentile 0.322 to 0.499); envelope distance median 6.39 dB
+wrote results/gru_tap_split/stateful_iter1_h48_norm_a099/84-121123-0000_jayant4_K120.npz
+wrote results/gru_tap_split/stateful_iter1_h48_norm_a099/84-121123-0000_jayant4_K120_run.json
+wrote results/gru_tap_split/stateful_iter1_h48_norm_a099/figures/84-121123-0000_jayant4_K120_tap_split.png

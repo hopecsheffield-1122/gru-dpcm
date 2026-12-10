@@ -1,0 +1,17 @@
+{
+ "validation_seconds_second_pass": 34.87726402282715,
+ "seconds_per_update_after_first_3": 0.06723104556201387,
+ "train_loss_finite": true,
+ "updates_timed": 400,
+ "seconds_per_update": 0.16053951442241668,
+ "seconds_reading_files": 5.908688068389893,
+ "files_read": 512,
+ "updates_per_epoch_about": 336,
+ "hours_per_epoch_training_about": 0.01498368801275889,
+ "validation_seconds": 94.58113765716553,
+ "validation_files": 2703,
+ "validation_loss_after_timing": 0.0015753179198367993,
+ "validation_loss_relative_after_timing": 0.38954613220451606,
+ "train_loss_mean": 0.5165138626098633,
+ "clipped_fraction": 0.1
+}

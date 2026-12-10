@@ -1,0 +1,345 @@
+{
+ "command": "scripts/src/evaluate_coder.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/eval/pilot_windowed_h80_all_100.csv --predictor gru --model results/gru/pilot_windowed_dirty_h80/best.pt --quantizers mulaw alaw uniform jayant --bits 2 3 4 5 --jobs 12",
+ "settings": {
+  "predictor": "gru",
+  "predictors": [
+   {
+    "kind": "gru",
+    "model": "results/gru/pilot_windowed_dirty_h80/best.pt"
+   }
+  ],
+  "checkpoints": {
+   "results/gru/pilot_windowed_dirty_h80/best.pt": {
+    "sha256": "1b2553cb9646d54dd18ed47fa499e747f66f9e21ba70f5e76e3896492c2661ea",
+    "variant": "windowed",
+    "hidden": 80,
+    "history": "dirty",
+    "best_check": 55
+   }
+  },
+  "settings": [
+   [
+    "mulaw",
+    2,
+    0.2
+   ],
+   [
+    "mulaw",
+    3,
+    0.4
+   ],
+   [
+    "mulaw",
+    4,
+    0.8
+   ],
+   [
+    "mulaw",
+    5,
+    0.8
+   ],
+   [
+    "alaw",
+    2,
+    0.2
+   ],
+   [
+    "alaw",
+    3,
+    0.4
+   ],
+   [
+    "alaw",
+    4,
+    0.8
+   ],
+   [
+    "alaw",
+    5,
+    0.8
+   ],
+   [
+    "uniform",
+    2,
+    0.15
+   ],
+   [
+    "uniform",
+    3,
+    0.2
+   ],
+   [
+    "uniform",
+    4,
+    0.2
+   ],
+   [
+    "uniform",
+    5,
+    0.3
+   ],
+   [
+    "jayant",
+    2,
+    [
+     0.8,
+     1.6
+    ]
+   ],
+   [
+    "jayant",
+    3,
+    [
+     0.8602730398498628,
+     1.029867626364046,
+     1.3045085577768722,
+     1.6319973809824777
+    ]
+   ],
+   [
+    "jayant",
+    4,
+    [
+     0.8461316519840163,
+     0.9183947693681647,
+     1.0480788673711594,
+     1.2169633733070295,
+     1.4110423705988564,
+     1.6212931478277641,
+     1.8421868935248897,
+     2.0703197361929657
+    ]
+   ],
+   [
+    "jayant",
+    5,
+    [
+     0.840166363158936,
+     0.8677071280411486,
+     0.9203194796334742,
+     0.9940303674445484,
+     1.0845464215425566,
+     1.1880326812968112,
+     1.3013986727546334,
+     1.4222839032118229,
+     1.5489288684420273,
+     1.680031523490094,
+     1.8146259511583913,
+     1.9519899865481518,
+     2.091578020256647,
+     2.2329730102101286,
+     2.3758523641217177,
+     2.519963608893655
+    ]
+   ]
+  ],
+  "segsnr": {
+   "segment": 128,
+   "discard_rms": 0.000707,
+   "compare_rms": 0.001
+  },
+  "files": [
+   "data/wav8k/dev-clean/1272/128104/1272-128104-0007.wav",
+   "data/wav8k/dev-clean/1272/128104/1272-128104-0014.wav",
+   "data/wav8k/dev-clean/1272/135031/1272-135031-0006.wav",
+   "data/wav8k/dev-clean/1272/141231/1272-141231-0003.wav",
+   "data/wav8k/dev-clean/1272/141231/1272-141231-0018.wav",
+   "data/wav8k/dev-clean/1462/170138/1462-170138-0001.wav",
+   "data/wav8k/dev-clean/1462/170138/1462-170138-0015.wav",
+   "data/wav8k/dev-clean/1462/170142/1462-170142-0005.wav",
+   "data/wav8k/dev-clean/1462/170142/1462-170142-0030.wav",
+   "data/wav8k/dev-clean/1673/143397/1673-143397-0007.wav",
+   "data/wav8k/dev-clean/1673/143397/1673-143397-0008.wav",
+   "data/wav8k/dev-clean/174/168635/174-168635-0003.wav",
+   "data/wav8k/dev-clean/174/168635/174-168635-0017.wav",
+   "data/wav8k/dev-clean/174/50561/174-50561-0003.wav",
+   "data/wav8k/dev-clean/1919/142785/1919-142785-0060.wav",
+   "data/wav8k/dev-clean/1988/147956/1988-147956-0028.wav",
+   "data/wav8k/dev-clean/1993/147965/1993-147965-0008.wav",
+   "data/wav8k/dev-clean/1993/147966/1993-147966-0004.wav",
+   "data/wav8k/dev-clean/2086/149220/2086-149220-0013.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0011.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0012.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0032.wav",
+   "data/wav8k/dev-clean/2277/149897/2277-149897-0005.wav",
+   "data/wav8k/dev-clean/2277/149897/2277-149897-0021.wav",
+   "data/wav8k/dev-clean/2412/153954/2412-153954-0014.wav",
+   "data/wav8k/dev-clean/2428/83699/2428-83699-0000.wav",
+   "data/wav8k/dev-clean/2428/83699/2428-83699-0027.wav",
+   "data/wav8k/dev-clean/2428/83705/2428-83705-0019.wav",
+   "data/wav8k/dev-clean/2428/83705/2428-83705-0039.wav",
+   "data/wav8k/dev-clean/251/118436/251-118436-0020.wav",
+   "data/wav8k/dev-clean/251/137823/251-137823-0022.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0000.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0006.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0015.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0016.wav",
+   "data/wav8k/dev-clean/2902/9006/2902-9006-0014.wav",
+   "data/wav8k/dev-clean/2902/9006/2902-9006-0016.wav",
+   "data/wav8k/dev-clean/2902/9008/2902-9008-0012.wav",
+   "data/wav8k/dev-clean/3000/15664/3000-15664-0007.wav",
+   "data/wav8k/dev-clean/3081/166546/3081-166546-0011.wav",
+   "data/wav8k/dev-clean/3081/166546/3081-166546-0025.wav",
+   "data/wav8k/dev-clean/3170/137482/3170-137482-0028.wav",
+   "data/wav8k/dev-clean/3536/23268/3536-23268-0025.wav",
+   "data/wav8k/dev-clean/3536/8226/3536-8226-0024.wav",
+   "data/wav8k/dev-clean/3576/138058/3576-138058-0008.wav",
+   "data/wav8k/dev-clean/3576/138058/3576-138058-0023.wav",
+   "data/wav8k/dev-clean/3752/4943/3752-4943-0006.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0011.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0023.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0043.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0044.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0047.wav",
+   "data/wav8k/dev-clean/3853/163249/3853-163249-0006.wav",
+   "data/wav8k/dev-clean/3853/163249/3853-163249-0017.wav",
+   "data/wav8k/dev-clean/422/122949/422-122949-0026.wav",
+   "data/wav8k/dev-clean/5338/24615/5338-24615-0001.wav",
+   "data/wav8k/dev-clean/5338/284437/5338-284437-0018.wav",
+   "data/wav8k/dev-clean/5338/284437/5338-284437-0029.wav",
+   "data/wav8k/dev-clean/5536/43359/5536-43359-0009.wav",
+   "data/wav8k/dev-clean/5536/43363/5536-43363-0014.wav",
+   "data/wav8k/dev-clean/5536/43363/5536-43363-0017.wav",
+   "data/wav8k/dev-clean/5694/64025/5694-64025-0019.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0011.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0029.wav",
+   "data/wav8k/dev-clean/5694/64038/5694-64038-0013.wav",
+   "data/wav8k/dev-clean/5895/34615/5895-34615-0016.wav",
+   "data/wav8k/dev-clean/5895/34622/5895-34622-0009.wav",
+   "data/wav8k/dev-clean/5895/34629/5895-34629-0014.wav",
+   "data/wav8k/dev-clean/5895/34629/5895-34629-0033.wav",
+   "data/wav8k/dev-clean/6241/61943/6241-61943-0009.wav",
+   "data/wav8k/dev-clean/6241/61946/6241-61946-0023.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0007.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0018.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0022.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0023.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0024.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0031.wav",
+   "data/wav8k/dev-clean/6313/66129/6313-66129-0008.wav",
+   "data/wav8k/dev-clean/6313/66129/6313-66129-0022.wav",
+   "data/wav8k/dev-clean/6313/76958/6313-76958-0006.wav",
+   "data/wav8k/dev-clean/6319/64726/6319-64726-0018.wav",
+   "data/wav8k/dev-clean/6345/64257/6345-64257-0011.wav",
+   "data/wav8k/dev-clean/6345/64257/6345-64257-0013.wav",
+   "data/wav8k/dev-clean/652/129742/652-129742-0010.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0003.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0012.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0024.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0028.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0033.wav",
+   "data/wav8k/dev-clean/777/126732/777-126732-0000.wav",
+   "data/wav8k/dev-clean/777/126732/777-126732-0058.wav",
+   "data/wav8k/dev-clean/7850/281318/7850-281318-0014.wav",
+   "data/wav8k/dev-clean/7850/281318/7850-281318-0018.wav",
+   "data/wav8k/dev-clean/7850/286674/7850-286674-0007.wav",
+   "data/wav8k/dev-clean/7976/105575/7976-105575-0022.wav",
+   "data/wav8k/dev-clean/7976/110523/7976-110523-0018.wav",
+   "data/wav8k/dev-clean/8297/275154/8297-275154-0021.wav",
+   "data/wav8k/dev-clean/8297/275155/8297-275155-0005.wav",
+   "data/wav8k/dev-clean/84/121123/84-121123-0025.wav",
+   "data/wav8k/dev-clean/8842/302196/8842-302196-0001.wav"
+  ],
+  "source_sha256": {
+   "evaluate_coder.py": "8897bba661b3aa63c1c7e0cdceaaa8af5b55f8c632fc0b7fb119e227410c5a05",
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "gru_predictor.py": "91b1655cb1c372ba3464a8719b83ec40a55ba97e34a20706aa7f58c66753afed",
+   "codec_settings.py": "69cd9ff2dba7000d5846c64b104ad67e1d11ef24f5f0d9cc732cda7f2e4884fb"
+  }
+ },
+ "checkpoint_records": {
+  "results/gru/pilot_windowed_dirty_h80/best.pt": {
+   "config": {
+    "variant": "windowed",
+    "hidden": 80,
+    "zoneout": 0.05,
+    "window": 10
+   },
+   "best": {
+    "check": 55,
+    "updates": 206250,
+    "epoch": 6,
+    "lr": 6.25e-05,
+    "train_loss": 0.0007588531991466879,
+    "val_loss": 0.0007865355273244477,
+    "per_setting": {
+     "mulaw_2": {
+      "mse": 0.001498776084783386,
+      "gain_db": 4.84053130091556
+     },
+     "mulaw_3": {
+      "mse": 0.0008299610286523367,
+      "gain_db": 7.407321844684813
+     },
+     "mulaw_4": {
+      "mse": 0.0006048422783826437,
+      "gain_db": 8.781477440778941
+     },
+     "mulaw_5": {
+      "mse": 0.0005257402604885771,
+      "gain_db": 9.390186487652436
+     },
+     "alaw_2": {
+      "mse": 0.0014682356672728672,
+      "gain_db": 4.929941147408637
+     },
+     "alaw_3": {
+      "mse": 0.0008089662000192299,
+      "gain_db": 7.518595083190341
+     },
+     "alaw_4": {
+      "mse": 0.0005950765341617686,
+      "gain_db": 8.852170598169206
+     },
+     "alaw_5": {
+      "mse": 0.0005218899063780786,
+      "gain_db": 9.422109872940771
+     },
+     "uniform_2": {
+      "mse": 0.0010649464173398094,
+      "gain_db": 6.32462127903802
+     },
+     "uniform_3": {
+      "mse": 0.0007919995876940283,
+      "gain_db": 7.610649292490695
+     },
+     "uniform_4": {
+      "mse": 0.0006448611951482745,
+      "gain_db": 8.50323640918464
+     },
+     "uniform_5": {
+      "mse": 0.0005635541042246287,
+      "gain_db": 9.088542677603838
+     },
+     "jayant_2": {
+      "mse": 0.0009243283232707417,
+      "gain_db": 6.93963623856787
+     },
+     "jayant_3": {
+      "mse": 0.0006573820541940616,
+      "gain_db": 8.419720406033875
+     },
+     "jayant_4": {
+      "mse": 0.0005635155611008072,
+      "gain_db": 9.088839714539752
+     },
+     "jayant_5": {
+      "mse": 0.000520493234079923,
+      "gain_db": 9.433747962843832
+     }
+    }
+   }
+  }
+ },
+ "data_dir": "data/wav8k/dev-clean",
+ "file_list": null,
+ "n_files": 100,
+ "seed": 0,
+ "jobs": 12,
+ "started_utc": "2026-11-26T04:53:07Z",
+ "ended_utc": "2026-11-26T06:00:40Z",
+ "reason_ended": "completed",
+ "rows_written": 1600
+}

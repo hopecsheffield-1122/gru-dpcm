@@ -1,0 +1,7 @@
+results/gru/pilot_stateful_dirty_h48/best.pt: stateful, hidden 48, zoneout 0.05
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: jayant 4 bits, qparam [0.8461316519840163, 0.9183947693681647, 1.0480788673711594, 1.2169633733070295, 1.4110423705988564, 1.6212931478277641, 1.8421868935248897, 2.0703197361929657]; samples 11600 to 13599 (1.450 to 1.700 s)
+manual step check 2.22e-16; prediction check 0.00e+00 of RMS
+wrote results/gru_gates/pilot_stateful_dirty_h48/84-121123-0000_jayant4_1.45-1.7s.npz
+wrote results/gru_gates/pilot_stateful_dirty_h48/84-121123-0000_jayant4_1.45-1.7s_run.json
+wrote results/gru_gates/pilot_stateful_dirty_h48/figures/84-121123-0000_jayant4_1.45-1.7s_gates.png
+wrote results/gru_gates/pilot_stateful_dirty_h48/figures/84-121123-0000_jayant4_1.45-1.7s_gates_detail.png

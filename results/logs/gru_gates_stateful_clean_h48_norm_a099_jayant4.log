@@ -1,0 +1,7 @@
+results/gru/stateful_clean_h48_norm_a099/best.pt: stateful, hidden 48, zoneout 0.05, gain normalization {'alpha': 0.99, 'floor': 0.000707, 'ceiling': 1.0}
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: jayant 4 bits, qparam [0.8461316519840163, 0.9183947693681647, 1.0480788673711594, 1.2169633733070295, 1.4110423705988564, 1.6212931478277641, 1.8421868935248897, 2.0703197361929657]; samples 3800 to 5799 (0.475 to 0.725 s)
+manual step check 2.22e-16; prediction check 0.00e+00 of RMS
+wrote results/gru_gates/stateful_clean_h48_norm_a099/84-121123-0000_jayant4_0.475-0.725s.npz
+wrote results/gru_gates/stateful_clean_h48_norm_a099/84-121123-0000_jayant4_0.475-0.725s_run.json
+wrote results/gru_gates/stateful_clean_h48_norm_a099/figures/84-121123-0000_jayant4_0.475-0.725s_gates.png
+wrote results/gru_gates/stateful_clean_h48_norm_a099/figures/84-121123-0000_jayant4_0.475-0.725s_gates_detail.png

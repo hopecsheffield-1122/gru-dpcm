@@ -1,0 +1,570 @@
+{
+ "command": "scripts/src/evaluate_coder.py --data-dir data/wav8k/dev-clean --n-files 100 --seed 0 --out results/eval/pilot_windowed_h16_to_h64_fixedlaws_100.csv --predictor gru --model results/gru/pilot_windowed_dirty_h16/best.pt results/gru/pilot_windowed_dirty_h32/best.pt results/gru/pilot_windowed_dirty_h48/best.pt results/gru/pilot_windowed_dirty_h64/best.pt --quantizers mulaw alaw uniform --bits 2 3 4 5 --jobs 20",
+ "settings": {
+  "predictor": "gru",
+  "predictors": [
+   {
+    "kind": "gru",
+    "model": "results/gru/pilot_windowed_dirty_h16/best.pt"
+   },
+   {
+    "kind": "gru",
+    "model": "results/gru/pilot_windowed_dirty_h32/best.pt"
+   },
+   {
+    "kind": "gru",
+    "model": "results/gru/pilot_windowed_dirty_h48/best.pt"
+   },
+   {
+    "kind": "gru",
+    "model": "results/gru/pilot_windowed_dirty_h64/best.pt"
+   }
+  ],
+  "checkpoints": {
+   "results/gru/pilot_windowed_dirty_h16/best.pt": {
+    "sha256": "c24f906c0dbb82d1b2abd7db5fe4b6864ea8ab650c5a4f7a58ed3ccf0ebc43fd",
+    "variant": "windowed",
+    "hidden": 16,
+    "history": "dirty",
+    "best_check": 55
+   },
+   "results/gru/pilot_windowed_dirty_h32/best.pt": {
+    "sha256": "7c987f7faba05b789ca7055113a7a2b5e07c90aeeb172d4a95119c6eab929b5d",
+    "variant": "windowed",
+    "hidden": 32,
+    "history": "dirty",
+    "best_check": 55
+   },
+   "results/gru/pilot_windowed_dirty_h48/best.pt": {
+    "sha256": "41698719bf8bf6bddd8f24fff839bad7039fe14db9b36b13844ce6cecd4d0a58",
+    "variant": "windowed",
+    "hidden": 48,
+    "history": "dirty",
+    "best_check": 55
+   },
+   "results/gru/pilot_windowed_dirty_h64/best.pt": {
+    "sha256": "2b45876dda4273c7652205152686f47d0f5fca070a0ecd9f8a1e20605abbb2b0",
+    "variant": "windowed",
+    "hidden": 64,
+    "history": "dirty",
+    "best_check": 55
+   }
+  },
+  "settings": [
+   [
+    "mulaw",
+    2,
+    0.2
+   ],
+   [
+    "mulaw",
+    3,
+    0.4
+   ],
+   [
+    "mulaw",
+    4,
+    0.8
+   ],
+   [
+    "mulaw",
+    5,
+    0.8
+   ],
+   [
+    "alaw",
+    2,
+    0.2
+   ],
+   [
+    "alaw",
+    3,
+    0.4
+   ],
+   [
+    "alaw",
+    4,
+    0.8
+   ],
+   [
+    "alaw",
+    5,
+    0.8
+   ],
+   [
+    "uniform",
+    2,
+    0.15
+   ],
+   [
+    "uniform",
+    3,
+    0.2
+   ],
+   [
+    "uniform",
+    4,
+    0.2
+   ],
+   [
+    "uniform",
+    5,
+    0.3
+   ]
+  ],
+  "segsnr": {
+   "segment": 128,
+   "discard_rms": 0.000707,
+   "compare_rms": 0.001
+  },
+  "files": [
+   "data/wav8k/dev-clean/1272/128104/1272-128104-0007.wav",
+   "data/wav8k/dev-clean/1272/128104/1272-128104-0014.wav",
+   "data/wav8k/dev-clean/1272/135031/1272-135031-0006.wav",
+   "data/wav8k/dev-clean/1272/141231/1272-141231-0003.wav",
+   "data/wav8k/dev-clean/1272/141231/1272-141231-0018.wav",
+   "data/wav8k/dev-clean/1462/170138/1462-170138-0001.wav",
+   "data/wav8k/dev-clean/1462/170138/1462-170138-0015.wav",
+   "data/wav8k/dev-clean/1462/170142/1462-170142-0005.wav",
+   "data/wav8k/dev-clean/1462/170142/1462-170142-0030.wav",
+   "data/wav8k/dev-clean/1673/143397/1673-143397-0007.wav",
+   "data/wav8k/dev-clean/1673/143397/1673-143397-0008.wav",
+   "data/wav8k/dev-clean/174/168635/174-168635-0003.wav",
+   "data/wav8k/dev-clean/174/168635/174-168635-0017.wav",
+   "data/wav8k/dev-clean/174/50561/174-50561-0003.wav",
+   "data/wav8k/dev-clean/1919/142785/1919-142785-0060.wav",
+   "data/wav8k/dev-clean/1988/147956/1988-147956-0028.wav",
+   "data/wav8k/dev-clean/1993/147965/1993-147965-0008.wav",
+   "data/wav8k/dev-clean/1993/147966/1993-147966-0004.wav",
+   "data/wav8k/dev-clean/2086/149220/2086-149220-0013.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0011.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0012.wav",
+   "data/wav8k/dev-clean/2277/149896/2277-149896-0032.wav",
+   "data/wav8k/dev-clean/2277/149897/2277-149897-0005.wav",
+   "data/wav8k/dev-clean/2277/149897/2277-149897-0021.wav",
+   "data/wav8k/dev-clean/2412/153954/2412-153954-0014.wav",
+   "data/wav8k/dev-clean/2428/83699/2428-83699-0000.wav",
+   "data/wav8k/dev-clean/2428/83699/2428-83699-0027.wav",
+   "data/wav8k/dev-clean/2428/83705/2428-83705-0019.wav",
+   "data/wav8k/dev-clean/2428/83705/2428-83705-0039.wav",
+   "data/wav8k/dev-clean/251/118436/251-118436-0020.wav",
+   "data/wav8k/dev-clean/251/137823/251-137823-0022.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0000.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0006.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0015.wav",
+   "data/wav8k/dev-clean/2803/161169/2803-161169-0016.wav",
+   "data/wav8k/dev-clean/2902/9006/2902-9006-0014.wav",
+   "data/wav8k/dev-clean/2902/9006/2902-9006-0016.wav",
+   "data/wav8k/dev-clean/2902/9008/2902-9008-0012.wav",
+   "data/wav8k/dev-clean/3000/15664/3000-15664-0007.wav",
+   "data/wav8k/dev-clean/3081/166546/3081-166546-0011.wav",
+   "data/wav8k/dev-clean/3081/166546/3081-166546-0025.wav",
+   "data/wav8k/dev-clean/3170/137482/3170-137482-0028.wav",
+   "data/wav8k/dev-clean/3536/23268/3536-23268-0025.wav",
+   "data/wav8k/dev-clean/3536/8226/3536-8226-0024.wav",
+   "data/wav8k/dev-clean/3576/138058/3576-138058-0008.wav",
+   "data/wav8k/dev-clean/3576/138058/3576-138058-0023.wav",
+   "data/wav8k/dev-clean/3752/4943/3752-4943-0006.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0011.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0023.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0043.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0044.wav",
+   "data/wav8k/dev-clean/3752/4944/3752-4944-0047.wav",
+   "data/wav8k/dev-clean/3853/163249/3853-163249-0006.wav",
+   "data/wav8k/dev-clean/3853/163249/3853-163249-0017.wav",
+   "data/wav8k/dev-clean/422/122949/422-122949-0026.wav",
+   "data/wav8k/dev-clean/5338/24615/5338-24615-0001.wav",
+   "data/wav8k/dev-clean/5338/284437/5338-284437-0018.wav",
+   "data/wav8k/dev-clean/5338/284437/5338-284437-0029.wav",
+   "data/wav8k/dev-clean/5536/43359/5536-43359-0009.wav",
+   "data/wav8k/dev-clean/5536/43363/5536-43363-0014.wav",
+   "data/wav8k/dev-clean/5536/43363/5536-43363-0017.wav",
+   "data/wav8k/dev-clean/5694/64025/5694-64025-0019.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0011.wav",
+   "data/wav8k/dev-clean/5694/64029/5694-64029-0029.wav",
+   "data/wav8k/dev-clean/5694/64038/5694-64038-0013.wav",
+   "data/wav8k/dev-clean/5895/34615/5895-34615-0016.wav",
+   "data/wav8k/dev-clean/5895/34622/5895-34622-0009.wav",
+   "data/wav8k/dev-clean/5895/34629/5895-34629-0014.wav",
+   "data/wav8k/dev-clean/5895/34629/5895-34629-0033.wav",
+   "data/wav8k/dev-clean/6241/61943/6241-61943-0009.wav",
+   "data/wav8k/dev-clean/6241/61946/6241-61946-0023.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0007.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0018.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0022.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0023.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0024.wav",
+   "data/wav8k/dev-clean/6295/244435/6295-244435-0031.wav",
+   "data/wav8k/dev-clean/6313/66129/6313-66129-0008.wav",
+   "data/wav8k/dev-clean/6313/66129/6313-66129-0022.wav",
+   "data/wav8k/dev-clean/6313/76958/6313-76958-0006.wav",
+   "data/wav8k/dev-clean/6319/64726/6319-64726-0018.wav",
+   "data/wav8k/dev-clean/6345/64257/6345-64257-0011.wav",
+   "data/wav8k/dev-clean/6345/64257/6345-64257-0013.wav",
+   "data/wav8k/dev-clean/652/129742/652-129742-0010.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0003.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0012.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0024.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0028.wav",
+   "data/wav8k/dev-clean/652/130726/652-130726-0033.wav",
+   "data/wav8k/dev-clean/777/126732/777-126732-0000.wav",
+   "data/wav8k/dev-clean/777/126732/777-126732-0058.wav",
+   "data/wav8k/dev-clean/7850/281318/7850-281318-0014.wav",
+   "data/wav8k/dev-clean/7850/281318/7850-281318-0018.wav",
+   "data/wav8k/dev-clean/7850/286674/7850-286674-0007.wav",
+   "data/wav8k/dev-clean/7976/105575/7976-105575-0022.wav",
+   "data/wav8k/dev-clean/7976/110523/7976-110523-0018.wav",
+   "data/wav8k/dev-clean/8297/275154/8297-275154-0021.wav",
+   "data/wav8k/dev-clean/8297/275155/8297-275155-0005.wav",
+   "data/wav8k/dev-clean/84/121123/84-121123-0025.wav",
+   "data/wav8k/dev-clean/8842/302196/8842-302196-0001.wav"
+  ],
+  "source_sha256": {
+   "evaluate_coder.py": "8897bba661b3aa63c1c7e0cdceaaa8af5b55f8c632fc0b7fb119e227410c5a05",
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "gru_predictor.py": "91b1655cb1c372ba3464a8719b83ec40a55ba97e34a20706aa7f58c66753afed",
+   "codec_settings.py": "69cd9ff2dba7000d5846c64b104ad67e1d11ef24f5f0d9cc732cda7f2e4884fb"
+  }
+ },
+ "checkpoint_records": {
+  "results/gru/pilot_windowed_dirty_h16/best.pt": {
+   "config": {
+    "variant": "windowed",
+    "hidden": 16,
+    "zoneout": 0.05,
+    "window": 10
+   },
+   "best": {
+    "check": 55,
+    "updates": 206250,
+    "epoch": 6,
+    "lr": 6.25e-05,
+    "train_loss": 0.0008590510478243232,
+    "val_loss": 0.00088191264785402,
+    "per_setting": {
+     "mulaw_2": {
+      "mse": 0.0016634418673025064,
+      "gain_db": 4.387822566720889
+     },
+     "mulaw_3": {
+      "mse": 0.0009239318074376706,
+      "gain_db": 6.941499662856161
+     },
+     "mulaw_4": {
+      "mse": 0.0006803878927857892,
+      "gain_db": 8.270333078268235
+     },
+     "mulaw_5": {
+      "mse": 0.0006131420792109315,
+      "gain_db": 8.722287624865796
+     },
+     "alaw_2": {
+      "mse": 0.001631728180644989,
+      "gain_db": 4.47142070698427
+     },
+     "alaw_3": {
+      "mse": 0.0009012654338749949,
+      "gain_db": 7.049371698081113
+     },
+     "alaw_4": {
+      "mse": 0.0006713636929373129,
+      "gain_db": 8.32832033663502
+     },
+     "alaw_5": {
+      "mse": 0.0006092106149198077,
+      "gain_db": 8.750224228485974
+     },
+     "uniform_2": {
+      "mse": 0.0011864511591170664,
+      "gain_db": 5.855400197881817
+     },
+     "uniform_3": {
+      "mse": 0.0008805408499653188,
+      "gain_db": 7.1504037623191055
+     },
+     "uniform_4": {
+      "mse": 0.000733627966905763,
+      "gain_db": 7.943140058701483
+     },
+     "uniform_5": {
+      "mse": 0.0006452839850983659,
+      "gain_db": 8.500389979934456
+     },
+     "jayant_2": {
+      "mse": 0.0009870840859265953,
+      "gain_db": 6.654357346147037
+     },
+     "jayant_3": {
+      "mse": 0.000730180867391129,
+      "gain_db": 7.96359435614808
+     },
+     "jayant_4": {
+      "mse": 0.0006453286148542646,
+      "gain_db": 8.500089619365777
+     },
+     "jayant_5": {
+      "mse": 0.0006076332672918177,
+      "gain_db": 8.761483417352835
+     }
+    }
+   }
+  },
+  "results/gru/pilot_windowed_dirty_h32/best.pt": {
+   "config": {
+    "variant": "windowed",
+    "hidden": 32,
+    "zoneout": 0.05,
+    "window": 10
+   },
+   "best": {
+    "check": 55,
+    "updates": 206250,
+    "epoch": 6,
+    "lr": 0.000125,
+    "train_loss": 0.0008028298497665674,
+    "val_loss": 0.0008239544922226486,
+    "per_setting": {
+     "mulaw_2": {
+      "mse": 0.0015522120936215412,
+      "gain_db": 4.688388219538571
+     },
+     "mulaw_3": {
+      "mse": 0.0008707514138339948,
+      "gain_db": 7.198956964575922
+     },
+     "mulaw_4": {
+      "mse": 0.0006363100108310238,
+      "gain_db": 8.56121128864768
+     },
+     "mulaw_5": {
+      "mse": 0.000560246224584706,
+      "gain_db": 9.11410946178285
+     },
+     "alaw_2": {
+      "mse": 0.001520961670452119,
+      "gain_db": 4.77671615155036
+     },
+     "alaw_3": {
+      "mse": 0.0008488934042057369,
+      "gain_db": 7.3093672556797085
+     },
+     "alaw_4": {
+      "mse": 0.0006267051679250598,
+      "gain_db": 8.627266087636528
+     },
+     "alaw_5": {
+      "mse": 0.0005566313840991,
+      "gain_db": 9.142221955854508
+     },
+     "uniform_2": {
+      "mse": 0.0011043293335974403,
+      "gain_db": 6.166912765423195
+     },
+     "uniform_3": {
+      "mse": 0.0008248362043977005,
+      "gain_db": 7.434221696409038
+     },
+     "uniform_4": {
+      "mse": 0.0006835209283204953,
+      "gain_db": 8.250380682381754
+     },
+     "uniform_5": {
+      "mse": 0.0005980570716732977,
+      "gain_db": 8.83047254724477
+     },
+     "jayant_2": {
+      "mse": 0.0009550825848297489,
+      "gain_db": 6.79748958626683
+     },
+     "jayant_3": {
+      "mse": 0.0006883072720759,
+      "gain_db": 8.220075267815492
+     },
+     "jayant_4": {
+      "mse": 0.0005980435474314521,
+      "gain_db": 8.830570758106163
+     },
+     "jayant_5": {
+      "mse": 0.0005583835636830627,
+      "gain_db": 9.128572586354798
+     }
+    }
+   }
+  },
+  "results/gru/pilot_windowed_dirty_h48/best.pt": {
+   "config": {
+    "variant": "windowed",
+    "hidden": 48,
+    "zoneout": 0.05,
+    "window": 10
+   },
+   "best": {
+    "check": 55,
+    "updates": 206250,
+    "epoch": 6,
+    "lr": 0.000125,
+    "train_loss": 0.0007811848542187363,
+    "val_loss": 0.0008058144477483698,
+    "per_setting": {
+     "mulaw_2": {
+      "mse": 0.0015281219006971487,
+      "gain_db": 4.756318847716585
+     },
+     "mulaw_3": {
+      "mse": 0.0008535768433382421,
+      "gain_db": 7.285472601362026
+     },
+     "mulaw_4": {
+      "mse": 0.0006200992153578373,
+      "gain_db": 8.673287029368158
+     },
+     "mulaw_5": {
+      "mse": 0.0005428564399266023,
+      "gain_db": 9.251048905034533
+     },
+     "alaw_2": {
+      "mse": 0.0014977089208163825,
+      "gain_db": 4.843624681599154
+     },
+     "alaw_3": {
+      "mse": 0.0008323231820558388,
+      "gain_db": 7.394978938791066
+     },
+     "alaw_4": {
+      "mse": 0.0006105576954666582,
+      "gain_db": 8.740631752914389
+     },
+     "alaw_5": {
+      "mse": 0.0005390430957565654,
+      "gain_db": 9.281663969266052
+     },
+     "uniform_2": {
+      "mse": 0.0010857205250476138,
+      "gain_db": 6.240718367067775
+     },
+     "uniform_3": {
+      "mse": 0.0008076428914600154,
+      "gain_db": 7.525705098054335
+     },
+     "uniform_4": {
+      "mse": 0.0006659108278296532,
+      "gain_db": 8.363738080936278
+     },
+     "uniform_5": {
+      "mse": 0.0005819677043647144,
+      "gain_db": 8.948910001091788
+     },
+     "jayant_2": {
+      "mse": 0.0009362066589915696,
+      "gain_db": 6.884181589250982
+     },
+     "jayant_3": {
+      "mse": 0.0006730227392361305,
+      "gain_db": 8.31760146888523
+     },
+     "jayant_4": {
+      "mse": 0.0005809454614816317,
+      "gain_db": 8.956545215322304
+     },
+     "jayant_5": {
+      "mse": 0.0005373270621473127,
+      "gain_db": 9.29551170655616
+     }
+    }
+   }
+  },
+  "results/gru/pilot_windowed_dirty_h64/best.pt": {
+   "config": {
+    "variant": "windowed",
+    "hidden": 64,
+    "zoneout": 0.05,
+    "window": 10
+   },
+   "best": {
+    "check": 55,
+    "updates": 206250,
+    "epoch": 6,
+    "lr": 0.000125,
+    "train_loss": 0.000768050217271472,
+    "val_loss": 0.0007939945917872439,
+    "per_setting": {
+     "mulaw_2": {
+      "mse": 0.0015075469987260086,
+      "gain_db": 4.815190243229476
+     },
+     "mulaw_3": {
+      "mse": 0.0008380517120374157,
+      "gain_db": 7.365190671224574
+     },
+     "mulaw_4": {
+      "mse": 0.0006111712767131833,
+      "gain_db": 8.73626949290358
+     },
+     "mulaw_5": {
+      "mse": 0.0005320964016974415,
+      "gain_db": 9.337995627321622
+     },
+     "alaw_2": {
+      "mse": 0.0014773209001092923,
+      "gain_db": 4.903150427829789
+     },
+     "alaw_3": {
+      "mse": 0.0008170693167699695,
+      "gain_db": 7.4753098291301034
+     },
+     "alaw_4": {
+      "mse": 0.000601606493545819,
+      "gain_db": 8.804773695068674
+     },
+     "alaw_5": {
+      "mse": 0.0005284392741449694,
+      "gain_db": 9.367947973997293
+     },
+     "uniform_2": {
+      "mse": 0.001072487740109453,
+      "gain_db": 6.29397548399618
+     },
+     "uniform_3": {
+      "mse": 0.0007983129762732726,
+      "gain_db": 7.576166961300947
+     },
+     "uniform_4": {
+      "mse": 0.0006545438875553818,
+      "gain_db": 8.43851113184525
+     },
+     "uniform_5": {
+      "mse": 0.0005706536230837244,
+      "gain_db": 9.034173058004109
+     },
+     "jayant_2": {
+      "mse": 0.0009308341709302027,
+      "gain_db": 6.909175668884605
+     },
+     "jayant_3": {
+      "mse": 0.0006655141633832596,
+      "gain_db": 8.36632582243835
+     },
+     "jayant_4": {
+      "mse": 0.0005711141451247851,
+      "gain_db": 9.030669680213247
+     },
+     "jayant_5": {
+      "mse": 0.0005271503883917233,
+      "gain_db": 9.378553539180022
+     }
+    }
+   }
+  }
+ },
+ "data_dir": "data/wav8k/dev-clean",
+ "file_list": null,
+ "n_files": 100,
+ "seed": 0,
+ "jobs": 20,
+ "started_utc": "2026-11-26T17:38:01Z",
+ "ended_utc": "2026-11-26T19:12:15Z",
+ "reason_ended": "completed",
+ "rows_written": 4800
+}

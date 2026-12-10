@@ -1,0 +1,36 @@
+============================= test session starts ==============================
+platform linux -- Python 3.14.4, pytest-9.2.0, pluggy-1.7.0 -- /home/hope/speech_final/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/hope/speech_final
+plugins: platformdirs-4.14.8
+collecting ... collected 27 items
+
+scripts/tests/test_fit_fixed_lpc.py::TestOutputs::test_one_vector_per_order_lag_one_first PASSED [  3%]
+scripts/tests/test_fit_fixed_lpc.py::TestOutputs::test_run_record_describes_the_run PASSED [  7%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_rxx_is_eq_11_35_on_the_joined_sequence PASSED [ 11%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_break_leaving_out_the_pairs_across_file_joins_is_detected PASSED [ 14%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[1] PASSED [ 18%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[2] PASSED [ 22%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_coefficients_solve_eq_11_34[4] PASSED [ 25%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_each_order_is_solved_on_its_own PASSED [ 29%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[1] PASSED [ 33%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[2] PASSED [ 37%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheJoinedSequence::test_reference_variance_ratio[4] PASSED [ 40%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheKnownSignal::test_reference_recovers_the_ar2_coefficients PASSED [ 44%]
+scripts/tests/test_fit_fixed_lpc.py::TestAgainstTheKnownSignal::test_reference_variance_ratio_matches_the_closed_form PASSED [ 48%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_all_files_joins_in_sorted_path_order PASSED [ 51%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_break_join_order_changes_the_result PASSED [ 55%]
+scripts/tests/test_fit_fixed_lpc.py::TestFileSelection::test_n_files_draw_is_repeatable_and_sorted PASSED [ 59%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_does_not_overwrite PASSED [ 62%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_all_files_with_n_files PASSED [ 66%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_data_dir_without_a_selection PASSED [ 70%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_more_files_asked_for_than_found PASSED [ 74%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_order_listed_twice_or_below_one PASSED [ 77%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_out_is_not_npz PASSED [ 81%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_duplicate_in_the_file_list PASSED [ 85%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_file_in_the_list_is_missing PASSED [ 88%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_two_sample_rates PASSED [ 92%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_file_shorter_than_the_largest_order PASSED [ 96%]
+scripts/tests/test_fit_fixed_lpc.py::TestRefusals::test_break_stereo_file PASSED [100%]
+
+============================= 27 passed in 12.19s ==============================

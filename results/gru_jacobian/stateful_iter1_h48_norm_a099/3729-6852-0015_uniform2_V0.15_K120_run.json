@@ -1,0 +1,51 @@
+{
+ "written": "2026-12-02 05:35:37",
+ "model": "results/gru/stateful_iter1_h48_norm_a099/best.pt",
+ "model_sha256": "5c1957a61a3d3d3f3a4719fe829c8a59e6991bc9dc60f156e70fb0772c6b2026",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05,
+  "norm": {
+   "alpha": 0.99,
+   "floor": 0.000707,
+   "ceiling": 1.0
+  }
+ },
+ "wav": "data/wav8k/test-clean/3729/6852/3729-6852-0015.wav",
+ "fs": 8000,
+ "quantizer": "uniform",
+ "bits": 2,
+ "qparam": 0.15,
+ "hop": 20,
+ "backward": {
+  "kind": "backward",
+  "order": 50,
+  "frame": 20,
+  "window": 120,
+  "wncf": 1.0001
+ },
+ "fixed": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "active_rms": 0.000707,
+ "active_rule": "RMS of the 128 reference samples before n >= 0.000707",
+ "taps": "level held (taps_through_level: through the level)",
+ "torch": "2.15.0+cu132",
+ "prediction_check": 1.9974005830282935e-14,
+ "encode_seconds_wall_clock": 1.1,
+ "lags": 120,
+ "summary": [
+  "positions: 1037, active: 941",
+  "active positions with all taps exactly zero: 0 (left out of the tap lines below)",
+  "offset RMS / xe RMS:            0.7910   (0 for a linear predictor)",
+  "step sensitivity d xe / d log2(step), RMS: 2.871e-04; RMS / xe RMS: 2.812e-02",
+  "tap spread (RMS distance of the taps from their mean / norm of the mean): 2.8728   (0 for a fixed predictor)",
+  "gain-normalized model: the taps above and below are with the level held. Energy of (through-level taps - taps) / energy of the taps, median over positions: 2.362e-03",
+  "offset RMS / xe RMS with the through-level taps: 0.4480   (pulled toward 0 by the level route; not a measure of linearity, file header)",
+  "lag holding 99% of the tap energy WITHIN the 120 lags: median 103, 95th percentile 118",
+  "share of tap energy in the last 20 lags (101 to 120): median 1.31e-02, largest 2.55e-01   (small = 120 lags are enough)"
+ ]
+}

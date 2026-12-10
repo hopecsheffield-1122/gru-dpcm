@@ -1,0 +1,15 @@
+results/gru/pilot_windowed_dirty_h80/best.pt: windowed, hidden 80, zoneout 0.05
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: 16720 samples at 8000 Hz; jayant 2 bits, qparam [0.8, 1.6]
+bit depth R = 2. A sum above R: no coder at R bits per sample can hold the loop. A sum below R: some coder can; that is not a statement about this quantizer.
+1. Silent fixed point ([NE] Theorem 3)
+   settled after 0 steps; prediction at silence -3.088e-04
+   largest |eigenvalue| of the loop (M): 1.0138; eigenvalues with |eta| >= 1: 1; bits needed: 0.020
+2. Along the file, on the coder's reconstruction and steps: Jacobian frozen at each position. BEYOND what [TM] and [NE] prove.
+   positions: 829, active: 595
+   active positions with an eigenvalue |eta| >= 1: 141 (23.7%)
+   bits needed: median 0.000, 95th percentile 0.197, largest 0.897
+   active positions where bits needed exceeds R = 2: 0 (0.0%)
+   largest |eigenvalue| of the loop: median 0.9787, largest 1.2976
+3. Fixed LPC, order 10 (control): largest |root| 0.8341; roots with |z| >= 1: 0; bits needed: 0.000
+wrote results/gru_loop_eigen/pilot_windowed_dirty_h80/84-121123-0000_jayant2.npz
+wrote results/gru_loop_eigen/pilot_windowed_dirty_h80/84-121123-0000_jayant2_run.json

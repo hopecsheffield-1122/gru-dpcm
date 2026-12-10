@@ -1,0 +1,30 @@
+{
+ "written": "2026-11-26 14:47:24",
+ "model": "results/gru/pilot_stateful_dirty_h48/best.pt",
+ "model_sha256": "88382d0a1a11ce0018185380b1c0501e10029ecbf2b36f1b108261196db401f9",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 4,
+ "qparam": [
+  0.8461316519840163,
+  0.9183947693681647,
+  1.0480788673711594,
+  1.2169633733070295,
+  1.4110423705988564,
+  1.6212931478277641,
+  1.8421868935248897,
+  2.0703197361929657
+ ],
+ "first_sample": 11600,
+ "last_sample": 13599,
+ "stretch_rule": "given by --start",
+ "torch": "2.15.0+cu132",
+ "manual_step_check": 2.220446049250313e-16,
+ "prediction_check": 0.0
+}

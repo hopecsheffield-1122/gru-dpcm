@@ -1,0 +1,102 @@
+{
+ "command": "scripts/src/gain_by_level.py --val-dir data/gru_dataset/dev-clean_fixed --n-files 2703 --model results/gru/pilot_windowed_dirty_h32/best.pt --device cuda --jobs 4 --out-dir results/checks/gain_by_level_pilot_windowed_dirty_h32_first",
+ "model": "results/gru/pilot_windowed_dirty_h32/best.pt",
+ "model_sha256": "97c54b3993538ebf50c1a393e99247db1bfb9910ce2362aa3746da57c6a1fe14",
+ "checkpoint_config": {
+  "variant": "windowed",
+  "hidden": 32,
+  "zoneout": 0.05,
+  "window": 10
+ },
+ "checkpoint_best": {
+  "check": 1,
+  "updates": 3750,
+  "epoch": 1,
+  "lr": 0.001,
+  "train_loss": 0.0011987195370563616,
+  "val_loss": 0.0012746959742413737,
+  "per_setting": {
+   "mulaw_2": {
+    "mse": 0.002042019659610083,
+    "gain_db": 3.497299657947175
+   },
+   "mulaw_3": {
+    "mse": 0.001260419407192608,
+    "gain_db": 5.592748031868267
+   },
+   "mulaw_4": {
+    "mse": 0.001074682376751171,
+    "gain_db": 6.285097576207645
+   },
+   "mulaw_5": {
+    "mse": 0.001032859572438521,
+    "gain_db": 6.457486058834402
+   },
+   "alaw_2": {
+    "mse": 0.002012787163411256,
+    "gain_db": 3.5599203069723933
+   },
+   "alaw_3": {
+    "mse": 0.0012440333188486646,
+    "gain_db": 5.649578725635945
+   },
+   "alaw_4": {
+    "mse": 0.0010672710968445802,
+    "gain_db": 6.315151364506068
+   },
+   "alaw_5": {
+    "mse": 0.0010259416095732747,
+    "gain_db": 6.486672407009015
+   },
+   "uniform_2": {
+    "mse": 0.0015999704424237917,
+    "gain_db": 4.556779251006927
+   },
+   "uniform_3": {
+    "mse": 0.0013011724970086623,
+    "gain_db": 5.4545500976162735
+   },
+   "uniform_4": {
+    "mse": 0.0011639043663548353,
+    "gain_db": 5.938725873145481
+   },
+   "uniform_5": {
+    "mse": 0.001068545316635966,
+    "gain_db": 6.309969395809759
+   },
+   "jayant_2": {
+    "mse": 0.0013267116023344444,
+    "gain_db": 5.3701335761035836
+   },
+   "jayant_3": {
+    "mse": 0.0011097225549920816,
+    "gain_db": 6.145754716362629
+   },
+   "jayant_4": {
+    "mse": 0.001045171917037581,
+    "gain_db": 6.406021526952053
+   },
+   "jayant_5": {
+    "mse": 0.0010199226864044592,
+    "gain_db": 6.512226327335352
+   }
+  }
+ },
+ "history": "dirty",
+ "val_dir": "data/gru_dataset/dev-clean_fixed",
+ "n_files": 2703,
+ "median_level_db": -24.644770923568803,
+ "band_db": 5.0,
+ "fixed_predictor": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "seconds": 580.1873068809509,
+ "source_sha256": {
+  "gain_by_level.py": "a5868f46328e963706a269d72241ac480ef905ab633f991420a2eb5b96e61302",
+  "train_gru.py": "5b2a9f7ba22564f8bd7dcd58dd779bb099b8448d20920950abdf86764e8b1d7e",
+  "gru_predictor.py": "91b1655cb1c372ba3464a8719b83ec40a55ba97e34a20706aa7f58c66753afed",
+  "codec_settings.py": "c6d39b13e0a7bfbb48120c2ce16e4557735d550358958d15793ef0032743b53a"
+ }
+}

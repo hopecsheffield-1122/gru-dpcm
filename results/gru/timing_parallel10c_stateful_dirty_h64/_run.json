@@ -1,0 +1,160 @@
+{
+ "command": "scripts/src/train_gru.py --train-dir data/gru_dataset/train-clean-100_fixed --val-dir data/gru_dataset/dev-clean_fixed --n-train-files 256 --n-val-files 2703 --variant stateful --history dirty --hidden 64 --files-in-memory 128 --device cuda --jobs 4 --out-dir results/gru/timing_parallel10c_stateful_dirty_h64 --time-updates 30",
+ "timing_run": true,
+ "variant": "stateful",
+ "history": "dirty",
+ "config": {
+  "variant": "stateful",
+  "hidden": 64,
+  "zoneout": 0.05
+ },
+ "training_settings": {
+  "window": 10,
+  "zoneout": 0.05,
+  "optimizer": "adam",
+  "loss": "mse",
+  "lr": 0.001,
+  "lr_factor": 0.5,
+  "lr_patience": 5,
+  "stop_patience": 20,
+  "check_every": 3750,
+  "max_checks": 60,
+  "clip_norm": 1.0,
+  "batch_stateful": 64,
+  "seq_len": 1200,
+  "warmup": 200,
+  "seed": 0,
+  "batch_windowed": 76800
+ },
+ "files_in_memory": 128,
+ "device": "cuda",
+ "jobs": 4,
+ "train_dir": "data/gru_dataset/train-clean-100_fixed",
+ "val_dir": "data/gru_dataset/dev-clean_fixed",
+ "n_train_files": 256,
+ "n_val_files": 2703,
+ "train_samples": 25987482,
+ "val_samples": 155168989,
+ "examples_per_epoch": 21497,
+ "settings": [
+  [
+   "mulaw",
+   2
+  ],
+  [
+   "mulaw",
+   3
+  ],
+  [
+   "mulaw",
+   4
+  ],
+  [
+   "mulaw",
+   5
+  ],
+  [
+   "alaw",
+   2
+  ],
+  [
+   "alaw",
+   3
+  ],
+  [
+   "alaw",
+   4
+  ],
+  [
+   "alaw",
+   5
+  ],
+  [
+   "uniform",
+   2
+  ],
+  [
+   "uniform",
+   3
+  ],
+  [
+   "uniform",
+   4
+  ],
+  [
+   "uniform",
+   5
+  ],
+  [
+   "jayant",
+   2
+  ],
+  [
+   "jayant",
+   3
+  ],
+  [
+   "jayant",
+   4
+  ],
+  [
+   "jayant",
+   5
+  ]
+ ],
+ "dataset": {
+  "predictor": {
+   "kind": "fixed",
+   "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+   "key": "order_10"
+  },
+  "coefs_sha256": "575b502659e45b660f0767b8bc64bc726eb28be96048ed5e2bcf1260b8ca5266",
+  "train_run_json_sha256": "0d83679e86d1af569a7f9bee78dda7ebb1f5329c0e9d4af3f32050235df20fe3",
+  "val_run_json_sha256": "ffab03942e822ea7029af21ea0db4be3586002d2b1a12799c988e967ce64851d",
+  "train_source_sha256": {
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "codec_settings.py": "a6e6ffc5b470180f70a8604129865f69950253cdaa13dd36b9f8bfac98862481",
+   "make_gru_dataset.py": "71239b444d5ad2d1ceaccebba89caefd21f466cd145d56c76574953c6b50f9c1"
+  },
+  "val_source_sha256": {
+   "dpcm_structure.py": "55428463865d936635f376fb2206cc26db681535074fac5b729a44d4fe9798c2",
+   "quantizers.py": "0116c96221a1296737d9841399b4dc7ad8d8c924060412b8e39963b8070c1ac1",
+   "lpc_predictor.py": "813e0e37ddee83d2cde9da3164da1cd6cbed7d9151cfcbe703d1e9003139842a",
+   "codec_settings.py": "a6e6ffc5b470180f70a8604129865f69950253cdaa13dd36b9f8bfac98862481",
+   "make_gru_dataset.py": "71239b444d5ad2d1ceaccebba89caefd21f466cd145d56c76574953c6b50f9c1"
+  }
+ },
+ "source_sha256": {
+  "train_gru.py": "5b2a9f7ba22564f8bd7dcd58dd779bb099b8448d20920950abdf86764e8b1d7e",
+  "gru_predictor.py": "91b1655cb1c372ba3464a8719b83ec40a55ba97e34a20706aa7f58c66753afed",
+  "codec_settings.py": "c6d39b13e0a7bfbb48120c2ce16e4557735d550358958d15793ef0032743b53a"
+ },
+ "versions": {
+  "python": "3.14.4",
+  "torch": "2.15.0+cu132",
+  "numpy": "2.5.5",
+  "cuda_device": "NVIDIA GeForce RTX 5090",
+  "PYTORCH_CUDA_ALLOC_CONF": "expandable_segments:True"
+ },
+ "started_utc": "2026-11-24T23:58:41Z",
+ "ended_utc": "2026-11-25T00:06:11Z",
+ "reason_ended": "timing run",
+ "best": null,
+ "timing": {
+  "updates_timed": 30,
+  "seconds_per_update": 0.5274837732315063,
+  "seconds_reading_files": 3.9099533557891846,
+  "files_read": 128,
+  "updates_per_epoch_about": 337,
+  "hours_per_epoch_training_about": 0.04937834210528267,
+  "validation_seconds": 429.83164978027344,
+  "validation_files": 2703,
+  "validation_loss_after_timing": 0.0038291378692322233,
+  "train_loss_mean": 0.004198645520955324,
+  "clipped_fraction": 0.0
+ },
+ "updates": 30,
+ "checks": 0
+}

@@ -1,0 +1,18 @@
+results/gru/pilot_stateful_dirty_h64/best.pt: stateful, hidden 64, zoneout 0.05
+data/wav8k/dev-clean/84/121123/84-121123-0000.wav: 16720 samples at 8000 Hz; jayant 2 bits, qparam [0.8, 1.6]
+bit depth R = 2. A sum above R: no coder at R bits per sample can hold the loop. A sum below R: some coder can; that is not a statement about this quantizer.
+1. Silent fixed point ([NE] Theorem 3)
+   settled after 2884 steps; prediction at silence 8.717e-04
+   largest |eigenvalue| with the input held (A_h): 0.9925
+   largest |eigenvalue| of the loop (M): 1.0135; eigenvalues with |eta| >= 1: 3; bits needed: 0.053
+   smallest |w^T b| / (|w| |b|) over those eigenvalues: 1.320e-01   (0 = not reachable through the quantizer)
+2. Along the file, on the coder's reconstruction and steps: Jacobian frozen at each position. BEYOND what [TM] and [NE] prove.
+   positions: 829, active: 595
+   active positions with an eigenvalue |eta| >= 1: 369 (62.0%)
+   bits needed: median 0.005, 95th percentile 0.191, largest 0.663
+   active positions where bits needed exceeds R = 2: 0 (0.0%)
+   largest |eigenvalue| of the loop: median 1.0025, largest 1.2284
+   largest |eigenvalue| with the input held (A_h): median 0.9965, largest 1.2290
+3. Fixed LPC, order 10 (control): largest |root| 0.8341; roots with |z| >= 1: 0; bits needed: 0.000
+wrote results/gru_loop_eigen/pilot_stateful_dirty_h64/84-121123-0000_jayant2.npz
+wrote results/gru_loop_eigen/pilot_stateful_dirty_h64/84-121123-0000_jayant2_run.json

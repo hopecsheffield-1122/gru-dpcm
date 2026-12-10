@@ -1,0 +1,53 @@
+{
+ "written": "2026-12-01 20:50:04",
+ "model": "results/gru/stateful_clean_h48/best.pt",
+ "model_sha256": "38f38621536c2f461fbc1edc52f262fd492be621a33ac8e7ba1e00a74e389ac4",
+ "config": {
+  "variant": "stateful",
+  "hidden": 48,
+  "zoneout": 0.05
+ },
+ "wav": "data/wav8k/dev-clean/84/121123/84-121123-0000.wav",
+ "fs": 8000,
+ "quantizer": "jayant",
+ "bits": 4,
+ "qparam": [
+  0.8461316519840163,
+  0.9183947693681647,
+  1.0480788673711594,
+  1.2169633733070295,
+  1.4110423705988564,
+  1.6212931478277641,
+  1.8421868935248897,
+  2.0703197361929657
+ ],
+ "hop": 20,
+ "backward": {
+  "kind": "backward",
+  "order": 50,
+  "frame": 20,
+  "window": 120,
+  "wncf": 1.0001
+ },
+ "fixed": {
+  "kind": "fixed",
+  "coefs": "results/fixed_lpc/fixed_lpc_train_joined.npz",
+  "key": "order_10"
+ },
+ "active_rms": 0.000707,
+ "active_rule": "RMS of the 128 reference samples before n >= 0.000707",
+ "taps": "no gain normalization",
+ "torch": "2.15.0+cu132",
+ "prediction_check": 5.875074573947918e-15,
+ "encode_seconds_wall_clock": 0.5,
+ "lags": 120,
+ "summary": [
+  "positions: 829, active: 595",
+  "active positions with all taps exactly zero: 0 (left out of the tap lines below)",
+  "offset RMS / xe RMS:            0.1004   (0 for a linear predictor)",
+  "step sensitivity d xe / d log2(step), RMS: 3.228e-04; RMS / xe RMS: 3.216e-03",
+  "tap spread (RMS distance of the taps from their mean / norm of the mean): 0.7781   (0 for a fixed predictor)",
+  "lag holding 99% of the tap energy WITHIN the 120 lags: median 51, 95th percentile 67",
+  "share of tap energy in the last 20 lags (101 to 120): median 2.55e-04, largest 4.53e-02   (small = 120 lags are enough)"
+ ]
+}
