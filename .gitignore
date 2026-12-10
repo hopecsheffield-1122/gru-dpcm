@@ -12,3 +12,4 @@ Final_Project_Submission*
 *.flac
 results/eval/final_test-clean_gru_four_models.csv
 results/eval/final_test-clean_norm_three_models.csv
+scripts/src/src.tar.xz
